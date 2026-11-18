@@ -94,7 +94,7 @@ The leftmost cut tree hides a *Sitrus Berry* beyond. Three tiles down from the c
 
 !battle(["Marissa",:OPT,0])
 
-Enter the market area. All the events and shops here can only be accessed during daytime. There is a hidden *Air Balloon* in... the vendor's balloons. Talk to Aelita during the day.
+Enter the market area. All the events and shops here can only be accessed during daytime. There is a hidden *Green Shard* and *Air Balloon* in the vendor's balloons. Talk to Aelita during the day.
 
 **Relationship Point Choices**:
 - I'm starving... (Aelita +2)
@@ -110,7 +110,7 @@ She'll also rarely have *Blue Moon Ice Cream* to sell. Ideally, we want to get a
 
 We'll eventually need Sachet and Whipped Dream to evolve Swirlix and Spritzee from earlier. We're also eventually going to want 10 Sweet Hearts for a quest, so go ahead and get those.
 
-The balloons above the Ice Cream vendor contain a hidden *Green Shard*. Down and to the left is *TM117 Pay Day*! Hidden behind it is a *Star Piece*.
+Down and to the left is *TM117 Pay Day*! Hidden behind it is a *Star Piece*.
 
 **ZCell 018: Route 3**
 
@@ -179,7 +179,7 @@ Cross the real bridge to the right and go up. In the grass tile surrounded by di
 
 In the right house, grab the *Steam Ball* and talk to the scientist to begin the *Cranky Crobat* quest. Outside, enter the house on the upper right hill to get the *Itemfinder*! Finally we have the Itemfinder. This means that I don't have to describe the location of every hidden item in excruciating detail, moving forward. Speaking of which, around the Mirage Town area, there is a hidden *Clever Feather* and *Genius Feather*. Cut the tree at the top, go up the mirage stairs, grab the hidden *Reverse Candy*, and proceed into the cave at the top.
 
-Grab *TM66 Payback* as well as hidden *Everstone*, *2 Exp. Candies M*, *Repel*, *Nugget*, *Red Shard*, *Yellow Shard*, *Rock Gem*, and *Awakening* as you proceed through the cave. There is a hidden *Mild Mint* you can get via use of Blast Powder, though it's likely not worth our limited supply for now. Grab the *Cave Field Readout* at the bottom, then use Flash for a battle!
+Grab *TM66 Payback* as well as hidden *Everstone*, *2 Exp. Candies M*, *Repel*, *Nugget*, *Red Shard*, *Yellow Shard*, *Rock Gem*, and *Awakening* as you proceed through the cave. Grab the *Cave Field Readout* at the bottom, then use Flash for a battle!
 
 !boss("BOSSCROBAT", "Cave Field")
 
@@ -361,7 +361,7 @@ First thing we're going to do is head into Goldenwood Cave. We couldn't get here
 
 Outside the cave, go left. There's a hidden *Ether* if you climb some stairs. Down from here is a hidden *Nest Ball*. A hidden *Gourmet Treat* is to the left.
 
-Down from here is a hidden *Sitrus Berry*. Back up towards the top of the map, go down the right side and grab the hidden *Chesto Berry*. Down the stairs, grab the hidden *Reverse Candy*, *Great Ball*, and *PP Up*. Below you'll find a hidden *Oran Berry*.
+Down from here is a hidden *Sitrus Berry*. Back up towards the top of the map, go down the right side and grab the hidden *Chesto Berry*. Down the stairs, grab the hidden *Reverse Candy*, *Great Ball*, and *PP Up*. Below you'll find a *Guard Spec.* and a hidden *Oran Berry*.
 
 Head up at the lake... 
 
@@ -490,7 +490,7 @@ Although it may feel like you're going in circles, just keep following the torch
 
 !battle(["Ren",:TRAINER_REN,1], "Haunted Field")
 
-Flash and Dazzling Gleam temporarily nullify the field if you don't want to be overwhelmed by his Ghost and Dark moves, but otherwise he doesn't have too much power.Once you're done with Ren, say no to his question for maximum relationship points, then head up and get ready to face Narcissa.
+Flash and Dazzling Gleam temporarily nullify the field if you don't want to be overwhelmed by his Ghost and Dark moves, but otherwise he doesn't have too much power. Once you're done with Ren, say no to his question for maximum relationship points, then head up and get ready to face Narcissa.
 
 In the auditorium, head down and grab the items: *Super Potion*, *Rawst Berry*, and *Rare Candy*. When you're ready, take on Narcissa.
 

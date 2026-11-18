@@ -146,7 +146,7 @@ To get an item, tell her the truth here. To do so, tell her the world is safe, S
 
 ## Normality Badge
 
-Exit and return to the mansion. Before we proceed, exit all the way out to Gearen to pick up what Aelita dropped: *3 Super Potions, 4 Exp. Candies M, 2 Exp. Candies S, 2 Chesto Berries*, a *Cheri Berry*, and *Protective Pads*. Back in the mansion, in the main doors, there is an Audino breeder, and each time you win, you'll get 5 *Exp. Candy S*.
+Exit and return to the mansion. Before we proceed, exit all the way out to Gearen to pick up what Aelita dropped: *3 Super Potions, 4 Exp. Candies M, 2 Exp. Candies S, 2 Chesto Berries*, a *Cheri Berry*, and *Protective Pads*. Back in the mansion, in the main doors, there is an Audino breeder, and each time you win, you'll get 5 *Exp. Candies M*.
 
 !battle(["Miikal",:SERVANT,0], "Blessed Field")
 

@@ -418,17 +418,20 @@ class TrainerGetter
               text = v[2] # Unused for my purposes, this is usually a message
               mod_string = modifier.is_a?(Integer) ? " (#{modifier} layers)" : ""
               out = "#{key.to_s.gsub(/([a-z])([A-Z])/, '\1 \2')}#{mod_string}"
-              pp out
               eff_strs.push("Effect added to player's side: #{out}")
             end
           end
           if effs[:bosssideChanges]
-            if effs[:bosssideChanges].class == Array
-              eff_strs.push("Effects added to boss's side: #{effs[:bosssideChanges].join(', ').gsub(/([a-z])([A-Z])/, '\1 \2')}") 
-            else
-              eff_strs.push("Effect added to boss's side: #{effs[:bosssideChanges].to_s.gsub(/([a-z])([A-Z])/, '\1 \2')}") 
-            end
-          end
+            effs[:bosssideChanges].each do |k, v|
+              key = k
+              next if k == :FutureSightMove || k == :LockOnTarget
+              modifier = v[0] # Some kind of modifier... true/false or an integer
+              move = v[1] # The move in question
+              text = v[2] # Unused for my purposes, this is usually a message
+              mod_string = modifier.is_a?(Integer) ? " (#{modifier} turns)" : ""
+              out = "#{key.to_s.gsub(/([a-z])([A-Z])/, '\1 \2')}#{mod_string}"
+              eff_strs.push("Effect added to player's side: #{out}")
+            end          end
           if effs[:itemchange]
             eff_strs.push("Boss's held item becomes #{@itemHash[effs[:itemchange]][:name]}")
           end

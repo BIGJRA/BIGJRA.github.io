@@ -207,6 +207,8 @@ On the right, grab a *Charcoal* as well as:
 
 !boss("TAPUKOKOMAGRODAR", "Dragon's Den")
 
+// TODO: This is a fight with the in-battle effects not currently documented...
+
 This is a tough fight, in no small part thanks to the SOS Charizard hitting really hard on this field. Tapu Koko likes to use screens, so being able to break those or score critical hits is key. Especially when against Mega Charizard X, Ground moves like Bulldoze and Earthquake are good ideas for heavy spread damage. You'll get the Earth Relic after!
 
 Enter Tesla's Villa next to the Noctowl Statue. Head upstairs, exiting at the bottom left to grab a *Protein*. Now you can return to Aquamarine Cave to get Tyrogue, if you haven't yet. Anyways, talk to Tesla downstairs and start dinner.
@@ -294,6 +296,7 @@ Enter the Ranger HQ and talk to Farha at the top. Meet her on the left island in
 Before we continue the story, we got sidequests and exploration to do!
 
 First, add something to your party with Headbutt. Surf over to the Jirukala Cavern to the north of Mynori Sea. Rock Climb to the left and go up.
+//TODO: Check the viability of early Steel Wing if you know the password
 
 !enc(211, "Grass")
 
