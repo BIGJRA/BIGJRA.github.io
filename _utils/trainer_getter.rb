@@ -394,6 +394,12 @@ class TrainerGetter
           if effs[:statDropCure]
             eff_strs.push("Boss's stat drops are cured")
           end
+          if effs[:statBoostRefresh]
+            eff_strs.push("Boss's stat boosts are reset")
+          end
+          if effs[:statChangeRefresh]
+            eff_strs.push("Boss's stat changes are cancelled")
+          end
           if effs[:playerEffects]
             effs[:playerEffects].each do |k, v|
               key = k

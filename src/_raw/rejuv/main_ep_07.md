@@ -207,8 +207,6 @@ On the right, grab a *Charcoal* as well as:
 
 !boss("TAPUKOKOMAGRODAR", "Dragon's Den")
 
-// TODO: This is a fight with the in-battle effects not currently documented...
-
 This is a tough fight, in no small part thanks to the SOS Charizard hitting really hard on this field. Tapu Koko likes to use screens, so being able to break those or score critical hits is key. Especially when against Mega Charizard X, Ground moves like Bulldoze and Earthquake are good ideas for heavy spread damage. You'll get the Earth Relic after!
 
 Enter Tesla's Villa next to the Noctowl Statue. Head upstairs, exiting at the bottom left to grab a *Protein*. Now you can return to Aquamarine Cave to get Tyrogue, if you haven't yet. Anyways, talk to Tesla downstairs and start dinner.
@@ -296,13 +294,12 @@ Enter the Ranger HQ and talk to Farha at the top. Meet her on the left island in
 Before we continue the story, we got sidequests and exploration to do!
 
 First, add something to your party with Headbutt. Surf over to the Jirukala Cavern to the north of Mynori Sea. Rock Climb to the left and go up.
-//TODO: Check the viability of early Steel Wing if you know the password
 
 !enc(211, "Grass")
 
 In the trees here, you can headbutt! You have an 11% chance each to get *3 Oran Berries*, *3 Sitrus Berries*, or *3 Leppa Berries*, but also an 11% chance to get **Greedent**, 22% chance to get Skwovet, and 33% chance to get **Applin**! 
 
-Grab the hidden *Revive*, 2 *Rowap Berries*, *Jaboca Berry*, *Kee Berry*, and a *Green Shard* on this side of the river, and the hidden *Jaboca Berry*, the *Modest Mint* and *TM133 Mud Shot* on the other. That's all we can do here for now.
+Grab the hidden *Revive*, 2 *Rowap Berries*, *Jaboca Berry*, *Kee Berry*, and a *Green Shard* on this side of the river, and the hidden *Jaboca Berry*, the *Modest Mint* and *TM133 Mud Shot* on the other. That's all we can do here for now (note: technically, if you remember the password from a previous run, you can use it at the end of this path to grab notably the TM for Steel Wing a bit early, but we will explore this properly next chapter).
 
 Make your way next to Jynnobi Pass. Talk to the girl on the southern balcony to give her *A Souvenir For Mom*. She'll give us the *Fighting Memory* as well as:
 
@@ -386,7 +383,7 @@ The Tailwind makes this otherwise somewhat slow team outspeed you, but stalling 
 
 !boss("RIFTCHANDELURE", "Mountain Field")
 
-With three shields, it takes a lot to defeat Rift Chandelure. It has an insane Special Attack stat, with Shadow Ball and Air Slash consistently and a different special STAB at each phase. Since it recovers stat changes at each stage, status conditions are especially key here. With only 99 HP and 69 Def its physical bulk is nothing to write home about - with a new held gem at each phase, I recommend going the fully powered Knock Off. You also have the power of 'cheese' in your pocket thanks to the Trace ability - at each phase you can brick it with a harmful ability like Truant! One other note is that, while this is a gauntlet, you can lose to Chandelure and future attempts will allow you to skip the Nancy fight.
+With three shields, it takes a lot to defeat Rift Chandelure. It has an insane Special Attack stat, with Shadow Ball and Air Slash consistently and a different special STAB at each phase. Since it recovers stat changes towards the end of the fight, status conditions are especially key here. With only 99 HP and 69 Def its physical bulk is nothing to write home about - with a new held gem at each phase, I recommend going the fully powered Knock Off. You also have the power of 'cheese' in your pocket thanks to the Trace ability - at each phase you can brick it with a harmful ability like Truant! One other note is that, while this is a gauntlet, you can lose to Chandelure and future attempts will allow you to skip the Nancy fight.
 
 Exit at the top and talk to Manny. He'll give you a *Shiny Stone*. Grab the *Sky Field Readout*. Hidden around here is a *Rare Candy*, *Elixir*, *Iron*, and *Resist Feather*.
 
@@ -445,7 +442,7 @@ In the room with the silk, interact with the small pods to fight **Orbeetle**, *
 
 !boss("BELIAL", "Frozen Dimensional Field")
 
-This Volcarona is incredibly fast, hits hard, recovers Leftovers, refreshes stat drops and status, and even makes a last ditch field change to Flower Garden. Despite all this, it is still very weak to Rock moves, so if you have speed control and one of those you can come out on top here.
+This Volcarona is incredibly fast, hits hard, recovers via Leftovers, refreshes stat drops and status, and even makes a last ditch field change to Flower Garden. Despite all this, it is still very weak to Rock moves, so if you have speed control and one of those you can come out on top here.
 
 Talk to Crawli to get a key.
 
