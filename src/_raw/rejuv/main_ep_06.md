@@ -29,7 +29,6 @@ Start by going left, back to the Mynori Sea. First, I note that there is a new M
 In the top right of the area, you can battle **Corsola**! To the left at night you can battle Galarian Corsola more easily than before.
 
 Enter the Jirukala Cavern to the left. Surf to the right to grab a hidden *Rock Gem* and *Revive*, then emerge on the left side to get a hidden *Kee Berry* and *TM144 Cross Poison*.
-//TODO: Check the viability of early Steel Wing if you know the password
 
 Back in the Mynori Sea, surf west onto Route 5.
 
@@ -223,9 +222,9 @@ There are also wild **Gastrodon**, **Wooper (Paldean)**, and **Clodsire** roamin
 
 Go up the stairs at the entrance. Grab the *Absorb Bulb* in the overworld.
 
-Near Braixen is a hidden *Leppa Berry*. There is an *Absorb Bulb* to the right. Go up the stairs to the right, grab the hidden *Lemonade*, *Hondew Berry*, and *Figy Berry*, then get three *Absorb Bulbs* to the right. Down from here is a hidden *Pecha Berry*. Cross some vegetation to the right to get the *Swamp Field Readout*! More vegetation above will take us to a hidden *Big Mushroom* as well as *TM108 Mud Barrage*!
+Near Braixen is a hidden *Leppa Berry*. There is an *Absorb Bulb* and hidden *Figy Berry* to the right. Go up the stairs to the right, grab the hidden *Lemonade*, *Hondew Berry*, and *Figy Berry*, then get three *Absorb Bulbs* to the right. Down from here is a hidden *Pecha Berry*. Cross some vegetation to the right to get the *Swamp Field Readout*! More vegetation above will take us to a hidden *Big Mushroom* as well as *TM108 Mud Barrage*!
 
-Next, we're going to backtrack to the entrance of the area. Go left past Valarie and Saki. Hidden in a swamp is another *Figy Berry*. You can walk on the vegetation over the water to reach a hidden *Yellow Shard* and *Tiny Mushroom*. Further up is a *SilverPowder* as well as another hidden *Tiny Mushroom* and *Shoal Shell*. On the next landmass, go down, grab the *Absorb Bulb* and hidden *Red Shard*, and *Sitrus Berry*. Activate the Noctowl Statue here, then head north into Helojak Factory.
+Next, we're going to backtrack to the entrance of the area. Go left past Valarie and Saki. You can walk on the vegetation over the water to reach a hidden *Yellow Shard* and *Tiny Mushroom*. Further up is a *SilverPowder* as well as another hidden *Tiny Mushroom* and *Shoal Shell*. On the next landmass, go down, grab the *Absorb Bulb* and hidden *Red Shard*, and *Sitrus Berry*. Activate the Noctowl Statue here, then head north into Helojak Factory.
 
 Once you reach the group, step onto a tile over the water to be taken to some grunts.
 
@@ -242,10 +241,7 @@ Exit at the top left.
 
 !battle(["Sasha",:XENGRUNT_F,0], "Factory Field")
 
-// TODO: Now that our Snag Machine has been repaired, you can capture Shadow Baltoy! Follow the path to the left, watch the scene, then return to Sasha and go right. Get the Stabilizer in this room, then reverse the water direction and go left across the water twice. This seems to be impossible to do, after going left to trigger the scene, there is no way to return to Sasha right away because you can't shift the current. This can only be done after defeating Emily since you can change the current and go back there and further right to get the Stabilizer.
-// Evaluate if the above comment is true for this section.
-
-Now that our Snag Machine has been repaired, you can capture **Shadow Baltoy**! Follow the path to the left, watch the scene, then return to Sasha and go right. Get the *Stabilizer* in this room, then reverse the water direction and go left across the water twice.
+Now that our Snag Machine has been repaired, you can capture **Shadow Baltoy**! Follow the path to the left, watch the scene, and continue.
 
 !battle(["Firion",:XENGRUNT_M,0], "Factory Field")
 
@@ -253,7 +249,9 @@ Catch **Shadow Stunfisk (Galarian)**!
 
 !battle(["Emily",:XENGRUNT_F,0], "Factory Field")
 
-Catch **Shadow Masquerain**! In the next room, cross the water to the right. Head out onto the roof.
+Catch **Shadow Masquerain**! 
+
+In the next room, use the panel to shift the water direction to the right. Before going east in this room however, backtrack a couple of rooms, crossing east as many times as you can to reach a room containing the *Stabilizer*. Change the water direction back, proceed all the way left, and take the water lift at the dead end. Head onto the roof.
 
 !battle(["Ren",:TRAINER_REN,6], "Swamp Field")
 
@@ -315,8 +313,6 @@ Unfortunately the culprit "gets away". Head back to the Weather Institute and ta
 
 ### Suspicious Person
 
-// TODO: This quest may or may not be completely different now?
-
 Accept the quest, then take a Noctowl Statue to Helojak Island. Go down and left from the statue, and you'll see a person. Follow them to the bottom side of the island and talk to them again.
 
 Head into Helojak Factory. Proceed through the dungeon as we did once before - enter the formerly locked door in the upper-left side of the factory.
@@ -365,8 +361,6 @@ Next, head to the basement of Chrisola hotel. Surf to the dark patch in the wate
 There are also a couple new items in the AP shop.
 
 !shop("AP Shop New Items (5 Badges)", [["TM56 Fling", "5 AP"], ["TM47 Low Sweep", "5 AP"]])
-
-Enter the Abandoned Sewers Real quick for some new Pokemon.
 
 !enc(55, ["Fishing"], ["Good"])
 
@@ -496,7 +490,7 @@ Enter the Mirage Woods at the top of Route 3. Make your way all the way through 
 
 !enc(149, ["Surfing", "Fishing"], ["Good"])
 
-Cross this pond. In the cave, talk to the girl. This is the Move Relearner, who is now going to be open for business in Sheridan Village. In the cave, you'll find a hidden *Exp. Candy M*, *Yellow Shard*, and a *Naive Mint*, though the latter requires using a Blast Powder.
+Cross this pond. In the cave, talk to the girl. This is the Move Relearner, who is now going to be open for business in Sheridan Village. In the cave, you'll find a hidden *Exp. Candy M*, *Yellow Shard*, and a *Naive Mint*, though the latter requires using a Blast Powder. I'll also mention that in the main cave where we fought Crobat, there is a hidden *Mild Mint* you can also get via use of Blast Powder. Neither mint is particularly worth given our limited supply of Blast Powder for now. 
 
 Back on Route 3, enter Phasial Cave from the top right. Surf up in the corner to get *TM146 Razor Shell*! Surf down in the bottom left area, grab the *Data Drive*, then go down the ladder. Talk to the girl to get the *Troupe Flute* and begin the *Poliwag Quest*!
 
@@ -526,7 +520,7 @@ Land to the left to grab the hidden *Link Heart*, *HP Up*, *Revive*, and *Green 
 
 !img("zcell049.png")
 
-Back in River's End, surf to the left. Climb the stairs and get a hidden *Ability Capsule*, *Elixir*, *Synthetic Seed*, *Yellow Shard*, *Elemental Seed*, and *Tiny Mushroom*. 
+Back in River's End, surf to the left. Climb the stairs, brook the assaults from wild Pidove (Aevian), and get a hidden *Ability Capsule*, *Elixir*, *Synthetic Seed*, *Yellow Shard*, *Elemental Seed*, and *Tiny Mushroom*. 
 
 Enter the building above the land bridge. Ask Matthew about his studies above and begin *The Inconsistency* quest. If you answer all three of Eizen's questions correctly, you'll get a special scene.
 
@@ -616,7 +610,7 @@ Starting to the southwest and going north, use your itemfinder on the islands to
 
 !battle(["Sheen",:BLACKBELT,0])
 
-Continue heading up, picking up hidden *Jolly Mint*. Pick up the *Ether* to the right. 
+Head up and right, picking up a hidden *Jolly Mint*. Pick up the *Ether* to the right. 
 
 !battle(["Simon",:YOUNGSTER,0])
 
@@ -664,7 +658,7 @@ Enter again and take the ladder down. We can't yet do the strength puzzle portio
 
 !dbattle(["Samuel",:TECH,0], ["Ned",:BLACKBELT,0], "Icy Field")
 
-Beat the trainers then grab the *X Special*. Hidden is a *Zinc*, *Rare Candy*, and *Full Heal*. Hop into the hole all the way at the bottom. Grab the *Deep Sea Scale* then head through the hole. We can't do anything in this area yet, but we will come back. Head back up the ladder.
+Beat the trainers then grab the *X Sp. Atk*. Hidden is a *Zinc*, *Rare Candy*, and *Full Heal*. Hop into the hole all the way at the bottom. Grab the *Deep Sea Scale* then head through the hole. We can't do anything in this area yet, but we will come back. Head back up the ladder.
 
 !battle(["Clare",:COOLTRAINER_F,0], "Icy Field")
 
@@ -690,7 +684,7 @@ Head back to the middle area. Hidden as you head up and to the dead end on the l
 
 Hidden on this path is *Resist Feather*, *HP Up*, *Rare Candy*, and *Telluric Seed*. At night we can battle stationary Snorunt. There is a stationary **Riolu** beyond!
 
-Head back down and surf back across the pond. Go up and right to find a hidden *X Special*. Follow the final path up, go all the way up to the spring, and grab the *Max Repel*. Either Anju's Pendant or the Mysterious Emblem will allow you to enter the spring of preservation at the top.
+Head back down and surf back across the pond. Go up and right to find a hidden *X Sp. Atk*. Follow the final path up, go all the way up to the spring, and grab the *Max Repel*. Either Anju's Pendant or the Mysterious Emblem will allow you to enter the spring of preservation at the top.
 
 Enter the spring and talk to the **Piplup** for a battle.
 

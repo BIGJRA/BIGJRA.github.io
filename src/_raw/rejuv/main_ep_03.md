@@ -22,9 +22,9 @@ In the interest of providing more options for the upcoming gym fights, we take a
 
 Take the train back to Route 2. Above the artist's house, you can use Cut to find a *Mirror Sprig* plus: 
 
-**ZCell 013: Route 2**
+**ZCell 014: Route 2**
 
-!img("zcell013.png")
+!img("zcell014.png")
 
 Cut the tree to the right, then go up the path. Three tiles below the left tile of the tree at the top of this landing is a hidden *Blue Shard*.
 
@@ -34,9 +34,9 @@ Enter Amethyst Cave, and make your way to the top left of the entrance room. Exi
 
 Next, go to Sheridan Village and cut the tree next to the shop below to pick up *TM54 False Swipe*, and:
 
-**ZCell 014: Sheridan Village**
+**ZCell 015: Sheridan Village**
 
-!img("zcell014.png")
+!img("zcell015.png")
 
 This can be extremely helpful for catching Pokemon going forward. Return to Gearen, enter the sewers, cutting trees along the way to reach the back room.
 
@@ -146,7 +146,7 @@ To get an item, tell her the truth here. To do so, tell her the world is safe, S
 
 ## Normality Badge
 
-Exit and return to the mansion. Before we proceed, exit all the way out to Gearen to pick up what Aelita dropped: *3 Super Potions, 4 Exp. Candies M, 2 Exp. Candies S, 2 Chesto Berries*, a *Cheri Berry*, and *Protective Pads*. Back in the mansion, in the main doors, there is an Audino breeder, and each time you win, you'll get 5 *Exp. Candy S*.
+Exit and return to the mansion. Before we proceed, exit all the way out to Gearen to pick up what Aelita dropped: *3 Super Potions, 4 Exp. Candies M, 2 Exp. Candies S, 2 Chesto Berries*, a *Cheri Berry*, and *Protective Pads*. Back in the mansion, in the main doors, there is an Audino breeder, and each time you win, you'll get 5 *Exp. Candies M*.
 
 !battle(["Miikal",:SERVANT,0], "Blessed Field")
 

@@ -175,7 +175,7 @@ Our second Umbral Battle replaces the standard Dark Gardevoir fight.
 
 Surprise, another very challenging Umbral Battle. The choice of allies here are particularly ridiculous - Ting Lu, for example, will crush just about anything with Earthquake, even with "OK". Gardevoir itself is no slouch, hitting really hard with both attack categories across different types each shield.
 
-The good news with this fight is twofold: Gardevoir remains weak to Poison in all four forms, and Gardevoir doesn't have any stat recovery, other than through Calm Mind and Torch Song. Atk/SpA lowering moves that hit both sides may be the key to simply weakening your opponents long enough to fire off some powerful Poison type moves at the Gardevoir, then sweep up after. 
+The good news with this fight is twofold: Gardevoir remains weak to Poison in all four forms, and Gardevoir doesn't have any stat recovery, other than through Calm Mind and Torch Song. Snarl is a godsend for this fight - spamming it against Zoroark and Gardevoir for the first few turns usually gives you the survivability needed to come out ahead. 
 
 Winning grants us our third *Umbral Shard*.
 
@@ -183,7 +183,7 @@ Winning grants us our third *Umbral Shard*.
 
 ### Chapter 9 NG+ Part 4
 
-Our third Umbral Battle replaces the maid we fight, upon trying to save Maria or the officer.
+Our third Umbral Battle replaces the maid we fight, **but you must choose "both" on the first dialogue option to get an Umbral Shard**.
 
 If you go for Maria:
 

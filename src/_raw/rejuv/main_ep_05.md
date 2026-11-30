@@ -175,7 +175,7 @@ First, head over to Gearen. I recommend at this point buying the Golden Surfboar
 
 Make your way down to Oceana Pier. Here, you can buy a single *Link Heart* for $10000. Worth doing if you are using Pokemon that normally evolve by trading in your team.
 
-Add Emolga to your party, then head back to Route 2's trailer to finish the Artist's Quest, obtaining the *Magnet* as well as *TM96 Nature Power*!
+Add Emolga to your party, then head back to Route 2's trailer to finish the *Painter of Oddities* quest, obtaining the *Magnet* as well as *TM96 Nature Power*!
 
 Go to Sheridan Village next. We're gonna take the female Phantump we caught and breed it at the day care to get an Egg. Of what we have, male Cacnea, Oddish, Bellsprout, Sunkern, Cherubi, Slugma, and Shuppet are all good choices for partners if you have them. 
 
@@ -222,7 +222,7 @@ Near the gym is a hidden *Health Feather*. Make your way back to the beach, wher
 
 At this point we will not be able to come back for a bit, so make sure you're ready with all the Pokemon you want to catch on this island for now, and every quest you wanted to finish.
 
-Find Aelita again by the ACDMC on the beach, then go into the gym. A room to the right contains the *Water Surface Field Readout*! Make your way to the back room.
+Head into the gym. A room to the right contains the *Water Surface Field Readout*! Make your way to the back room.
 
 You don't need to win this one for the record...
 
@@ -489,7 +489,7 @@ Go right, and grab the *4 Yache Berries*. Talk to the Noctowl Statue to activate
 
 !img("zcell035.png")
 
-Go left to get a hidden *X Attack*, and *Telluric Seed*. Heading up you can find a hidden *Green Shard*, *Swift Feather*, and *Super Repel*.
+Go left to get a hidden *X Attack*, and *Telluric Seed*. Heading up you can find a hidden *Figy Berry*, *Green Shard*, *Swift Feather*, and *Super Repel*.
 
 Enter the house at the bottom right side of the village, then follow her to the Terajuma Shipyard. Enter the Xen Battleship docked inside to the left and talk to her a few times in and around the ship. Talk to her back in Kakori to get a *Destiny Knot*!
 
@@ -553,13 +553,13 @@ Grab the *Maranga Berry* and *2 Wiki Berries* above, and a hidden *Star Piece*. 
 
 Enter this building here to begin the *Building Bridges* quest.
 
-Go outside, then head left. You can use the Spice Powder to battle and catch **Vileplume** here!
+Go outside, then head left. You can use the Spice Powder to battle and catch **Vileplume** here! Below here is a *Dusk Ball*, obscured by trees.
 
 !battle(["Ceil",:POKEMONRANGER_F,0], "Forest Field")
 
 !battle(["Diandra",:POKEMONRANGER_F,0], "Forest Field")
 
-Grab another *5 Chestnuts* hidden around. Pick up the *Quick Powder*, *Full Heal*, and *3 Passho Berries*. 
+Grab *5 Chestnuts* hidden around. Pick up the *Quick Powder*, *Full Heal*, and *3 Passho Berries*. 
 
 At the top of the hill, talk to Gurdurr and choose dialogue options to progress. Head up when you are prepared.
 
