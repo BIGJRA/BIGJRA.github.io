@@ -35,7 +35,7 @@ If you had trusted Jenner, talk to Melia here:
 - Team Xen (-3 Melia)
 - Type a guess (Neutral)
 
-If you typed "Forest" and had trusted Jenner before, when you go inside:
+If you typed "Forest" and had not trusted Jenner before, when you go inside:
 
 **Relationship Point Choices**:
 - Intuition. (+2 Venam)
@@ -68,13 +68,13 @@ So begins Rejuvenations next major twist... time travel!
 
 ## Past Aevium
 
-You can use this crystal to head back to the present anytime you want. After they run off, we can explore Kugearen City! Grab the nearby hidden *HP Up* and *Reverse Candy*.
+You can use this crystal to head back to the present anytime you want. After they run off, we can explore Kugearen City! Grab the nearby hidden *HP Up* and *Sitrus Berry*.
 
 Head down the stairs here. You can meet Shayda the Witch here.
 
 [New Game+ Content](#chapter-9-ng-part-1)
 
-Outside, you can grab *6 Exp. Candies XL*. Inside a house to the left is a  *Revive*. In the bottom right corner of town is a *Red Card*. The trainer school contains a teacher who will give you a *Quick Claw*. In the town's bottom left corner, you can get a hidden *Green Shard* and *Yellow Shard*. There is a hidden *Revival Herb* by the Pokemon Center. In the building above, talk to the kid on 2F and answer his quiz to get a *Leaf Stone*.
+Outside, you can grab *6 Exp. Candies L*. Inside a house to the left is a *Revive*. In the bottom right corner of town is a *Red Card* and hidden *Blue Shard*. The trainer school contains a teacher who will give you a *Quick Claw*. In the town's bottom left corner, you can get a hidden *Green Shard* and *Yellow Shard*. There is a hidden *Revival Herb* by the Pokemon Center. In the building above, talk to the kid on 2F and answer his quiz to get a *Leaf Stone*.
 
 !shop("Kugearen City Mart", ["Poke Ball", "Great Ball", "Ultra Ball", "Super Potion", "Hyper Potion", "Antidote", "Ice Heal", "Gourmet Treat", "Repel", "Super Repel", "Max Repel"])
 
@@ -148,11 +148,11 @@ Enter the house and after a scene, you'll be free to explore. Talk to Anathea in
 - What about Melia? (Neutral)
 - I dunno... (Venam -2)
 
-Head back to the city and enter the house in the bottom right of town. Next, enter Blakeory Co. in the southwest.
+Head back to the city and enter Katsu's Estate in the bottom right of town. Next, enter Blakeory Co. in the southwest.
 
-### Mega Bangle Sidequest Part 1
+### Omni Ring Sidequest Part 1
 
-A man in the lobby will offer us a sidequest. You'll need to collect Victreebel, Pidgeot, Altaria, and Sharpedo - all of which can be found in surrounding areas of Past Aevium. For showing these to the man, you'll get the *Secret Patent*.
+A man in the lobby will offer us a sidequest. You'll need to collect Victreebel, Pidgeot, Altaria, and Sharpedo - all of which can be found in surrounding areas of Past Aevium. After showing these to the man, you can pick up the *Secret Patent*.
 
 ### Vs. Gardevoir
 
@@ -201,15 +201,13 @@ Interact with the statues in the four rooms up and down from the garden: top lef
 
 !img("mariapuzzle.png")
 
-This is what it should look like when completed. Enter the door downstairs and go down. A room on the right contains the *White Flute*, and a room on the left contains the *Red Flute*. Head down and follow the prompts. Choose whether to save the Officer, or to save Maria. 
+This is what it should look like when completed. Enter the door downstairs and go down. A room on the right contains the *White Flute*, and a room on the left contains the *Red Flute*. Head down and follow the prompts. You will choose between saving Maria or saving the Officer, or saving both.
 
 **Relationship Point Choices**:
-- Attempt to save Maria (+4 Anathea)
-- Save the officer (Neutral)
+- "Let's save Maria" (not both) (+4 Anathea)
+- "Let's save the Officer" / "Let's try to save both." (Neutral)
 
-Either head down to untie the officer, or up to save Maria. You can choose both, but you'll still end up doing one of the following fights.
-
-[New Game+ Content](#chapter-9-ng-part-4)
+If you save both, you'll have to pick which of the two you'll be going with, but you'll have one of the two following fights.
 
 If you go for Maria:
 
@@ -218,6 +216,8 @@ If you go for Maria:
 If you go for the Officer:
 
 !battle(["Jalule", :ARCHSERVANT, 0])
+
+[New Game+ Content](#chapter-9-ng-part-4)
 
 ### The Orb
 
@@ -375,7 +375,7 @@ This means we can now easily complete the trades on the Isle of Angels for Deep 
 
 Next, return to the Magnolia Library and show Zumi your Pokedex with Toxel inside. She'll give us *15 Exp. Candies M*, as well as tell you a hint about one way to evolve it. Our next objective for *PictoZumi* is a special Aevian Forme somewhere in the badlands. We'll get that taken care of later on.
 
-### Mega Bangle Sidequest Part 2
+### Omni Ring Sidequest Part 2
 
 Talk to the nerd on the south side of town, and show him the Secret Patent. You'll get the *Updated Patent*!
 

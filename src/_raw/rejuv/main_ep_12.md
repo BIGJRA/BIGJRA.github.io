@@ -207,7 +207,11 @@ Enter the mart to the left if you want to buy something.
 
 !shop("The Underground Mart", ["Ultra Ball", "Dusk Ball", "Hyper Potion", "Revive", "Full Heal"])
 
-Enter the casino at the bottom. You can pay $15,000 for the password "BYE CAROTOS". Talk to the other guy here to give him the Updated Patent we obtained earlier. He will need from us 4 of each shard, 3 Heart Scales, 2 Blast Powders, and a Dawn and Shiny Stone. Some combination of the fishing minigame in the Festival Plaza and grinding Black Prisms can get us anything here that we're missing. Give them all to him to finally obtain the *Omni Ring*, letting us use our Z-Crystals and Mega Stones!!!
+Enter the casino at the bottom. You can pay $15,000 for the password "BYE CAROTOS". 
+
+### Omni Ring Sidequest Part 3
+
+Talk to the other guy here to give him the Updated Patent we obtained earlier. He will need from us 4 of each shard, 3 Heart Scales, 2 Blast Powders, and a Dawn and Shiny Stone. Some combination of the fishing minigame in the Festival Plaza and grinding Black Prisms can get us anything here that we're missing. Give them all to him to finally obtain the *Omni Ring*, letting us use our Z-Crystals and Mega Stones!!!
 
 Upstairs, cross the bridge to enter the other building. The Pokemon Psychologist, who changes a Pokemon to a random nature for 1 Heart Scale, is here. Go down from Dylan in the top left to reach a hidden *Full Heal* plus a *Toxic Orb* plus:
 
