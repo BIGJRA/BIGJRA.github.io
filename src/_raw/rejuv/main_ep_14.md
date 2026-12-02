@@ -376,7 +376,7 @@ Next, fly to Valor Mountain. Use the blue crystal and make your way to the Chamb
 
 Another tough Underwater Field battle, but like Neptune, field changes and/or your own Water types is the way to go!
 
-Once you've won, head up to catch a Horsea. A weird prize considering we got Horsea a long time ago... but ok. To the left is the familiar part of the maze - exit to Aquamarine Chamber or Mynori Coral Reef.
+Once you've won, head up to catch a **Horsea** that knows Snipe Shot! To the left is the familiar part of the maze - exit to Aquamarine Chamber or Mynori Coral Reef.
 
 ### Do the Dive on Terrial Island
 

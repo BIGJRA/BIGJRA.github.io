@@ -195,7 +195,7 @@ If you go for the Officer:
 
 Winning grants us our fourth *Umbral Shard*.
 
-[Jump Back](#marble-mansion)
+[Jump Back](#the-orb)
 
 ### Chapter 9 NG+ Part 5
 
@@ -212,6 +212,8 @@ Winning grants us our fifth *Umbral Shard*.
 ### Chapter 10 NG+ 
 
 There is a special event on an island in the middle of Route 7 *if you have a completed Where Love Lies save file*. See [my note on WLL](#a-note-about-where-love-lies) for more information.
+
+You'll encounter a Riolu here. Return to the part of Route 7 where we found the Buginium-Z, to the west of the PC Administrator's house. You'll be able to catch this Shiny **Riolu** sporting some special moves!
 
 [Jump Back](#route-7)
 

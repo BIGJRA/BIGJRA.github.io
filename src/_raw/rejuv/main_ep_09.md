@@ -237,14 +237,14 @@ Enter the new grove to return to the past. We can use this crystal to go back to
 
 Talk to Venam outside to board the boat.
 
-Only if you are doing NG+:
+Only if you are doing NG+ and have been participating in Umbral Battles:
 
 **Relationship Point Choices**:
 - I'm persuasive. (+2 Melia, +3 Venam)
 - I made my point clear. (+1 Melia, +1 Venam)
 - She was kinda weak. (-1 Melia)
 
-On all playthroughs:
+Only if you are NOT participating in Umbral Battles:
 
 **Relationship Point Choices**:
 - About a 5. (Neutral)
@@ -260,8 +260,6 @@ After a lot of talking, head down and follow the path. After more talking, head 
 
 Pick up *TM84 Poison Jab*. Change the water level down from here, then head up.
 
-!battle(["Lenny",:SCIENTIST,0], "Factory Field")
-
 Grab the *PP Up* and enter the upper right door.
 
 **Relationship Point Choices**:
@@ -276,7 +274,9 @@ Toxel is our next target for Zumi's quest.
 
 !battle(["Orion",:SCIENTIST,0], "Factory Field")
 
-Grab the *Hyper Potion* in here. Head up, then grab the *Code Corroso Rift Notes*! After heading up, show Erick the Weird Diary if you want to save Garbodor (+1 Karma). To not **Save Garbodor** adds (+10 Renegade Points).
+Grab the *Hyper Potion* in here. Enter the door above. Lower the water level here with a machine. Grab the hidden *Toxic Orb*, defeat the Muk in the way, push three pipes into place, raise the water level in the center, and talk to the machine at the top to get the *Murkwater Field Readout*!
+
+Back in the previous room, go right. Grab the *Code Corroso Rift Notes*! After heading up, show Erick the Weird Diary if you want to save Garbodor (+1 Karma). To not **Save Garbodor** adds (+10 Renegade Points).
 
 **Relationship Point Choices**:
 - Let's save Garbodor! (Venam +4, Melia +4)
@@ -301,7 +301,9 @@ Once we regain control, head back down into the sewers, where we can now get:
 
 !img("zcell092.png")
 
-Head to the left, near the first scientist you see. You can enter a door here and lower the water level here with a machine. Grab the hidden *Toxic Orb*, defeat the Muk in the way, push three pipes into place, raise the water level in the center, and talk to the machine at the top to get the *Murkwater Field Readout*!
+One more trainer will also spawn down here.
+
+!battle(["Lenny",:SCIENTIST,0], "Factory Field")
 
 ## West Gearen City
 
@@ -323,7 +325,7 @@ Use your Itemfinder to find a *Rose Incense* and *Lemonade*. You'll also find Ty
 
 Head south into the city proper.
 
-Shadows on the ground indicate battles with wild Pokemon encounters - **Magnemite**, **Magneton**, **Lokix**, **Revavroom**, **Morpeko**, Meowth, and **Klang** all randomly picked with equal chance.
+Shadows on the ground indicate battles with wild Pokemon encounters - **Magnemite**, **Magneton**, **Lokix**, **Revavroom**, **Morpeko**, Meowth, and Klang all randomly picked with equal chance.
 
 **ZCell 094: West Gearen City**
 
@@ -333,7 +335,7 @@ In the top left corner, you'll find *TM21 Frustration*. Hidden is a *Dusk Stone*
 
 On a roof to the south:
 
-!shop("WG Rare Fossil Shop", ["Old Amber", "Cover Fossil", "Plume Fossil"])
+!shop("WG Rare Fossil Shop", [("Old Amber", 75000), ("Cover Fossil", 75000), ("Plume Fossil", 75000)])
 
 Enter Gearen News HQ. Grab the *Wide Lens* in the upper right. In the bottom left you'll find a *Hyper Potion*. Also, there's a breeder here: win to get *7 Exp. Candies L*.
 
@@ -377,7 +379,7 @@ Next, return to the Magnolia Library and show Zumi your Pokedex with Toxel insid
 
 ### Omni Ring Sidequest Part 2
 
-Talk to the nerd on the south side of town, and show him the Secret Patent. You'll get the *Updated Patent*!
+Talk to the nerd on the south side of West Gearen, and show him the Secret Patent. You'll get the *Updated Patent*!
 
 Return to the help center in West Gearen.
 
@@ -389,13 +391,13 @@ This quest is only available if you have freed Dufaux: it is a continuation of t
 
 Start at the power plant on the north side and talk to Gabriel. Head inside to see what's happened. Carefully sneak to the left and into the generator room. Save and use F12 if you get spotted to reduce the backtracking.
 
-Make your way to the generator room and watch all the events unfold. Narcissa will leave for Goldenleaf Town. Take the truck there, then talk to young Narcissa. As we did earlier: grab something from the PC with either Dark Pulse or Night Daze (try Spiritomb). Anyways, once Narcissa leaves, head over to Phasial Cave on Route 3. Rock Climb to reach the ladder. Talk to young Narcissa down here, then use your Dark-type move to transform the field. Talk to her at the top once more.
+Make your way to the generator room and watch all the events unfold. Narcissa will leave for Goldenleaf Town. Take the truck there, then talk to young Narcissa downstairs, then upstairs, and read the book on the table. As we did earlier: grab something from the PC with either Dark Pulse or Night Daze (Spiritomb). Once Narcissa leaves, head over to Phasial Cave on Route 3. Rock Climb to reach the ladder. Talk to young Narcissa down here, then use your Dark-type move to transform the field. Talk to her at the top once more.
 
 That's all we can do for this quest, for now, so return to West Gearen. Claim your reward at the Help Center: $3500 and *2 Blue Shards* (+1 Karma). Return to the generator room in the Power Plant.
 
 !battle(["Luke",:TECH,0], "Factory Field")
 
-We can now access the generator room in the Power Plant whenever we want. it houses *TM64 Explosion*, *Electric Memory*, and the *Electric Terrain Field Readout*.
+We can now access the generator room in the Power Plant whenever we want. It houses *TM64 Explosion*, *Electric Memory*, and the *Electric Terrain Field Readout*.
 
 ### House Sitting
 
@@ -423,7 +425,7 @@ Start at the Gearen Park and enter the hidden library. Head all the way up and t
 
 Talk to Karrina outside the door, then head into the east wing. The key you're looking for is in a box of papers in the top left. Enter the west wing. Karen will attack you if you stand in the middle column, so carefully make your way to the top. Grab *TM77 Psych Up* to the left while you're at it.
 
-Of course, Karen makes us do it AGAIN, and now we can be attacked from anywhere. One more round where Diancie chases you. Once you succeed, grab the *Ancient Teachings* and proceed.
+Of course, Karen makes us do it AGAIN, and now we can be attacked from anywhere. One more round where Diancie chases you.  Once you succeed, grab the *Ancient Teachings* and proceed. In the next room is a hidden *Charcoal*.
 
 !battle(["Karrina",:GANGLEADER,2], "Blessed Field")
 
@@ -453,7 +455,7 @@ Head up and step on the right tile. You'll get the *Banettite* or the *Heracroni
 **Relationship Point Choices**:
 - Finish Hidden Library 3 after completing the Karrina Gang sidequest (+4 Karrina)
 
-You can reenter the room at the back of the west wing to get a hidden *Charcoal*. Return to the West Gearen Help Center to be granted $4000, *2 Green Shards*, and *2 Yellow Shards*.
+Return to the West Gearen Help Center to be granted $4000, *2 Green Shards*, and *2 Yellow Shards*.
 
 As a reward for finishing all the quests, you'll get a **Turtwig** egg (+1 Karma)!
 

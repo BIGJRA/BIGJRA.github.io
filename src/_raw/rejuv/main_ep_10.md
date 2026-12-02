@@ -270,9 +270,11 @@ In this room, we'll need to follow steps:
 - Send it right to the plasma
 - Press the button on the computer below at exactly 15 seconds.
 
-Flora will get a Darchlight Mirror. Return to the group by going right a few screens. You will get the choice to [Expose Flora](#part-2-expose-flora) or [keep quiet](#part-2-keep-quiet). (The choice you make here has more ramifications on the story, though neither of them locks you out of the lategame routes).
+Flora will get a Darchlight Mirror. Return to the group by going right a few screens. You will get the choice to [expose Flora](#part-2-expose-flora) or [keep quiet](#part-2-keep-quiet). (The choice you make here has more ramifications on the story, though neither of them locks you out of the lategame routes).
 
 ### Part 2: Keep Quiet
+
+On the left is a hidden *Dusk Stone*.
 
 Head into the room on the right. Find a hidden *Yellow Shard* and *Max Repel*. Go down, and you'll get the *Darchlight Mirror*. 
 
@@ -290,7 +292,7 @@ Pick up the *Rare Candy* and proceed.
 
 !battle(["Shane",:BLADESTAR_M,0], "Dark Crystal Cavern")
 
-Interact with the mirror in the next room.
+Interact with the mirror in the next room. There is a hidden *Psychic Gem* in the center.
 
 Head to the right. You'll get a hidden *Ghost Gem* and *TM115 Mega Punch*. Across the bridge is a hidden *Ether* and *Reverse Candy*. Enter the Decompression Lab at the top. There is a *Hyper Potion* in the room to the left. Talk to the group at the top of the dark hallway.
 
@@ -311,7 +313,7 @@ Head down from this room, then hug the right wall in the dark hallway to reach a
 
 Grab a hidden *Luxury Ball*, then cross the bridge over the conveyor belt. Grab the *Revive* and *White Herb*. Walk onto the upper conveyor belt. There is a hidden *Reverse Candy* in this next room.
 
-Go back onto the rightward conveyor belt and continue rightward. Grab a hidden *Elixir* and take the topmost conveyor belt. Take the top right belt next and continue right to grab the *Dark Memory*. Take the warp and return to the previous fork, choosing the bottom left conveyor belt this time.
+Go back onto the rightward conveyor belt and continue rightward. Grab a hidden *Elixir* and take the topmost conveyor belt. Take the top right belt next and continue right to grab the *Dark Memory*. Take the warp and return to the previous fork, choosing the bottom left conveyor belt this time. Go up.
 
 !boss("DARCHGIRATINA", "Dark Crystal Cavern")
 
@@ -332,7 +334,7 @@ Head left and talk to Erin.
 - Erin's right. (+2 Erin, +2 Florin)
 - You should have known. (-2 Florin)
 
-Return to the Darchlight Mirror room. Make a *Darchlight Mirror* just as we did before:
+Return to the Darchlight Mirror room. Make a *Darchlight Mirror*:
 
 - Grab some Black Powder from the jar
 - Put the powder in the box
@@ -341,7 +343,7 @@ Return to the Darchlight Mirror room. Make a *Darchlight Mirror* just as we did 
 - Send it right to the plasma
 - Press the button on the computer below at exactly 15 seconds.
 
-Head back to the east. Continue through the cave, using the mirror in the same spot Flora did to create a new path.
+Head back to the east. Continue through the cave, using the mirror in the same spot Flora did to create a new path. You can grab a hidden *Dusk Stone* to the left while it is dark.
 
 In the next room, get a hidden *Yellow Shard* and *Max Repel*. You'll choose between Erin and Florin as a partner here.
 
@@ -417,7 +419,7 @@ You can get a hidden *Max Repel* and *2 Pearls*. Not much else to do here for no
 
 !enc(360, nil, ["Old", "Good"])
 
-Grab the hidden *Super Repel*, *Dark Gem*, *Yellow Shard*, *Roseli Berry*, *Magical Seed*, *Blue Shard*,. You can also pluck *4 Persim Berries* and *4 Sitrus Berries*. There is a breeder here: defeat yields *5 Exp. Candies L*.
+Grab the hidden *Super Repel*, *Dark Gem*, *Yellow Shard*, *Roseli Berry*, *Magical Seed*, *Blue Shard*. You can also pluck *4 Persim Berries* and *4 Sitrus Berries*. There is a breeder here: defeat yields *5 Exp. Candies L*.
 
 !battle(["Jude",:POKEBREEDER_F,0], "Bewitched Woods")
 
@@ -523,6 +525,6 @@ Next, back over to the Honec Woods. Use Strength in the bottom right corner to r
 
 !battle(["Polo",:POKEMONRANGER_M,0], "Swamp Field")
 
-There is a hidden *Big Mushroom* down from here plus another Honey tree. That's all for Strength exploration for now, since we cannot return to Floria or Terajuma yet.
+There is a hidden *Big Mushroom* down from here plus another Honey tree. Towards the top is another hidden *Micle Berry*. That's all for Strength exploration for now, since we cannot return to Floria or Terajuma yet.
 
 To finish the chapter, get on the Grand Express, then talk to the group in your cabin.

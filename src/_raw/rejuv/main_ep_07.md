@@ -339,7 +339,7 @@ Surf across up above to get to another gate. Step on the tile, then head in to a
 
 Head back up the ivy, enter the room on the right, and go down this ivy. There is a hidden *Yellow Shard*, *Ghost Gem*, and *Reverse Candy*. Grab the *Poke Doll* when you go down. There is also a **Gimmighoul** down here! Catch or defeat it to get *100 Gimmighoul Coins*!
 
-Make your way back to Akuwa Town. Enter Evergreen Forest and climb the rocks to get an *Icy Rock* and *TM32 Double Team*!
+Make your way back to Akuwa Town via the truck. Head east to Route 11, and north to Evergreen Forest. Enter the forest and climb the rocks to get an *Icy Rock* and *TM32 Double Team*!
 
 ### Amethyst Depths
 

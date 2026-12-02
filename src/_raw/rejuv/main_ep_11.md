@@ -188,7 +188,7 @@ At the top of this area, we'll find Guy from the *Spiteful Ex* quest.
 
 !battle(["Guy",:COOLTRAINER_M,0], "City Field")
 
-Beating him lowers your reputation! >:( At least we can head back to Dream District North to complete the quest. Talk to Mimi... or, you? to get the *Train Pass*.
+Head back to Dream District North to complete the quest. Talk to Mimi... or, you? to get the *Train Pass*.
 
 Back in the Back Alley, continue north to the Festival Plaza.
 
