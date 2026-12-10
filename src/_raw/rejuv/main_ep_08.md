@@ -20,7 +20,7 @@ To the left:
 
 !img("zcell071.png")
 
-Enter the Sapphire Museum. Talk to the old man to begin the *Museum Quest*. Back outside, enter the Kristiline Eatery to the left. Talk to a man here and give him the Aquamarine Ore we found earlier in exchange for a *Prism Scale*!
+Enter the Sapphire Museum. There is a *Cherish Ball* in the trash to the right. Talk to the old man to begin the *Museum Quest*. Back outside, enter the Kristiline Eatery to the left. Talk to a man here and give him the Aquamarine Ore we found earlier in exchange for a *Prism Scale*!
 
 !shop("Kristiline Eatery", ["Lava Cookie"])
 
@@ -122,7 +122,7 @@ Talk to the Chalice on the left side of the area. Inspect the liquid first to ge
 
 Burst the bubble at the top! This marks the official beginning of the *Narcissa's Hauntings* quest, though this is all we can do in it for now.
 
-Make your way all the way back to Kristiline Town. Reenter the museum and choose which sculpture you prefer. Completing the *Museum Quest*, you'll get $10,000. There is a *Cherish Ball* in the trash to the right.
+Make your way all the way back to Kristiline Town. Reenter the museum and choose which sculpture you prefer. Completing the *Museum Quest*, you'll get $10,000.
 
 The Kristiline Help Center is closed, but we can learn about its requests via the Kakori Village Help Center. There's a quiz event, something involving a princess, and a quest from the Ranger HQ. Only the first one is completable right now.
 
@@ -147,7 +147,7 @@ Now we will proceed with the story. Talk to Aelita in Kristiline Town when you'r
 
 !battle(["Aelita", :STUDENT, 4], "Beach Field")
 
-You'll need to choose a third character to join you in the upcoming journey. You can choose Reina, Kreiss, or Adam. Talk to Aelita to go to Sheridan. Inside the Sensei's house, talk to Texen, then head upstairs for a 3v3 battle.
+You'll need to choose a third character to join you in the upcoming journey. You can choose Reina, Kreiss, or Adam (Crawli will decline). Talk to Aelita to go to Sheridan. Inside the Sensei's house, talk to Texen, then head upstairs for a tag battle.
 
 !partner(["Aelita",:STUDENT,1])
 
@@ -279,7 +279,7 @@ Catch **Shadow Purugly**. Press the button and go down the ladder. In these ches
 
 Back outside, use the stabilizer on the whirlpool to fight **Qwilfish (Hisuian)**! Pick up a *Soft Sand* and *Black Prism* beyond, plus a hidden *Rare Candy*! There's also a **Veluza (Aevian)** here! 
 
-Take the time to return to the entrance to Route 6 from Jynnobi Pass. Exit and reenter (the battleships work too) until you see a particle effect dropping from the sky - if you do, this is "Starfall Weather"! With Starfall Weather in the sky, take the first north to find **Swalot**! Continue north, then land on Clobbo Peak Island to the northwest. Pick up the *Exp. Candy L* and catch **Chansey**! 
+Exit and reenter the previous battleship until you see a particle effect dropping from the sky - if you do, this is "Starfall Weather"! With Starfall Weather in the sky, take the first north to find **Swalot**! Continue north, then land on Clobbo Peak Island to the northwest. Pick up the hidden *Ether* as well as the *Exp. Candy L* and catch **Chansey**! 
 
 Up from here, on the island with the Xen member, you'll find a hidden *Exp. Candy L* and Poliwag #6 for the *Poliwag Quest*!
 
@@ -297,7 +297,11 @@ Get the *Emotion Powder* as you walk in. You'll be given the quest *Save Amber*,
 
 !enc(139, nil, ["Old", "Good"], "Valor Mountain (Neutral)")
 
-Surf to the top to get a hidden *Max Repel*. Head to the upper left and go up the ladder. Go forward.
+Surf to the top to get a hidden *Max Repel*. Head to the upper left and go up the ladder. Surf down and right.
+
+**ZCell 077: Valor Mountain (Neutral)**
+
+!img("zcell077.png")
 
 !battle(["Damen",:XENANALYST_M,0], "Cave Field")
 
@@ -319,11 +323,11 @@ We don't have to **Save Amber**, but in this section we will. Head down the left
 
 On the left, use your new Blast Powder to reach:
 
-**ZCell 077: Chamber of Awakening**
+**ZCell 078: Chamber of Awakening**
 
-!img("zcell077.png")
+!img("zcell078.png")
 
-Stand in the circle for another titanic battle!
+If you don't want to save Amber, you can leave now, otherwise, stand in the circle for another titanic battle!
 
 !partner(["Venam",:LEADER_VENAM,3])
 
@@ -364,9 +368,9 @@ Back downstairs, try to leave through the top and you'll get teased again. Try t
 
 Head back down from here, and you'll find:
 
-**ZCell 078: Valor Mountain (Neutral)**
+**ZCell 079: Valor Mountain (Neutral)**
 
-!img("zcell078.png")
+!img("zcell079.png")
 
 You can also get **Heracross** if you go down and through the barricade.
 
@@ -382,9 +386,9 @@ Pick up the *Hyper Potion* and go up the ladder. Loop your way around to the lef
 
 Grab *TM147 Tail Slap* hiding behind the Ice Source Crystal, then activate it. To the left, you'll find:
 
-**ZCell 079: Valor Mountain (Cool)**
+**ZCell 080: Valor Mountain (Cool)**
 
-!img("zcell079.png")
+!img("zcell080.png")
 
 Make your way around and up.
 
@@ -398,9 +402,9 @@ Head down and right, then drift across to find **Vulpix**! Give it a Gourmet Tre
 
 By clicking each crystal in succession, make your way to the top of the room. Back at the top of the room, fall down the hole to the left. You'll find:
 
-**ZCell 080: Valor Mountain (Cool)**
+**ZCell 081: Valor Mountain (Cool)**
 
-!img("zcell080.png")
+!img("zcell081.png")
 
 Fall down the hole again, then proceed all the way through the barricade and back up the mountain. This time, take the ladder at the top. Exit to the Valor Cliffside.
 
@@ -408,13 +412,18 @@ Fall down the hole again, then proceed all the way through the barricade and bac
 
 If we proceed without having saved Amber, we will get (+10 Renegade Points).
 
+**Relationship Point Choices**:
+- Talk to Venam on Valor's lowest floor, don't save Amber, reach the Cliffside (-3 Venam)
+
+(I'll also note that if you didn't save Amber, you can return to the Chamber of Awakening in Valor's basement to get the *V.G.C.R. Key*.)
+
 !enc(175, ["Grass", "Fishing", "Surfing"], ["Old", "Good"])
 
 Pick up hidden *HP Up* and *Blast Powder*. 
 
-**ZCell 081: Valor Cliffside**
+**ZCell 082: Valor Cliffside**
 
-!img("zcell081.png")
+!img("zcell082.png")
 
 Head left to fight:
 
@@ -423,11 +432,6 @@ Head left to fight:
 !battle(["Eli and Sharon",:MISFORTUNATEDUO,10], "Mountain Field")
 
 Time for another fight with Eli and Sharon. This is a 12v10 with the help of Venam. Make sure Gyarados doesn't set up!
-
-Head down from here.
-
-**Relationship Point Choices**:
-- Talk to Venam on Valor's lowest floor, don't save Amber, reach the Cliffside (-3 Venam)
 
 Head up and into the next room. Grab *TM134 Rock Blast*.
 
@@ -440,23 +444,19 @@ Head up and into the next room. Grab *TM134 Rock Blast*.
 
 Activate the fire crystal here, then return to the main dungeon through the cliffside. On the right side, you'll find:
 
-**ZCell 082: Valor Mountain (Warm)**
-
-!img("zcell082.png")
-
-Head down and go to the left. Drift across then jump in the hole twice. Talk to **Growlithe (Hisuian)** and give it a Gourmet Treat for a battle. Plus:
-
 **ZCell 083: Valor Mountain (Warm)**
 
 !img("zcell083.png")
 
-Next, head up at the top of this room to reenter the blockade. Upstairs the rightmost door will be open now, head outside and feed **Tepig** five Gourmet Treats for a chance to battle it.
+Head down and go to the left. Drift across then jump in the hole twice. Talk to **Growlithe (Hisuian)** and give it a Gourmet Treat for a battle. Plus:
 
-Head back to the cliffside (there's now a warp between Valor Cliffside and Valor Shore, it might be easiest to take the warp) and enter the room beyond. Interact with the neutral crystal, then head back into the dungeon via the cliffside once more. On the left, surf and fall down the hole. Pick up a hidden *Rare Candy*, then fall down the other hole and grab the *Leaf Stone* at the bottom! Jump down the ledge, and head up the ladder here. On the right:
-
-**ZCell 084: Valor Mountain (Neutral)**
+**ZCell 084: Valor Mountain (Warm)**
 
 !img("zcell084.png")
+
+Next, head up at the top of this room to reenter the blockade. Upstairs the rightmost door will be open now, head outside and feed **Tepig** five Gourmet Treats for a chance to battle it.
+
+Head back to the cliffside (there's now a warp between Valor Cliffside and Valor Shore, it might be easiest to take the warp) and enter the room beyond. Interact with the neutral crystal, then head back into the dungeon via the cliffside once more. On the left, surf and fall down the hole. Pick up a hidden *Rare Candy*, then fall down the other hole and grab the *Leaf Stone* at the bottom! Jump down the ledge, and head up the ladder here.
 
 One. More. Climb. To the top of the mountain. With the neutral crystal still engaged, head down and this time to the right once you cross the ladder. Pickup the *Volcanic Top Field Readout*!
 
@@ -486,10 +486,12 @@ In the beach area, follow the path.
 
 [New Game+ Contents](#chapter-8-ng-part-1)
 
+Afterwards, return to the top of the mountain, collecting the souls as you go. You can catch **Abra**, along the way!
+
 **Relationship Point Choices**:
 - It's true... she lied (-3 Crescent)
 
-Afterwards, return to the top of the mountain, collecting the souls as you go. You can catch **Abra**, along the way! Follow the path through Rift Distortion!
+Talk to Valarie, then follow the path through Rift Distortion!
 
 !battle(["???", :ALGRISELDA, 0], "Wasteland")
 
@@ -576,7 +578,7 @@ Take Heart will increase its Special Attack and Special Defense, making it hit v
 
 I recommend lowering its other stats, namely Speed and potentially Defense. It has no way to recover or raise these, so if you're able to get off a Scary Face and a Screech you can probably just one-shot the rest of its health bars.
 
-With that out of the way, return to the Isle of Angels bridge. Return to her house and go up. The quest will be done - head back inside to get the *Phione Crest* from the father.
+With that out of the way, return to the Isle of Angels bridge and talk to Odessa. Return to her house and go up. The quest will be done - head back inside to get the *Phione Crest* from the father.
 
 ### Infinite Potential
 
@@ -644,7 +646,7 @@ You will then be able to battle and catch **Rowlet**. Cute!
 
 We've got business on Floria Island! Take the boat from Kakori to Gearen. Talk to Ayuda in the Help Center - for getting 75 Zygarde Cells we will get a *Cell Imprint* and *Safety Goggles*! Our next threshold is 100.
 
-Enter the Magnolia library and talk to Zumi again. Now that we have Mareep, we will be given a **Mareep (Aevian)** as well at 6 *Exp. Candy M*. Our next target for *PictoZumi* is Toxel.
+Enter the Magnolia library and talk to Zumi again. Now that we have Mareep, we will be given a **Mareep (Aevian)** as well as 6 *Exp. Candy M*. Our next target for *PictoZumi* is Toxel.
 
 Next, take the truck to Sheridan. Grab something from the PC with either Dark Pulse or Night Daze: the Lv. 50 Spiritomb we caught earlier comes with the former. Make your way to Route 3's Phasial Cave, and take the ladder across some water in the bottom right to return to the Poliwag area. Now that we've found all six, we can catch **Poliwag**! In the main area of the cave, you can use Rock Climb to reach a new ladder. Use Dark Pulse in this area to transform the field. Across the bridge is an *Ability Capsule* and the *Scolipite*, as well as the *Dark Crystal Cavern Field Readout* and another Gimmighoul with *100 Gimmighoul Coins*!
 
@@ -654,7 +656,7 @@ Take the time to ensure you have Metal Powder, a Poke Ball, and 3 Cell Batteries
 
 !img("zcell089.png")
 
-Head down to the corrupted cave area. Take the first Magma Drift path to reach the *Corrupted Cave Field Readout*! Backtrack to the land and go southeast.Magma Drift here and follow the path to a hidden *Poison Barb* and eventually **Aevian Paras**!
+Head down to the corrupted cave area. Take the first Magma Drift path to reach the *Corrupted Cave Field Readout*! Backtrack to the land and go southeast. Magma Drift here and follow the path to a hidden *Poison Barb* and eventually **Aevian Paras**!
 
 Now that we have Madelis' key, enter the ladder up and right from the Sheridan Arena entrance to reach the V.G.C.R. Use the key on the right and enter this room.
 

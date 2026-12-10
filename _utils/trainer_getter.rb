@@ -21,7 +21,7 @@ class TrainerGetter
   end
 
   def generate_trainer_markdown(trainer_id, field = nil, second_trainer_id = nil, type_mod = 0, name_ext = '')
-    
+
     # a cursed workaround 
     if trainer_id.class == Array 
       trainer_id[0] = trainer_id[0].gsub("okemon", "okémon") # workaround for the cursed e character I can't just type
@@ -151,6 +151,13 @@ class TrainerGetter
     else
       list_of_mons = (trainer_data[:mons] || []) + 
                     (trainer_data[:setParty] || [])
+      
+      # when trainer is a boss with reinforcements, see Umbral Karrina
+      if list_of_mons[0][:boss]
+        fight_is_boss = true
+        boss = list_of_mons[0][:boss]
+        list_of_mons += (@bossHash[boss][:sosDetails]&.dig(:moninfos)&.values || [])
+      end
 
       if second_trainer_data
         list_of_mons += (second_trainer_data[:mons] || []) + (second_trainer_data[:setParty] || [])
@@ -245,12 +252,19 @@ class TrainerGetter
         oper, shields = boss_data[:sosDetails][:activationRequirement].split(" ").slice(1,2)
         refresh = boss_data[:sosDetails][:refreshingRequirement]
         cont = boss_data[:sosDetails][:continuous] != nil
+        reinforce_num = boss_data[:sosDetails][:totalMonCount] || 0
+        if reinforce_num > 0
+          # Hack to only display continuous if there isn't a cap
+          cont = false
+        end
+
         shield_text = case oper
           when "<" then "Less than #{shields} Shield(s)"
           when "<=" then "Less than #{shields.to_i + 1} Shield(s)"
           when "==" then "Exactly #{shields} Shield(s)"
         end
-        mon_details_parts.push("Appears: #{shield_text} #{cont ? " (Continuous)" : ""}")
+
+        mon_details_parts.push("Appears: #{shield_text}#{cont ? " (Continuous)" : ""}#{reinforce_num >= 0 ? " (Halts after #{reinforce_num} reinforcements)" : ""}")
         mon_details_parts.push("Refreshes when boss @ #{refresh.join(", ")} shields") if refresh
       end        
       
@@ -394,26 +408,50 @@ class TrainerGetter
           if effs[:statDropCure]
             eff_strs.push("Boss's stat drops are cured")
           end
+          if effs[:statBoostRefresh]
+            eff_strs.push("Boss's stat boosts are reset")
+          end
+          if effs[:statChangeRefresh]
+            eff_strs.push("Boss's stat changes are cancelled")
+          end
           if effs[:playerEffects]
-            eff_strs.push("Effect added to player's side: #{effs[:playerEffects].to_s.gsub(/([a-z])([A-Z])/, '\1 \2')}") 
+            effs[:playerEffects].each do |k, v|
+              key = k
+              next if k == :FutureSightMove || k == :LockOnTarget
+              modifier = v[0] # Some kind of modifier... true/false or an integer
+              move = v[1] # The move in question, but not always?
+              text = v[2] # Unused for my purposes, this is usually a message
+              mod_string = modifier.is_a?(Integer) ? " (#{modifier} turns)" : ""
+              out = "#{key.to_s.gsub(/([a-z])([A-Z])/, '\1 \2')}#{mod_string}"
+              eff_strs.push("Effect added to player's side: #{out}")
+            end
           end
           if effs[:stateChanges]
             eff_strs.push("Effect added to battle: #{effs[:stateChanges].to_s.gsub(/([a-z])([A-Z])/, '\1 \2')}")
           end
           if effs[:playersideChanges]
-            if effs[:playersideChanges].class == Array
-              eff_strs.push("Effects added to player side: #{effs[:playersideChanges].join(', ').gsub(/([a-z])([A-Z])/, '\1 \2')}") 
-            else
-              eff_strs.push("Effect added to player side: #{effs[:playersideChanges].to_s.gsub(/([a-z])([A-Z])/, '\1 \2')}") 
+            effs[:playersideChanges].each do |k, v|
+              key = k
+              next if k == :FutureSightMove || k == :LockOnTarget
+              modifier = v[0] # Some kind of modifier... true/false or an integer
+              move = v[1] # The move in question
+              text = v[2] # Unused for my purposes, this is usually a message
+              mod_string = modifier.is_a?(Integer) ? " (#{modifier} layers)" : ""
+              out = "#{key.to_s.gsub(/([a-z])([A-Z])/, '\1 \2')}#{mod_string}"
+              eff_strs.push("Effect added to player's side: #{out}")
             end
           end
           if effs[:bosssideChanges]
-            if effs[:bosssideChanges].class == Array
-              eff_strs.push("Effects added to boss's side: #{effs[:bosssideChanges].join(', ').gsub(/([a-z])([A-Z])/, '\1 \2')}") 
-            else
-              eff_strs.push("Effect added to boss's side: #{effs[:bosssideChanges].to_s.gsub(/([a-z])([A-Z])/, '\1 \2')}") 
-            end
-          end
+            effs[:bosssideChanges].each do |k, v|
+              key = k
+              next if k == :FutureSightMove || k == :LockOnTarget
+              modifier = v[0] # Some kind of modifier... true/false or an integer
+              move = v[1] # The move in question
+              text = v[2] # Unused for my purposes, this is usually a message
+              mod_string = modifier.is_a?(Integer) ? " (#{modifier} turns)" : ""
+              out = "#{key.to_s.gsub(/([a-z])([A-Z])/, '\1 \2')}#{mod_string}"
+              eff_strs.push("Effect added to boss's side: #{out}")
+            end          end
           if effs[:itemchange]
             eff_strs.push("Boss's held item becomes #{@itemHash[effs[:itemchange]][:name]}")
           end
@@ -482,9 +520,9 @@ class TrainerGetter
                   turns, move = act[:playerEffectsduration]
                   eff_strs.push("#{ts}Effect added to player's side: #{@moveHash[move][:name]} impacting in #{turns} turns") 
                 elsif act[:playerEffects].class == Array
-                  eff_strs.push("#{ts}Effects added to player side: #{act[:playerEffects][0].to_s.gsub(/([a-z])([A-Z])/, '\1 \2')}") 
+                  eff_strs.push("#{ts}Effects added to player's side: #{act[:playerEffects][0].to_s.gsub(/([a-z])([A-Z])/, '\1 \2')}") 
                 else
-                  eff_strs.push("#{ts}Effect added to player side: #{act[:playerEffects].to_s.gsub(/([a-z])([A-Z])/, '\1 \2')}") 
+                  eff_strs.push("#{ts}Effect added to player's side: #{act[:playerEffects].to_s.gsub(/([a-z])([A-Z])/, '\1 \2')}") 
                 end
               end
               if act[:bossStatChanges] 
