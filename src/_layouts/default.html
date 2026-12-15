@@ -2,7 +2,6 @@
 <html lang="{{ site.lang | default: "en-US" }}">
 
   <head>
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
     <meta charset='utf-8'>
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width,maximum-scale=2">
@@ -11,10 +10,15 @@
 {% seo %}
     {% include head-custom.html %}
 
-    {% include analytics.html %} 
+    {% include analytics.html %}
   </head>
 
-  <body>
+  <body{% if page.body_class %} class="{{ page.body_class }}"{% endif %}>
+    <script>
+      if (localStorage.getItem("nightMode") === "enabled") {
+        document.body.classList.add("night-mode");
+      }
+    </script>
 
     <!-- HEADER -->
     <div id="header_wrap" class="outer">
@@ -30,12 +34,12 @@
                 View on GitHub
               </a>
             {% endif %}
-            <button id="nightModeToggle">
+            <button id="nightModeToggle" type="button" aria-label="Toggle night mode">
               <img src="/assets/images/day.png" alt="Day Mode Icon" class="banner-icon" id="nightModeIcon">
-            </button>          
+            </button>
           </div>
-          
-          <a href = "/"><h1 id="project_title">{{ site.title | default: site.github.repository_name }}</h1></a>
+
+          <a href="/"><h1 id="project_title">{{ site.title | default: site.github.repository_name }}</h1></a>
           <h2 id="project_tagline">{{ site.description | default: site.github.project_tagline }}</h2>
 
           {% if site.show_downloads %}
@@ -53,7 +57,7 @@
         {{ content }}
       </section>
     </div>
-    <button onclick="topFunction()" id="toTopButton" title="Go to top">Top</button>
+    <button type="button" id="toTopButton" title="Go to top">Top</button>
 
     <!-- FOOTER  -->
     <div id="footer_wrap" class="outer">
@@ -64,6 +68,6 @@
         <p>Published with <a href="https://pages.github.com">GitHub Pages</a></p>
       </footer>
     </div>
+    <script src="/assets/js/myscripts.js" defer></script>
   </body>
-  <script src="/assets/js/myscripts.js"></script>
 </html>

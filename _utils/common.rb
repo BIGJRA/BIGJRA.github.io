@@ -1,6 +1,10 @@
 require 'json'
 require 'yaml'
-require 'nokogiri'
+begin
+  require 'nokogiri'
+rescue LoadError
+  # Nokogiri is only required for full game-data generation, not --no-game-data preview mode.
+end
 require 'date'
 
 UTILS_DIR = File.dirname(File.expand_path(__FILE__))
