@@ -1,0 +1,93 @@
+---
+layout: default
+---
+{% assign chapters_key = page.game_key | append: "_chapters" %}
+{% assign chapters_list = site.data[chapters_key] %}
+
+<div class="chapter-layout">
+  <div class="chapter-mobile-bar">
+    <button type="button" id="tocMobileToggle" class="toc-toggle-btn" aria-expanded="false" aria-controls="tocSidebar">
+      ☰ Chapters &amp; Contents
+    </button>
+    <a class="toc-hub-pill" href="{{ page.game_url }}">All {{ page.game_name }} Chapters</a>
+  </div>
+
+  <aside id="tocSidebar" class="toc-sidebar" aria-label="Chapter Navigation">
+    <div class="toc-sidebar-header">
+      <a class="toc-back-link" href="{{ page.game_url }}">&larr; {{ page.game_name }} Hub</a>
+      <button type="button" id="tocCollapseToggle" class="toc-collapse-btn" title="Collapse sidebar" aria-label="Collapse sidebar">&laquo;</button>
+    </div>
+
+    <div class="sidebar-search-container" data-search-index="{{ page.search_index }}">
+      <input type="search" class="walkthrough-search-input" placeholder="Jump to section..." aria-label="Search {{ page.game_name }} sections" autocomplete="off" />
+      <div class="walkthrough-search-results" hidden></div>
+    </div>
+
+    {% if chapters_list %}
+    <div class="chapter-switcher-wrap">
+      <label for="chapterSwitcher" class="chapter-switcher-label">Chapter</label>
+      <select id="chapterSwitcher" class="chapter-switcher">
+        {% assign current_group = "" %}
+        {% for ch in chapters_list %}
+          {% if ch.group != current_group %}
+            {% if current_group != "" %}</optgroup>{% endif %}
+            <optgroup label="{{ ch.group | escape }}">
+            {% assign current_group = ch.group %}
+          {% endif %}
+          <option value="{{ ch.url }}"{% if ch.slug == page.chapter_slug %} selected{% endif %}>{{ ch.title | escape }}</option>
+        {% endfor %}
+        {% if current_group != "" %}</optgroup>{% endif %}
+      </select>
+    </div>
+    {% endif %}
+
+    {% if page.toc and page.toc.size > 0 %}
+    <div class="chapter-toc-wrap">
+      <div class="chapter-toc-title">On This Page</div>
+      <ul class="chapter-toc-list">
+        {% for item in page.toc %}
+        <li class="toc-item toc-level-{{ item.level }}">
+          <a href="#{{ item.anchor }}" data-toc-anchor="{{ item.anchor }}">{{ item.title | escape }}</a>
+        </li>
+        {% endfor %}
+      </ul>
+    </div>
+    {% endif %}
+  </aside>
+
+  <button type="button" id="tocExpandToggle" class="toc-expand-btn" title="Show sidebar" aria-label="Show sidebar" hidden>&raquo; TOC</button>
+
+  <article class="chapter-body">
+    <nav class="chapter-nav-bar chapter-nav-top" aria-label="Chapter pagination">
+      {% if page.prev_url %}
+        <a class="chapter-nav-btn chapter-nav-prev" href="{{ page.prev_url }}">&larr; {{ page.prev_title | escape }}</a>
+      {% else %}
+        <span class="chapter-nav-spacer"></span>
+      {% endif %}
+      <a class="chapter-nav-btn chapter-nav-hub" href="{{ page.game_url }}">Table of Contents</a>
+      {% if page.next_url %}
+        <a class="chapter-nav-btn chapter-nav-next" href="{{ page.next_url }}">{{ page.next_title | escape }} &rarr;</a>
+      {% else %}
+        <span class="chapter-nav-spacer"></span>
+      {% endif %}
+    </nav>
+
+    <div class="chapter-content">
+      {{ content }}
+    </div>
+
+    <nav class="chapter-nav-bar chapter-nav-bottom" aria-label="Chapter pagination">
+      {% if page.prev_url %}
+        <a class="chapter-nav-btn chapter-nav-prev" href="{{ page.prev_url }}">&larr; {{ page.prev_title | escape }}</a>
+      {% else %}
+        <span class="chapter-nav-spacer"></span>
+      {% endif %}
+      <a class="chapter-nav-btn chapter-nav-hub" href="{{ page.game_url }}">Table of Contents</a>
+      {% if page.next_url %}
+        <a class="chapter-nav-btn chapter-nav-next" href="{{ page.next_url }}">{{ page.next_title | escape }} &rarr;</a>
+      {% else %}
+        <span class="chapter-nav-spacer"></span>
+      {% endif %}
+    </nav>
+  </article>
+</div>

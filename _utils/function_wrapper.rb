@@ -1,3 +1,4 @@
+require 'cgi'
 require_relative 'common'
 require_relative 'encounter_getter'
 require_relative 'shop_getter'
@@ -75,7 +76,7 @@ class FunctionWrapper
   end
 
   def generate_image_markdown(filename)
-    "<img class=\"tabImage\" src=\"/assets/images/#{@game}/#{filename}\"/>"
+    "<img class=\"tabImage\" src=\"/assets/images/#{@game}/#{filename}\" loading=\"lazy\" decoding=\"async\"/>"
   end
 
   def generate_mining_markdown
@@ -492,6 +493,63 @@ class FunctionWrapper
 
   def generate_xt_pool_markdown(tier)
     @encGetter.generate_xt_pool_markdown(tier)
+  end
+end
+
+# Lightweight wrapper used when running in --no-game-data preview mode.
+# Renders real lazy-loaded images while substituting placeholders for script-driven tables.
+class PreviewFunctionWrapper
+  BATTLE_MACROS = %w[
+    battle dbattle boss partner newself
+    btsinglesboss btdoublesboss ttbattles
+  ].freeze
+
+  def initialize(game)
+    @game = game
+    @cache = {}
+  end
+
+  def evaluate_function_from_string(s)
+    s = s.strip[1..-2]
+    func_shortname, args = s.split('(', 2)
+    cache_key = "#{func_shortname}(#{args})"
+    return @cache[cache_key] if @cache.include?(cache_key)
+
+    res = if func_shortname == 'img'
+            filename = eval("[#{args}]").first
+            "<img class=\"tabImage\" src=\"/assets/images/#{@game}/#{filename}\" loading=\"lazy\" decoding=\"async\"/>\n"
+          elsif BATTLE_MACROS.include?(func_shortname)
+            label = args ? args.strip.gsub(/\s+/, ' ') : func_shortname
+            <<~HTML
+              <div class="trainer_section">
+                <table>
+                  <thead class="table-header">
+                    <tr>
+                      <th colspan="3" class="header-th">
+                        <div><strong>Preview Battle (#{func_shortname}: #{CGI.escapeHTML(label)})</strong><div>Field: Preview Mode</div></div>
+                        <div class="show-hide-container"><span class="show-hide-text" style="cursor: pointer;">[show]</span></div>
+                      </th>
+                    </tr>
+                    <tr>
+                      <th style="text-align: center; vertical-align: middle">Pokemon</th>
+                      <th style="text-align: center; vertical-align: middle">Moves</th>
+                      <th style="text-align: center; vertical-align: middle">Stat Info</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td colspan="3"><em>Battle data is populated during full build with game scripts.</em></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            HTML
+          else
+            "<div class=\"preview-placeholder\"><em>[Game data: #{CGI.escapeHTML(func_shortname)} — built with game scripts in CI]</em></div>\n"
+          end
+
+    @cache[cache_key] = res
+    res
   end
 end
 

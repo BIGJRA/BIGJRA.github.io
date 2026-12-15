@@ -1,0 +1,19 @@
+# Changelog
+
+All notable changes to this project will be documented in this file.
+
+## [0.1.0] - 2026-12-15
+
+### Added
+- Replaced monolithic single-page walkthroughs with fast Game Hub pages (`/reborn/`, `/rejuvenation/`, `/desolation/`) and paginated per-chapter pages (`/<game>/<chapter-slug>/`).
+- Added a sticky collapsible Table of Contents sidebar on desktop (with mobile drawer toggle) featuring a chapter switcher dropdown, active-section scroll highlight, and top/bottom Previous & Next chapter navigation.
+- Added lightweight per-game heading & section search (`src/assets/data/<game>-search.json`) accessible from each Game Hub and chapter sidebar.
+- Added `--no-game-data` preview mode to `wt_generator.rb` and `Rakefile` (`rake generate_preview_all`, `rake preview`) for building and previewing without the private game scripts repositories.
+
+### Changed
+- Updated `.gitignore` to exclude generated chapter/search artifacts, local editor configs, and `test_local.bat`.
+- Rewrote cross-chapter `#anchor` links at generation time to point to `/<game>/<target-chapter>/#<anchor>`.
+- Fixed Rejuvenation Chapter 16 Paragon/Renegade slug collision (`chapter-16-paragon` and `chapter-16-renegade`).
+- Removed jQuery and replaced `src/assets/js/myscripts.js` with lightweight vanilla JS using event delegation and passive `requestAnimationFrame`-throttled scroll handling.
+- Moved trainer table initial collapse state to CSS (`.trainer_section`) and added `content-visibility: auto` to heavy table containers.
+- Added `loading="lazy" decoding="async"` to walkthrough and encounter images.

@@ -20,3 +20,8 @@ _scripts_deso
 src/reborn-chapters/
 src/rejuv-chapters/
 src/deso-chapters/
+src/_data/
+src/assets/data/
+.gemini/
+.antigravity/
+test_local.bat

@@ -2,8 +2,12 @@ require 'rake'
 require 'json'
 require 'fileutils'
 
-require 'dotenv'
-Dotenv.load
+begin
+  require 'dotenv'
+  Dotenv.load
+rescue LoadError
+  # dotenv is optional for preview tasks
+end
 
 CONFIG_FILE = ".scripts_versions.json"
 
@@ -63,3 +67,24 @@ task :generate_deso do
   dir = ensure_scripts_repo("deso")
   sh "ruby wt_generator.rb deso #{dir} src/deso.md"
 end
+
+desc "Generate preview Markdown for Reborn (no game scripts required)"
+task :generate_preview_reborn do
+  sh "ruby wt_generator.rb reborn --no-game-data src/reborn.md"
+end
+
+desc "Generate preview Markdown for Rejuvenation (no game scripts required)"
+task :generate_preview_rejuv do
+  sh "ruby wt_generator.rb rejuv --no-game-data src/rejuv.md"
+end
+
+desc "Generate preview Markdown for Desolation (no game scripts required)"
+task :generate_preview_deso do
+  sh "ruby wt_generator.rb deso --no-game-data src/deso.md"
+end
+
+desc "Generate preview Markdown for all games (no game scripts required)"
+task generate_preview_all: %i[generate_preview_reborn generate_preview_rejuv generate_preview_deso]
+
+desc "Generate preview Markdown for all games and serve locally"
+task preview: %i[generate_preview_all serve]

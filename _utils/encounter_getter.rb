@@ -143,6 +143,8 @@ class EncounterGetter
           th = doc.create_element('th', class: 'table_header', style: 'text-align: center')
           image = doc.create_element('img', class: 'encounter_image', alt: TYPE_IMGS[type])
           image['src'] = "/assets/images/#{TYPE_IMGS[type]}.png"
+          image['loading'] = 'lazy'
+          image['decoding'] = 'async'
           th.add_child(image)
           thead_row_extended.add_child(th)
         end
