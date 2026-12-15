@@ -12,6 +12,7 @@ All notable changes to this project will be documented in this file.
 
 ### Changed
 - Updated `.gitignore` to exclude generated chapter/search artifacts, local editor configs, and `test_local.bat`.
+- Updated `.github/workflows/jekyll-gh-pages.yml` to fall back to `--no-game-data` when `PRIVATE_REPO_PAT` / `PRIVATE_REPO_GIT_URL` secrets are unset (allowing builds on forks).
 - Rewrote cross-chapter `#anchor` links at generation time to point to `/<game>/<target-chapter>/#<anchor>`.
 - Fixed Rejuvenation Chapter 16 Paragon/Renegade slug collision (`chapter-16-paragon` and `chapter-16-renegade`).
 - Removed jQuery and replaced `src/assets/js/myscripts.js` with lightweight vanilla JS using event delegation and passive `requestAnimationFrame`-throttled scroll handling.

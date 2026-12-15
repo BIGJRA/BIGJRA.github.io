@@ -43,56 +43,65 @@ jobs:
           echo "rejuv=$REJUV" >> $GITHUB_OUTPUT
           echo "deso=$DESO" >> $GITHUB_OUTPUT
 
-      - name: Checkout private repository for Reborn scripts
+      - name: Generate Reborn walkthrough
         env:
           PRIVATE_REPO_PAT: ${{ secrets.PRIVATE_REPO_PAT }}
           PRIVATE_REPO_GIT_URL: ${{ secrets.PRIVATE_REPO_GIT_URL }}
           REBORN_COMMIT: ${{ steps.versions.outputs.reborn }}
         run: |
-          git clone https://x-access-token:${PRIVATE_REPO_PAT}@${PRIVATE_REPO_GIT_URL} ./_scripts_reborn
-          cd _scripts_reborn
-          if [ -n "$REBORN_COMMIT" ]; then
-            echo "Checking out commit $REBORN_COMMIT for Reborn"
-            git checkout $REBORN_COMMIT
+          if [ -n "$PRIVATE_REPO_PAT" ] && [ -n "$PRIVATE_REPO_GIT_URL" ]; then
+            git clone https://x-access-token:${PRIVATE_REPO_PAT}@${PRIVATE_REPO_GIT_URL} ./_scripts_reborn
+            cd _scripts_reborn
+            if [ -n "$REBORN_COMMIT" ]; then
+              echo "Checking out commit $REBORN_COMMIT for Reborn"
+              git checkout $REBORN_COMMIT
+            fi
+            cd ..
+            ruby wt_generator.rb reborn ./_scripts_reborn src/reborn.md
+          else
+            echo "PRIVATE_REPO_PAT / PRIVATE_REPO_GIT_URL not set; building Reborn in --no-game-data mode."
+            ruby wt_generator.rb reborn --no-game-data src/reborn.md
           fi
-          cd ..
 
-      - name: Run wt_generator.rb for Reborn
-        run: ruby wt_generator.rb reborn ./_scripts_reborn src/reborn.md
-
-      - name: Checkout private repository for Rejuv scripts
+      - name: Generate Rejuv walkthrough
         env:
           PRIVATE_REPO_PAT: ${{ secrets.PRIVATE_REPO_PAT }}
           PRIVATE_REPO_GIT_URL: ${{ secrets.PRIVATE_REPO_GIT_URL }}
           REJUV_COMMIT: ${{ steps.versions.outputs.rejuv }}
         run: |
-          git clone https://x-access-token:${PRIVATE_REPO_PAT}@${PRIVATE_REPO_GIT_URL} ./_scripts_rejuv
-          cd _scripts_rejuv
-          if [ -n "$REJUV_COMMIT" ]; then
-            echo "Checking out commit $REJUV_COMMIT for Rejuv"
-            git checkout $REJUV_COMMIT
+          if [ -n "$PRIVATE_REPO_PAT" ] && [ -n "$PRIVATE_REPO_GIT_URL" ]; then
+            git clone https://x-access-token:${PRIVATE_REPO_PAT}@${PRIVATE_REPO_GIT_URL} ./_scripts_rejuv
+            cd _scripts_rejuv
+            if [ -n "$REJUV_COMMIT" ]; then
+              echo "Checking out commit $REJUV_COMMIT for Rejuv"
+              git checkout $REJUV_COMMIT
+            fi
+            cd ..
+            ruby wt_generator.rb rejuv ./_scripts_rejuv src/rejuv.md
+          else
+            echo "PRIVATE_REPO_PAT / PRIVATE_REPO_GIT_URL not set; building Rejuv in --no-game-data mode."
+            ruby wt_generator.rb rejuv --no-game-data src/rejuv.md
           fi
-          cd ..
 
-      - name: Run wt_generator.rb for Rejuv
-        run: ruby wt_generator.rb rejuv ./_scripts_rejuv src/rejuv.md
-
-      - name: Checkout private repository for Deso scripts
+      - name: Generate Deso walkthrough
         env:
           PRIVATE_REPO_PAT: ${{ secrets.PRIVATE_REPO_PAT }}
           PRIVATE_REPO_GIT_URL: ${{ secrets.PRIVATE_REPO_GIT_URL }}
           DESO_COMMIT: ${{ steps.versions.outputs.deso }}
         run: |
-          git clone https://x-access-token:${PRIVATE_REPO_PAT}@${PRIVATE_REPO_GIT_URL} ./_scripts_deso
-          cd _scripts_deso
-          if [ -n "$DESO_COMMIT" ]; then
-            echo "Checking out commit $DESO_COMMIT for Deso"
-            git checkout $DESO_COMMIT
+          if [ -n "$PRIVATE_REPO_PAT" ] && [ -n "$PRIVATE_REPO_GIT_URL" ]; then
+            git clone https://x-access-token:${PRIVATE_REPO_PAT}@${PRIVATE_REPO_GIT_URL} ./_scripts_deso
+            cd _scripts_deso
+            if [ -n "$DESO_COMMIT" ]; then
+              echo "Checking out commit $DESO_COMMIT for Deso"
+              git checkout $DESO_COMMIT
+            fi
+            cd ..
+            ruby wt_generator.rb deso ./_scripts_deso src/deso.md
+          else
+            echo "PRIVATE_REPO_PAT / PRIVATE_REPO_GIT_URL not set; building Deso in --no-game-data mode."
+            ruby wt_generator.rb deso --no-game-data src/deso.md
           fi
-          cd ..
-
-      - name: Run wt_generator.rb for Deso
-        run: ruby wt_generator.rb deso ./_scripts_deso src/deso.md
 
       - name: Copy _config.yml into src
         run: cp ./_config.yml ./src/_config.yml
