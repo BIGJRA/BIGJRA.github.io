@@ -1119,3 +1119,75 @@ body.night-mode .chapter-toc-list a.is-active {
   border-left-color: #bb86fc;
   background: #272030;
 }
+
+/*******************
+Header Site Nav & Home CTA
+********************/
+
+#site_nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.site-nav-link {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #f2f2f2;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.site-nav-link:hover,
+.site-nav-link:focus {
+  background: rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.site-nav-link.is-active {
+  background: #0F79D0;
+  border-color: #0F79D0;
+  color: #ffffff;
+}
+
+.home-open-wrap {
+  margin-top: 12px;
+  text-align: center;
+}
+
+.home-open-btn {
+  display: inline-block;
+  padding: 8px 16px;
+  border-radius: 6px;
+  background: #0F79D0;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 15px;
+  text-decoration: none;
+}
+
+.home-open-btn:hover,
+.home-open-btn:focus {
+  background: #0b63ac;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+body.night-mode .site-nav-link.is-active,
+body.night-mode .home-open-btn {
+  background: #bb86fc;
+  border-color: #bb86fc;
+  color: #121212;
+}
+
+body.night-mode .home-open-btn:hover,
+body.night-mode .home-open-btn:focus {
+  background: #a46bf5;
+  color: #121212;
+}

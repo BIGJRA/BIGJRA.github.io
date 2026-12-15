@@ -42,6 +42,13 @@
           <a href="/"><h1 id="project_title">{{ site.title | default: site.github.repository_name }}</h1></a>
           <h2 id="project_tagline">{{ site.description | default: site.github.project_tagline }}</h2>
 
+          <nav id="site_nav" aria-label="Walkthrough Navigation">
+            <a href="/" class="site-nav-link{% if page.url == '/' %} is-active{% endif %}">Home</a>
+            <a href="/reborn/" class="site-nav-link{% if page.game_key == 'reborn' or page.url contains '/reborn/' %} is-active{% endif %}">Pokemon Reborn</a>
+            <a href="/rejuvenation/" class="site-nav-link{% if page.game_key == 'rejuv' or page.url contains '/rejuvenation/' %} is-active{% endif %}">Pokemon Rejuvenation</a>
+            <a href="/desolation/" class="site-nav-link{% if page.game_key == 'deso' or page.url contains '/desolation/' %} is-active{% endif %}">Pokemon Desolation</a>
+          </nav>
+
           {% if site.show_downloads %}
             <section id="downloads">
               <a class="zip_download_link" href="{{ site.github.zip_url }}">Download this project as a .zip file</a>
