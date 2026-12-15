@@ -11,6 +11,7 @@ All notable changes to this project will be documented in this file.
 - Added `--no-game-data` preview mode to `wt_generator.rb` and `Rakefile` (`rake generate_preview_all`, `rake preview`) for building and previewing without the private game scripts repositories.
 
 ### Changed
+- Updated `.gitignore` to exclude generated chapter/search artifacts, local editor configs, and `test_local.bat`.
 - Rewrote cross-chapter `#anchor` links at generation time to point to `/<game>/<target-chapter>/#<anchor>`.
 - Fixed Rejuvenation Chapter 16 Paragon/Renegade slug collision (`chapter-16-paragon` and `chapter-16-renegade`).
 - Removed jQuery and replaced `src/assets/js/myscripts.js` with lightweight vanilla JS using event delegation and passive `requestAnimationFrame`-throttled scroll handling.
