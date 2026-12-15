@@ -1,6 +1,8 @@
 (function () {
   "use strict";
 
+  const baseUrl = (document.body.getAttribute("data-baseurl") || "").replace(/\/+$/, "");
+
   // 1. Night mode initialization & toggle
   const nightModeToggle = document.getElementById("nightModeToggle");
   const nightModeIcon = document.getElementById("nightModeIcon");
@@ -8,7 +10,7 @@
   function syncNightModeIcon() {
     if (!nightModeIcon) return;
     const isNight = document.body.classList.contains("night-mode");
-    nightModeIcon.src = isNight ? "/assets/images/night.png" : "/assets/images/day.png";
+    nightModeIcon.src = baseUrl + (isNight ? "/assets/images/night.png" : "/assets/images/day.png");
     nightModeIcon.alt = isNight ? "Night Mode Icon" : "Day Mode Icon";
   }
 
@@ -245,7 +247,7 @@
             const meta = e.l === 1 ? e.g : e.c + " • " + e.g;
             return (
               '<a class="search-result-item" href="' +
-              escapeHtml(e.u) +
+              escapeHtml(baseUrl + e.u) +
               '">' +
               '<div class="search-result-title">' +
               escapeHtml(e.t) +

@@ -13,7 +13,7 @@
     {% include analytics.html %}
   </head>
 
-  <body{% if page.body_class %} class="{{ page.body_class }}"{% endif %}>
+  <body{% if page.body_class %} class="{{ page.body_class }}"{% endif %} data-baseurl="{{ site.baseurl }}">
     <script>
       if (localStorage.getItem("nightMode") === "enabled") {
         document.body.classList.add("night-mode");
@@ -25,28 +25,28 @@
         <header class="inner">
           <div id="banners">
             <a id="discord_banner" href="{{ site.discord.url }}">
-              <img src="/assets/images/discord_logo.png" alt="Discord Logo" class="banner-icon">
+              <img src="{{ '/assets/images/discord_logo.png' | relative_url }}" alt="Discord Logo" class="banner-icon">
               Join the Discord
             </a>
             {% if site.github.is_project_page %}
               <a id="forkme_banner" href="{{ site.github.repository_url }}">
-                <img src="/assets/images/blacktocat.png" alt="Fork Me Logo" class="banner-icon">
+                <img src="{{ '/assets/images/blacktocat.png' | relative_url }}" alt="Fork Me Logo" class="banner-icon">
                 View on GitHub
               </a>
             {% endif %}
             <button id="nightModeToggle" type="button" aria-label="Toggle night mode">
-              <img src="/assets/images/day.png" alt="Day Mode Icon" class="banner-icon" id="nightModeIcon">
+              <img src="{{ '/assets/images/day.png' | relative_url }}" alt="Day Mode Icon" class="banner-icon" id="nightModeIcon">
             </button>
           </div>
 
-          <a href="/"><h1 id="project_title">{{ site.title | default: site.github.repository_name }}</h1></a>
+          <a href="{{ '/' | relative_url }}"><h1 id="project_title">{{ site.title | default: site.github.repository_name }}</h1></a>
           <h2 id="project_tagline">{{ site.description | default: site.github.project_tagline }}</h2>
 
           <nav id="site_nav" aria-label="Walkthrough Navigation">
-            <a href="/" class="site-nav-link{% if page.url == '/' %} is-active{% endif %}">Home</a>
-            <a href="/reborn/" class="site-nav-link{% if page.game_key == 'reborn' or page.url contains '/reborn/' %} is-active{% endif %}">Pokemon Reborn</a>
-            <a href="/rejuvenation/" class="site-nav-link{% if page.game_key == 'rejuv' or page.url contains '/rejuvenation/' %} is-active{% endif %}">Pokemon Rejuvenation</a>
-            <a href="/desolation/" class="site-nav-link{% if page.game_key == 'deso' or page.url contains '/desolation/' %} is-active{% endif %}">Pokemon Desolation</a>
+            <a href="{{ '/' | relative_url }}" class="site-nav-link{% if page.url == '/' %} is-active{% endif %}">Home</a>
+            <a href="{{ '/reborn/' | relative_url }}" class="site-nav-link{% if page.game_key == 'reborn' or page.url contains '/reborn/' %} is-active{% endif %}">Pokemon Reborn</a>
+            <a href="{{ '/rejuvenation/' | relative_url }}" class="site-nav-link{% if page.game_key == 'rejuv' or page.url contains '/rejuvenation/' %} is-active{% endif %}">Pokemon Rejuvenation</a>
+            <a href="{{ '/desolation/' | relative_url }}" class="site-nav-link{% if page.game_key == 'deso' or page.url contains '/desolation/' %} is-active{% endif %}">Pokemon Desolation</a>
           </nav>
 
           {% if site.show_downloads %}
@@ -75,6 +75,6 @@
         <p>Published with <a href="https://pages.github.com">GitHub Pages</a></p>
       </footer>
     </div>
-    <script src="/assets/js/myscripts.js" defer></script>
+    <script src="{{ '/assets/js/myscripts.js' | relative_url }}" defer></script>
   </body>
 </html>

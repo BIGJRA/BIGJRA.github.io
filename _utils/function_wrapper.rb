@@ -76,7 +76,7 @@ class FunctionWrapper
   end
 
   def generate_image_markdown(filename)
-    "<img class=\"tabImage\" src=\"/assets/images/#{@game}/#{filename}\" loading=\"lazy\" decoding=\"async\"/>"
+    "<img class=\"tabImage\" src=\"{{ '/assets/images/#{@game}/#{filename}' | relative_url }}\" loading=\"lazy\" decoding=\"async\"/>"
   end
 
   def generate_mining_markdown
@@ -517,7 +517,7 @@ class PreviewFunctionWrapper
 
     res = if func_shortname == 'img'
             filename = eval("[#{args}]").first
-            "<img class=\"tabImage\" src=\"/assets/images/#{@game}/#{filename}\" loading=\"lazy\" decoding=\"async\"/>\n"
+            "<img class=\"tabImage\" src=\"{{ '/assets/images/#{@game}/#{filename}' | relative_url }}\" loading=\"lazy\" decoding=\"async\"/>\n"
           elsif BATTLE_MACROS.include?(func_shortname)
             label = args ? args.strip.gsub(/\s+/, ' ') : func_shortname
             <<~HTML

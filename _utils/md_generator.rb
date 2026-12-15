@@ -107,7 +107,7 @@ def generate_hub_contents(game, chapters)
   lines << "<h5>Walkthrough last updated #{updated_at} GMT</h5>"
   lines << "<h5>Based on game ver. #{VERSIONS[game]}</h5>"
   lines << ''
-  lines << "<div class=\"hub-search-container\" data-search-index=\"/assets/data/#{game}-search.json\">"
+  lines << "<div class=\"hub-search-container\" data-search-index=\"{{ '/assets/data/#{game}-search.json' | relative_url }}\">"
   lines << "  <input type=\"search\" class=\"walkthrough-search-input\" placeholder=\"Search #{game_cap} chapters &amp; sections...\" aria-label=\"Search #{game_cap} walkthrough sections\" autocomplete=\"off\" />"
   lines << '  <div class="walkthrough-search-results" hidden></div>'
   lines << '</div>'
@@ -123,13 +123,13 @@ def generate_hub_contents(game, chapters)
     group_chapters.each do |chapter|
       h2_items = chapter[:toc].select { |h| h[:level] == 2 }
       lines << '      <li class="hub-chapter-item">'
-      lines << "        <a class=\"hub-chapter-link\" href=\"#{chapter[:url]}\">#{CGI.escapeHTML(chapter[:title])}</a>"
+      lines << "        <a class=\"hub-chapter-link\" href=\"{{ '#{chapter[:url]}' | relative_url }}\">#{CGI.escapeHTML(chapter[:title])}</a>"
       unless h2_items.empty?
         lines << '        <details class="hub-subsections">'
         lines << "          <summary>Sections (#{h2_items.length})</summary>"
         lines << '          <ul>'
         h2_items.each do |h|
-          lines << "            <li><a href=\"#{chapter[:url]}##{h[:anchor]}\">#{CGI.escapeHTML(h[:title])}</a></li>"
+          lines << "            <li><a href=\"{{ '#{chapter[:url]}' | relative_url }}##{h[:anchor]}\">#{CGI.escapeHTML(h[:title])}</a></li>"
         end
         lines << '          </ul>'
         lines << '        </details>'
@@ -232,7 +232,7 @@ def generate_md_text(game = 'reborn', scripts_dir = nil, preview: false)
       if local_anchors.include?(anchor)
         match
       elsif anchor_to_slug[anchor]
-        "[#{text}](/#{game_long}/#{anchor_to_slug[anchor]}/##{anchor})"
+        "[#{text}]({{ '/#{game_long}/#{anchor_to_slug[anchor]}/' | relative_url }}##{anchor})"
       else
         match
       end
