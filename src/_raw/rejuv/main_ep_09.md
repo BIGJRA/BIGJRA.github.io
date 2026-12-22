@@ -335,7 +335,7 @@ In the top left corner, you'll find *TM21 Frustration*. Hidden is a *Dusk Stone*
 
 On a roof to the south:
 
-!shop("WG Rare Fossil Shop", [("Old Amber", 75000), ("Cover Fossil", 75000), ("Plume Fossil", 75000)])
+!shop("WG Rare Fossil Shop", [["Old Amber", 75000], ["Cover Fossil", 75000], ["Plume Fossil", 75000]])
 
 Enter Gearen News HQ. Grab the *Wide Lens* in the upper right. In the bottom left you'll find a *Hyper Potion*. Also, there's a breeder here: win to get *7 Exp. Candies L*.
 
