@@ -30,6 +30,12 @@ With 16 badges in hand, we can finally complete the third and last of the Grand 
 
 Once you've funded all three projects, the guy at the desk will give you the *Absolite*.
 
+<div class="modded-content" markdown="1">
+
+While in the Grand Hall (Opal Ward) after beating Saphira, talk to the gentleman on the couch to obtain **Grookey**. You can also return to **Titania's Castle** and follow **Charcadet** around the castle starting in the first entrance hall.
+
+</div>
+
 If you'd like to complete another one, the choices and corresponding references are here:
 
 - [Affordable Living in Obsidia](#affordable-living-in-obsidia-project) ($60000)
@@ -53,6 +59,12 @@ You can probably tell we're reaching the endgame, so there are tons of excellent
 I'll start with some easy ones. Fly over to Azurine Island. Surf up from the nature center - towards the middle of the big island, you'll see a climbable wall. At the end of the short path above it, you'll be able to pick up the *Poisonium-Z*!
 
 Next, fly over to Apophyll Beach. Make your way towards Pyrous Mountain, and climb down to get *TM52 Focus Blast*. Hope you don't miss!
+
+<div class="modded-content" markdown="1">
+
+With Rock Climb, you can also obtain **Quaxly** in Peridot Ward (Renovated) in the water below Blacksteam Factory, and obtain **Kubfu** outside the left of Apophyll Academy (Apophyll Island) with **Urshifu** in your 1st party slot.
+
+</div>
 
 ### Climbin' at Teknite Ridge
 
@@ -512,14 +524,7 @@ We could accept Hardy's gym battle offer right away, but there are some sideques
 
 <div class="modded-content" markdown="1">
 
-Around Agate City and newly accessible areas before Hardy, several additional encounters and events are also open at any time:
-
-- **Agate City**: **Dondozo** (Land), **Tatsugiri** (Super Rod), **Finizen** (Surf / Dive underwater; evolves at Lv. 80), and **Maushold** (Event).
-- **Titania's Castle**: **Charcadet** (Event — follow it around the castle starting in the entrance hall).
-- **Apophyll Island**: **Kubfu** (Event — left outside Apophyll Academy with Urshifu in your 1st party slot).
-- **Obsidia Ward (Renovated)**: **Meltan** (Event — find the *Silphcase* in the Magic Square room and bring it to Silph Co.).
-- **Peridot Ward (Renovated)**: **Quaxly** (Event — in the water below Blacksteam Factory; requires Rock Climb).
-- **Opal Ward**: **Grookey** (Event — talk to the gentleman on the couch in the Grand Hall after Saphira).
+Around Agate City, you can also encounter **Dondozo** (Land), **Tatsugiri** (Super Rod), **Finizen** (Surf / Dive underwater; evolves at Lv. 80), and **Maushold** (Event) at any time.
 
 </div>
 
@@ -633,6 +638,12 @@ Suppose we are solving for the highlighted tile on the left (the *destination*),
 Next, you'd move a 3 into the destination below the 5 we just moved in, then the 2 into the destination: top tile of the next column, and so on. That's really all there is to moving pieces in the first five columns into place. Do so, and your puzzle will look something like this:
 
 !img("magic_square_11.jpg")
+
+<div class="modded-content" markdown="1">
+
+In the Magic Square Puzzle room, find the *Silphcase* and bring it to Silph Co. in Obsidia Ward (Renovated) to obtain **Meltan**.
+
+</div>
 
 In my case, the dashes will represent 2, 6, and 7. Moving the rightmost column up or down if necessary to put the correct number into the top right, either this will solve the puzzle right away, or it will have the other two numbers switched around. If this occurs, essentially it means that you put the wrong number into the left side puzzle. Your board should look somewhat like this in this case:
 

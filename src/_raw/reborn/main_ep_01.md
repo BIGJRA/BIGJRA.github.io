@@ -258,7 +258,7 @@ More hidden items around here include:
 - (E): *Exp. Candy XS*
 - (F): *Common Candy*
 
-With the PokeSnax in our bag, we can talk to the northernmost dumpster here to catch **Gulpin**<span class="modded-content"> (or **Galarian Zigzagoon** if using a *mononormal* or *monodark* password)</span>. Inside the house, also thanks to the snax, you'll be able to catch **Whismur**<span class="modded-content"> (which shares a chance with **Machop**, or **Roggenrola** on *monorock*)</span>.
+With the PokeSnax in our bag, we can talk to the northernmost dumpster here to catch **Gulpin**<span class="modded-content"> (or **Galarian Zigzagoon** if using a *mononormal* or *monodark* password; **Galarian Corsola** on *monoghost*, which also has a static encounter next to the Old Rod Guy's house with the *monoghost* password)</span>. Inside the house, also thanks to the snax, you'll be able to catch **Whismur**<span class="modded-content"> (which shares a chance with **Machop**, or **Roggenrola** on *monorock*)</span>.
 
 Return to the guy we gave money to - behind him in a house you will find **Minccino** or **Espurr**<span class="modded-content"> (or **Toxel**, which shares a chance with them)</span>, randomly determined. With the snax in your bag, it will join you!
 
@@ -281,6 +281,12 @@ You can talk to the group below if you'd like, but you can't do anything here qu
 If you win, he'll let you into his pool, where you can find a *Sea Incense*.
 
 !enc(46, nil, ["Old"], "Lower Peridot Pool")
+
+<div class="modded-content" markdown="1">
+
+You can also fish up **Wiglett** with the *Old Rod* in the water pond inside the house in Peridot Ward at any time.
+
+</div>
 
 Head out, and back up past the rod guy's house. You'll find the Name Rater's house here... made obsolete by being able to change a Pokemon's nickname from your party!
 
@@ -443,7 +449,7 @@ Enter the North Peridot Alleyway behind him.
 
 <div class="modded-content" markdown="1">
 
-**Nickit** can also be encountered on land here in North Peridot Alley at any time. In Peridot Ward itself, you can fish up **Wiglett** with the *Old Rod* in the water pond inside the house at any time, and on a *monoghost* run the Gulpin event yields **Galarian Corsola**.
+**Nickit** can also be encountered on land here in North Peridot Alley at any time.
 
 </div>
 

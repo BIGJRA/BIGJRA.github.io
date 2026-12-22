@@ -268,7 +268,7 @@ Enter the Obsidia Alleyway next.
 
 <div class="modded-content" markdown="1">
 
-In Obsidia / Lapis (Renovated), you can also trigger a repeatable **Revavroom** event (vrooms the area / Lapis Ward, Any). At Obsidia Medicine Market (Meganium's Market), you can obtain **Poltchageist** via an event at any time by retrieving *Matcha Powder* from 7th Street.
+In Obsidia / Lapis (Renovated), you can also trigger a repeatable **Revavroom** event (vrooms the area / Lapis Ward, Any). At Obsidia Medicine Market (Meganium's Market), you can obtain **Poltchageist** via an event at any time by talking to the girl, retrieving *Matcha Powder* from 7th Street, and battling **Madame Meganium**.
 
 </div>
 
