@@ -2,6 +2,17 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.1.1] - 2026-12-21
+
+### Fixed
+- Populated all battle, shop, encounter, tutor, raid den, mining, pickup, held-item, and move tables in `--no-game-data` builds (such as fork GitHub Pages deployments without private script secrets) via pre-cached compressed table bundles in `_utils/table_cache/{reborn,rejuv,deso}.json.gz`.
+- Rewrote encounter time/rod icon paths inside cached tables to use Jekyll `relative_url` with lazy loading so icons render properly on subpath deployments.
+- Added direct fallback rendering in `PreviewFunctionWrapper` for self-contained `!tutor` and explicit-price `!shop` macros, and strengthened `.trainer_section` collapsible table CSS selectors.
+
+### Added
+- Added `_utils/refresh_table_cache.rb` and `rake refresh_table_cache` to re-sync cached game tables from upstream.
+- Added GitHub issue and pull request templates under `.github/`.
+
 ## [0.1.0] - 2026-12-15
 
 ### Added

@@ -24,4 +24,10 @@ src/_data/
 src/assets/data/
 .gemini/
 .antigravity/
+.agents/
 test_local.bat
+TODO
+TODO.md
+KEYS.md
+.keys
+.env.*

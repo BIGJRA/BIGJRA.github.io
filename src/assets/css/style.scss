@@ -683,11 +683,13 @@ Performance & Collapsible Tables
 ********************/
 
 .trainer_section .table-header tr:not(:first-child),
-.trainer_section tbody {
+.trainer_section tbody,
+.trainer_section table > tr {
   display: none;
 }
 
-.trainer_section.is-open .table-header tr:not(:first-child) {
+.trainer_section.is-open .table-header tr:not(:first-child),
+.trainer_section.is-open table > tr {
   display: table-row;
 }
 
