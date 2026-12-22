@@ -83,8 +83,13 @@ task :generate_preview_deso do
   sh "ruby wt_generator.rb deso --no-game-data src/deso.md"
 end
 
-desc "Generate preview Markdown for all games (no game scripts required)"
+desc "Generate preview Markdown for all games (uses cached tables, no game scripts required)"
 task generate_preview_all: %i[generate_preview_reborn generate_preview_rejuv generate_preview_deso]
+
+desc "Refresh cached game tables in _utils/table_cache/ from upstream bigjra.github.io"
+task :refresh_table_cache do
+  sh "ruby _utils/refresh_table_cache.rb"
+end
 
 desc "Generate preview Markdown for all games and serve locally"
 task preview: %i[generate_preview_all serve]

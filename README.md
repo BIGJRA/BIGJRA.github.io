@@ -26,12 +26,12 @@ The primary Ruby script in this project, `wt_generator.rb`, generates the Game H
 
 ### Command Syntax
 
-Default rake commands can be executed to easily generate markdown files: `rake generate_reborn`, `rake generate_rejuv`, `rake generate_deso` respectively. If you do not have access to the private game scripts repositories, you can generate a local preview with `rake generate_preview_all` (or `rake preview` to generate and serve).
+Default rake commands can be executed to easily generate markdown files: `rake generate_reborn`, `rake generate_rejuv`, `rake generate_deso` respectively. If you do not have access to the private game scripts repositories, you can generate the site using the pre-cached game data tables (`_utils/table_cache/<game>.json.gz`) with `rake generate_preview_all` (or `rake preview` to generate and serve). To refresh the cached tables from upstream, run `rake refresh_table_cache`.
 
 ruby wt_generator.rb <game> <scripts directory | --no-game-data> <output file>
 
 - `<game>`: Specify the game type (`reborn`/`rejuv`/`deso`).
-- `<scripts directory | --no-game-data>`: Path to the directory containing the game's `Scripts` directory, or `--no-game-data` for a local preview build without game-script tables.
+- `<scripts directory | --no-game-data>`: Path to the directory containing the game's `Scripts` directory, or `--no-game-data` to build using pre-cached game tables in `_utils/table_cache/` without private game scripts.
 - `<output file>`: Path to the Game Hub markdown file where the generated hub will be saved. To serve with Jekyll later, this by default should be `./src/<game>.md` (which also writes `./src/<game>-chapters/`, `./src/_data/<game>_chapters.yml`, and `./src/assets/data/<game>-search.json`).
 
 ## Building and Running Locally

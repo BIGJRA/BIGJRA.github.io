@@ -109,6 +109,7 @@ I don't recommend reading this list until you've played through the game once - 
 - **speedskip**: Speeds up certain battle messages.
 - **basiceggs**: Eggs now again use the classic generic sprite instead of species-specific sprites.
 - **randomizer / random / randomized / randomiser / randomised**: Allows the player to choose randomized settings including trainers, wild Pokemon, TMs, items, and more! *Disables online battling and trading.*
+- <span class="modded-content">**partner / partnerpoke**: Allows the player to choose **Partner Pikachu** or **Partner Eevee** as their starter in the Grand Hall.</span>
 
 ### Field Effect Passwords
 
@@ -172,3 +173,100 @@ The bulk passwords essentially are packs of the above listed passwords - using o
 - **speedrunnotx**: hardcap, monopsychic, easyhms, fullivs, norolls, stablweather, weathermod, freemegaz, eaclyincu, wtfisafont, pinata, mintyfresh, freeexpall, freescent, nopuzzles, speedskip
 - **pulse2**: opp31iv, opp252ev
 - **rocketlocke**: nuzlocke, yoink
+
+<div class="modded-content" markdown="1">
+
+## AllGen 19.5 Evolution & Breeding Conditions
+
+The following Pokemon are obtained through evolution or breeding rather than wild encounters or direct events:
+
+| Pokemon | Method | Evolution / Breeding Condition |
+|---|---|---|
+| **Alcremie** | Evolution | Evolve Milcery using a Handmixer |
+| **Annihilape** | Evolution | Evolve Primeape by knowing Rage Fist (lvl 67) |
+| **Appletun** | Evolution | Evolve Applin with a Sweet Apple |
+| **Archaludon** | Evolution | Evolve Duraludon using Metal Alloy |
+| **Arctibax** | Evolution | Evolve Frigibax |
+| **Armarouge** | Evolution | Evolve Charcadet by using Auspicious Armor on it |
+| **Arrokuda** | Evolution | Breed Barraskewda |
+| **Basculegion** | Evolution | Evolve H-Basculin by knowing Wave Crash (lvl 44) |
+| **Bellibolt** | Evolution | Evolve Tadbulb |
+| **Baxcalibur** | Evolution | Evolve Arctibax |
+| **Blood-Ursaluna** | Evolution | Evolve Ursaring with Peat Block at night on Teknite Ridge (Male only) |
+| **Carkol** | Evolution | Evolve Rolycoly |
+| **Centiskorch** | Evolution | Evolve Sizzlipede |
+| **Ceruledge** | Evolution | Evolve Charcadet by using Malicious Armor on it |
+| **Cetoddle** | Evolution | Breed Cetitan |
+| **Clodsire** | Evolution | Evolve Paldean Wooper |
+| **Eternal Floette** | Evolution | Evolve Flabebe in the Sanctum beneath Lapis Ward / 7th Street |
+| **Coalossal** | Evolution | Evolve Carkol |
+| **Crocalor** | Evolution | Evolve Fuecoco |
+| **Cursola** | Evolution | Evolve Galarian Corsola |
+| **Dipplin** | Evolution | Evolve Applin with a Syrupy Apple |
+| **Dolliv** | Evolution | Evolve Smoliv |
+| **Dragapult** | Evolution | Evolve Drakloak |
+| **Drakloak** | Evolution | Evolve Dreepy |
+| **Dudunsparce** | Evolution | Evolve Dunsparce by knowing Hyper Drill (lvl 32) |
+| **Espathra** | Evolution | Evolve Flittle |
+| **Farigiraf** | Evolution | Evolve Girafarig by knowing Twin Beam (lvl 32) |
+| **Flapple** | Evolution | Evolve Applin with a Tart Apple |
+| **Floragato** | Evolution | Evolve Sprigatito |
+| **Frosmoth** | Evolution | Evolve Snom |
+| **Galarian Darumaka** | Evolution | Breed Galarian Darmanitan |
+| **Galarian Mr. Mime** | Evolution | Evolve Mime Jr. in Ametrine or Celestinine Mountain |
+| **Galarian Rapidash** | Evolution | Evolve Galarian Ponyta |
+| **Galarian Slowbro** | Evolution | Evolve Galarian Slowpoke using Galarian Cuff |
+| **Galarian Slowking** | Evolution | Evolve Galarian Slowpoke using Galarian Wreath |
+| **Galarian Weezing** | Evolution | Evolve Koffing in Titania's castle areas |
+| **Galarian Zigzagoon** | Evolution | Breed Galarian Linoone or Obstagoon |
+| **Grapploct** | Evolution | Evolve Clobbopus |
+| **Greavard** | Evolution | Breed Houndstone |
+| **Grimmsnarl** | Evolution | Evolve Morgrem |
+| **Hattena** | Evolution | Breed Hatterene |
+| **Hatterene** | Evolution | Evolve Hattrem |
+| **Hisuian Arcanine** | Evolution | Evolve Hisuian Growlithe using a Fire Stone |
+| **Hisuian Avalugg** | Evolution | Evolve Bergmite at Pyrous Mountain |
+| **Hisuian Braviary** | Evolution | Evolve Rufflet in Iolia Valley |
+| **Hisuian Decidueye** | Evolution | Evolve Dartrix during daytime |
+| **Hisuian Electrode** | Evolution | Evolve Hisuian Voltorb using a Leaf Stone |
+| **Hisuian Goodra** | Evolution | Evolve Hisuian Sliggoo |
+| **Hisuian Lilligant** | Evolution | Evolve Petilil on Apophyll Island |
+| **Hisuian Samurott** | Evolution | Evolve Dewott at night |
+| **Hisuian Sliggoo** | Evolution | Evolve Goomy in the Water Treatment Center |
+| **Hisuian Typhlosion** | Evolution | Evolve Quilava at night |
+| **Hisuian Zoroark** | Evolution | Evolve Hisuian Zorua |
+| **Hydrapple** | Evolution | Evolve Dipplin by knowing Dragon Cheer |
+| **Kingambit** | Evolution | Evolve Bisharp by using Leader's Crest |
+| **Mabosstiff** | Evolution | Evolve Maschiff |
+| **Maushold** | Evolution | Evolve Tandemaus |
+| **Melmetal** | Evolution | Evolve Meltan using Alloy Candy (Assistant in Silph Co. Backroom) |
+| **Morgrem** | Evolution | Evolve Impidimp |
+| **Mr. Rime** | Evolution | Evolve Galarian Mr. Mime |
+| **Nacli** | Evolution | Breed Garganacl |
+| **Naclstack** | Evolution | Evolve Nacli |
+| **Nymble** | Evolution | Breed Lokix |
+| **Obstagoon** | Evolution | Evolve Galarian Linoone at night |
+| **Orbeetle** | Evolution | Evolve Dottler |
+| **Palafin** | Evolution | Evolve Finizen at lvl 80 |
+| **Pawmot** | Evolution | Evolve Pawmo using a Thunder Stone |
+| **Perrserker** | Evolution | Evolve Galarian Meowth |
+| **Polteageist** | Evolution | Evolve Sinistea with a Cracked or Chipped Pot |
+| **Quaxwell** | Evolution | Evolve Quaxly |
+| **Rabsca** | Evolution | Walk 1000 Steps with Rellor / Happiness |
+| **Runerigus** | Evolution | Evolve Galarian Yamask at Night (lvl 38) |
+| **Scorbunny** | Evolution | Breed Cinderace or Raboot |
+| **Sirfetch'd** | Evolution | Evolve Galarian Farfetch'd after striking three criticals in one battle |
+| **Sneasler** | Evolution | Evolve Hisuian Sneasel during daytime while holding Razor Claw |
+| **Sobble** | Evolution | Breed Inteleon or Drizzile |
+| **Spidops** | Evolution | Evolve Tarountula |
+| **Tandemaus** | Evolution | Breed Maushold |
+| **Thwackey** | Evolution | Evolve Grookey or breed Rillaboom |
+| **Tinkatink** | Evolution | Breed Tinkatuff or Tinkaton |
+| **Toedscruel** | Evolution | Evolve Toedscool |
+| **Ursaluna** | Evolution | Evolve Ursaring by using Peat Block at night |
+| **Urshifu** | Evolution | Evolve Kubfu |
+| **Varoom** | Evolution | Breed Revavroom |
+| **Wooloo** | Evolution | Breed Dubwool |
+| **Wyrdeer** | Evolution | Evolve Stantler by knowing Psyshield Bash (lvl 39) |
+
+</div>

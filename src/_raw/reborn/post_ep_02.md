@@ -12,6 +12,15 @@ Fly over to Beryl Ward, and go across the bridge to the east. In the factory whe
 
 Finally, fly over to Apophyll Academy, and climb Pyrous Mountain. At the top of the volcano is **Moltres**.
 
+<div class="modded-content" markdown="1">
+
+During the Legendary Bird Quest (Tier 1), you can also encounter the **Galarian Legendary Birds** at any time:
+- **Galarian Moltres**: Victory Road (lava area vs. Sirius).
+- **Galarian Zapdos**: Route 2 (near Ametrine Mountain entrance).
+- **Galarian Articuno**: Iolia Valley (up the waterfall).
+
+</div>
+
 As of Gen VII, 9.6% of all Pokemon were legendaries... too many, perhaps, GF? Anyways, that's why not every quest could realistically be a huge affair. There are fantastic quests are still to come.
 
 Return to the Nightclub. If you want, get Articuno out of the PC and talk to Lumi a few times.
@@ -94,6 +103,12 @@ Return to the Nightclub once you're done.
 Back in the Nightclub, talk to Zero and accept his quest. Fly over to the Celestinine Cascade and go right onto Route 2. If the leftmost Crustle is still in the way, climb some nearby rocks to get some Red Powder, then remove the Crustle. Enter this cave and the New World Door.
 
 !enc(825, nil, nil, "New World (Route 2)")
+
+<div class="modded-content" markdown="1">
+
+In **New World - Route 2** (Tier 2, Regigigas Questline), you can also obtain **Regidrago** and **Regieleki** via events at any time. Across the New World maps (in the same areas as their respective present-day Pokemon), you can also encounter **Raging Bolt**, **Gouging Fire**, and **Walking Wake** (Water) in Tier 2, **Iron Leaves** in Tier 3, and **Iron Boulder** and **Iron Crown** in Tier 4.
+
+</div>
 
 Talk to Amaria inside to the right. You'll need to find someone who can read Braille to help.
 

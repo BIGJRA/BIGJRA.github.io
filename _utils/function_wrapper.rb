@@ -1,4 +1,6 @@
 require 'cgi'
+require 'json'
+require 'zlib'
 require_relative 'common'
 require_relative 'encounter_getter'
 require_relative 'shop_getter'
@@ -496,8 +498,10 @@ class FunctionWrapper
   end
 end
 
-# Lightweight wrapper used when running in --no-game-data preview mode.
-# Renders real lazy-loaded images while substituting placeholders for script-driven tables.
+# Wrapper used when running in --no-game-data mode.
+# Uses pre-cached rendered table HTML (_utils/table_cache/<game>.json.gz) when available,
+# directly renders self-contained macros (!img, !tutor, explicit-price !shop),
+# and falls back to placeholders only for uncached script-dependent calls.
 class PreviewFunctionWrapper
   BATTLE_MACROS = %w[
     battle dbattle boss partner newself
@@ -507,49 +511,115 @@ class PreviewFunctionWrapper
   def initialize(game)
     @game = game
     @cache = {}
+    @table_cache = load_table_cache(game)
   end
 
   def evaluate_function_from_string(s)
-    s = s.strip[1..-2]
-    func_shortname, args = s.split('(', 2)
-    cache_key = "#{func_shortname}(#{args})"
-    return @cache[cache_key] if @cache.include?(cache_key)
+    raw_key = s.strip
+    return @cache[raw_key] if @cache.include?(raw_key)
+
+    if @table_cache.key?(raw_key)
+      cached = @table_cache[raw_key]
+      res = cached.end_with?("\n") ? cached : "#{cached}\n"
+      @cache[raw_key] = res
+      return res
+    end
+
+    inner = raw_key[1..-2]
+    func_shortname, args = inner.split('(', 2)
 
     res = if func_shortname == 'img'
             filename = eval("[#{args}]").first
             "<img class=\"tabImage\" src=\"{{ '/assets/images/#{@game}/#{filename}' | relative_url }}\" loading=\"lazy\" decoding=\"async\"/>\n"
+          elsif func_shortname == 'tutor'
+            render_tutor_fallback(args)
+          elsif func_shortname == 'shop'
+            render_shop_fallback(args)
           elsif BATTLE_MACROS.include?(func_shortname)
-            label = args ? args.strip.gsub(/\s+/, ' ') : func_shortname
-            <<~HTML
-              <div class="trainer_section">
-                <table>
-                  <thead class="table-header">
-                    <tr>
-                      <th colspan="3" class="header-th">
-                        <div><strong>Preview Battle (#{func_shortname}: #{CGI.escapeHTML(label)})</strong><div>Field: Preview Mode</div></div>
-                        <div class="show-hide-container"><span class="show-hide-text" style="cursor: pointer;">[show]</span></div>
-                      </th>
-                    </tr>
-                    <tr>
-                      <th style="text-align: center; vertical-align: middle">Pokemon</th>
-                      <th style="text-align: center; vertical-align: middle">Moves</th>
-                      <th style="text-align: center; vertical-align: middle">Stat Info</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr>
-                      <td colspan="3"><em>Battle data is populated during full build with game scripts.</em></td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-            HTML
+            render_battle_placeholder(func_shortname, args)
           else
-            "<div class=\"preview-placeholder\"><em>[Game data: #{CGI.escapeHTML(func_shortname)} — built with game scripts in CI]</em></div>\n"
+            "<div class=\"preview-placeholder\"><em>[Game data: #{CGI.escapeHTML(func_shortname.to_s)} — built with game scripts in CI]</em></div>\n"
           end
 
-    @cache[cache_key] = res
+    @cache[raw_key] = res
     res
+  end
+
+  private
+
+  def load_table_cache(game)
+    cache_path = File.join(UTILS_DIR, 'table_cache', "#{game}.json.gz")
+    return {} unless File.exist?(cache_path)
+
+    Zlib::GzipReader.open(cache_path) do |gz|
+      JSON.parse(gz.read)
+    end
+  rescue => e
+    warn "Warning: failed to load table cache #{cache_path}: #{e.message}"
+    {}
+  end
+
+  def render_tutor_fallback(args)
+    tutor_title, moves = eval("[#{args}]")
+    rows = moves.map do |move, price|
+      price_str = price.is_a?(Integer) ? "$#{price}" : price.to_s
+      "<tr>\n<td style=\"text-align: center\"><strong>#{CGI.escapeHTML(move.to_s)}</strong></td>\n<td style=\"text-align: center\">#{CGI.escapeHTML(price_str)}</td>\n</tr>"
+    end.join("\n")
+    <<~HTML
+      <div class="tutor_table"><table>
+      <thead><th colspan="2" class="table-header" style="text-align: center;"><strong>#{CGI.escapeHTML(tutor_title.to_s)}</strong></th></thead>
+      #{rows}
+      </table></div>
+    HTML
+  rescue
+    "<div class=\"preview-placeholder\"><em>[Game data: tutor — built with game scripts in CI]</em></div>\n"
+  end
+
+  def render_shop_fallback(args)
+    shop_title, shop_items = eval("[#{args}]")
+    return "<div class=\"preview-placeholder\"><em>[Game data: shop — built with game scripts in CI]</em></div>\n" unless shop_items.is_a?(Array) && shop_items.all? { |it| it.is_a?(Array) && !it[1].nil? }
+
+    rows = shop_items.map do |item, price, bold_flag|
+      tag = bold_flag ? 'strong' : 'em'
+      price_str = price.is_a?(Integer) ? "$#{price}" : price.to_s
+      "<tr>\n<td style=\"text-align: center\"><#{tag}>#{CGI.escapeHTML(item.to_s)}</#{tag}></td>\n<td style=\"text-align: center\">#{CGI.escapeHTML(price_str)}</td>\n</tr>"
+    end.join("\n")
+    <<~HTML
+      <div class="shop_section"><table>
+      <thead><th colspan="2" class="table-header" style="text-align: center;"><strong>Shop: #{CGI.escapeHTML(shop_title.to_s)}</strong></th></thead>
+      #{rows}
+      </table></div>
+    HTML
+  rescue
+    "<div class=\"preview-placeholder\"><em>[Game data: shop — built with game scripts in CI]</em></div>\n"
+  end
+
+  def render_battle_placeholder(func_shortname, args)
+    label = args ? args.strip.gsub(/\s+/, ' ') : func_shortname
+    <<~HTML
+      <div class="trainer_section">
+        <table>
+          <thead class="table-header">
+            <tr>
+              <th colspan="3" class="header-th">
+                <div><strong>Preview Battle (#{func_shortname}: #{CGI.escapeHTML(label)})</strong><div>Field: Preview Mode</div></div>
+                <div class="show-hide-container"><span class="show-hide-text" style="cursor: pointer;">[show]</span></div>
+              </th>
+            </tr>
+            <tr>
+              <th style="text-align: center; vertical-align: middle">Pokemon</th>
+              <th style="text-align: center; vertical-align: middle">Moves</th>
+              <th style="text-align: center; vertical-align: middle">Stat Info</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td colspan="3"><em>Battle data is populated during full build with game scripts.</em></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    HTML
   end
 end
 

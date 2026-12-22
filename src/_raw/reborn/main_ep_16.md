@@ -16,6 +16,12 @@ Dive underwater in the Tanzan Cove.
 
 !enc(607, nil, nil, "Tanzan Cove Underwater")
 
+<div class="modded-content" markdown="1">
+
+While diving in Tanzan Cove, you can also encounter **Drizzile** at any time.
+
+</div>
+
 Down here you'll find a *Metronome*, *Big Nugget*, and the *Flower Garden Field Readout* as well as hidden *Escape Rope*, *Potion*, *Repel*, *Awakening*, *Grass Gem*, *Burn Heal*, *Red Shard*, *Chesto Berry*, *X Sp. Atk*, and *Great Ball*. Talk to the bodies of the Meteor grunts down here to get a *Spooky Plate*, and *Hyper Potion*. In particular, make sure you talk to the body with the missing ID tag on the left side of the area.
 
 Return to the surface and talk to the fisherman on the right side of the map. If you've done all the steps of Simon's quest so far, you'll be given the *Super Rod*! I brought us here first so I could list surfing and super rod encounters at the same time :\)
@@ -56,11 +62,23 @@ First, head up into the park to the right of the Pokemon Center to talk to Elder
 
 !enc(531)
 
+<div class="modded-content" markdown="1">
+
+In South Peridot Alley, you can also encounter **Thievul** and **Grapploct** on land at any time.
+
+</div>
+
 Hidden here are *Dark Gem*, *Red Shard*, and *Flying Gem*.
 
 Back outside, go to the right towards the underground railroad. Enter the area under the bridge and surf down and to the right to emerge onto the now-purified water of the Azurine Lake in Opal Ward.
 
 !enc(522, ["Surfing", "Fishing"], nil, "Azurine Lake")
+
+<div class="modded-content" markdown="1">
+
+On Azurine Lake, you can also encounter **Kilowattrel** while surfing and **Veluza** with the *Super Rod* at any time (and **Barraskewda** while diving).
+
+</div>
 
 Follow this path through to South Obsidia Ward to get a *White Flute*. Return to Peridot.
 
@@ -88,6 +106,12 @@ Enter the North Peridot Alleyway outside.
 
 !enc(532)
 
+<div class="modded-content" markdown="1">
+
+**Mabosstiff** can also be encountered on land here in North Peridot Alley at any time (available from Ciel onward).
+
+</div>
+
 You can find a hidden *Revive*.
 
 ## Neo Jasper Ward & Malchous Forest
@@ -95,6 +119,12 @@ You can find a hidden *Revive*.
 That wraps up Peridot, so head into Neo Jasper Ward.
 
 !enc(523)
+
+<div class="modded-content" markdown="1">
+
+In Neo Jasper Ward (Renovated), you can also encounter **Hisuian Growlithe** on land at any time.
+
+</div>
 
 Hidden in the ward you'll find a *Cheri Berry*, *Rawst Berry*, and *Grass Gem*.
 
@@ -131,6 +161,12 @@ Hidden in Beryl you can get a *Poison Gem*, *Blue Shard*, *Magical Seed*, *Red S
 On the hill by Corey's gym you can find a hidden *Purple Shard* and *HP Up*.
 
 !enc(552)
+
+<div class="modded-content" markdown="1">
+
+In the Neo Beryl Cemetery grass, you can also encounter **Houndstone** during the **Day / Night**.
+
+</div>
 
 Before we leave, there are a few more things to do in Beryl. Enter the library and pick up the *Library Application* at the desk. This is the first of many applications we can grab to help us complete a sidequest later on. Upstairs you'll learn about the *monowoke* password. At the southwest corner of town, there is a shop run by the Inspector guy.
 
@@ -230,6 +266,12 @@ Enter the Obsidia Alleyway next.
 
 !enc(570)
 
+<div class="modded-content" markdown="1">
+
+In Obsidia / Lapis (Renovated), you can also trigger a repeatable **Revavroom** event (vrooms the area / Lapis Ward, Any). At Obsidia Medicine Market (Meganium's Market), you can obtain **Poltchageist** via an event at any time by retrieving *Matcha Powder* from 7th Street.
+
+</div>
+
 Inside you'll learn about the password *nuzlocke*. You can also find a hidden *Revive*.
 
 Head into South Obsidia.
@@ -281,6 +323,12 @@ Once you win, you'll get **Popplio**! Beyond, you'll find *TM68 Giga Impact* and
 
 !enc(610)
 
+<div class="modded-content" markdown="1">
+
+In Coral Lighthouse (Renovated), you can also encounter **Galarian Corsola** on land at any time.
+
+</div>
+
 ## Neo Onyx Ward
 
 Next, fly into Onyx Ward. You can find a hidden *Burn Heal*, *X Defend*, and *Red Shard*. A person in the upper left corner will also give you a *Full Restore*.
@@ -288,6 +336,12 @@ Next, fly into Onyx Ward. You can find a hidden *Burn Heal*, *X Defend*, and *Re
 Head up to the rooftop garden.
 
 !enc(573)
+
+<div class="modded-content" markdown="1">
+
+In the Onyx Ward Roof grass, you can also encounter **Pawmo** at any time (evolves to **Pawmot** using a *Thunder Stone*).
+
+</div>
 
 Enter the Onyx Trainer School and go all the way to the left. Talk to the girl here to get a *Sweet Heart*. On the second floor, enter the open double doors then go up the stairs to the third floor. Talk to the girl on the left. Return to the first girl and you'll get a *Incinium-Z*!
 
@@ -307,9 +361,21 @@ Towards the top of the ground floor you'll see a new entrance to a gift shop.
 
 We also got a couple fossils while we were away - meaning upstairs we can now get the other one of **Archen** or **Tirtouga** as well as **Aerodactyl**!
 
+<div class="modded-content" markdown="1">
+
+At the Spinel Museum Shop, you can also obtain **Dracozolt**, **Arctozolt**, **Dracovish**, and **Arctovish** at any time. In Spinel Town during the **Night**, you can trigger the **Sprigatito** event (it teleports around the forest 3 times and needs medicine afterwards).
+
+</div>
+
 Make your way down to Chrysolia Forest and enter the Chrysolia Spring.
 
 !enc(238, ["Surfing", "Fishing"], ["Super"])
+
+<div class="modded-content" markdown="1">
+
+Fishing with the *Super Rod* in Chrysolia Spring 1F and B1F during the **Morning / Day** can also yield **Galarian Slowpoke**.
+
+</div>
 
 Surf across and push the first boulder out of the way and grab a hidden *Common Candy*. Towards the top, you'll need to push a boulder onto a nearby water stream, when you do so, it will make the other one larger. Surf onto that larger jet to be pushed up on a ledge! Grab the hidden *Red Shard* and *X Defend* then push the boulder into the hole. Grab the *Red Card* then jump down.
 
@@ -410,6 +476,12 @@ Head up to the area surrounding the academy.
 In the map surrounding the academy, you'll be able to find 3 hidden *Shoal Shells* and a *Protein*, as well as hidden *Shoal Shell* and *Health Wing* above the academy.
 
 Head to the Apophyll Beach to the right side of the academy. On this map you'll be able to find a hidden *Calcium* and 5 *Shoal Shells*. Making our way to the map on the left side of the academy, we can get a hidden *Ultra Potion*, *Star Piece*, and *Rock Gem*.
+
+<div class="modded-content" markdown="1">
+
+Along Neo Apophyll Beach, you can also obtain **Pincurchin** via an event (Any) and encounter **Cramorant** on land during the **Night**.
+
+</div>
 
 Next, make your way all the way to the top of Pyrous Mountain. From the bottom of the lava crater we can actually fish...!
 
@@ -554,6 +626,12 @@ There is one more thing we can do in these apartment areas: we have one key rema
 To finish off our exploration of the Azurine Lake, we will next check out Azurine Island. Surf west from Coral Ward and go down when you're able to to reach Azurine Island once more.
 
 !enc(569, ["Grass", "Headbutt"])
+
+<div class="modded-content" markdown="1">
+
+On Neo Azurine Island, you can also encounter **Croagunk** on land at any time. Additionally, in Byxbysion Wasteland (post-restoration), **Squirtle** is available via an event at any time.
+
+</div>
 
 Note that there are many Foongus and Amoonguss disguised as items, but fighting them now can save you some time for a later sidequest.
 

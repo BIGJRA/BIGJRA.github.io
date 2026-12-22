@@ -231,9 +231,21 @@ Head over to Vanhanen Labyrinth. Hidden behind the big tree in the top right is 
 
 !enc(333, ["Grass", "Fishing"], ["Old", "Good"])
 
+<div class="modded-content" markdown="1">
+
+In Iolia Valley, you can also encounter **Morpeko** (Grass, Morning / Day), **Galarian Linoone** (Land, Any), and **Rufflet** via an event using *PokeSnax* (Any).
+
+</div>
+
 In this first area you can find a hidden *Ultra Ball*, *Awakening*, and *Blue Shard*. In the bottom left, use the red key once more to open a rock smash wall, then go inside the new cave.
 
 !enc(340, nil, nil, "Iolia Valley Caves")
+
+<div class="modded-content" markdown="1">
+
+Inside the Iolia Valley Caves, you can also encounter **Impidimp** (Land in the Sableye Cave, Any) and **Glimmora** (Land in Iolia Cave areas, Any).
+
+</div>
 
 Exit at the bottom. In the next area, grab the hidden *Purple Shard* then make a new cave entrance. Finally, grab the hidden *Green Shard* and pick up the *Green Crystal Key*.
 

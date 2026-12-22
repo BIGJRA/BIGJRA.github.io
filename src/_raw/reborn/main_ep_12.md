@@ -164,6 +164,12 @@ Head up the elevator and walk outside.
 
 !enc(358)
 
+<div class="modded-content" markdown="1">
+
+Along Route 2, you can also encounter **Falinks** (Grass, Night) and **Cyclizar** (Grass, Morning).
+
+</div>
+
 If you go up from here you'll find a hidden *Telluric Seed*, but can't progress farther. So, we'll have to jump over some rocks to the left. Using the cliff and the rocks, you can hop any two-tile-length gaps. Head up once you're in the northern area. You'll notice a green tree and a red tree. The green trees drop Sleep Powder and the red trees drop Rage Powder, both of which can be contained in the Powder Vial. The former can be used to put Crustle to sleep while the latter will wake them up and allow us to battle them! Note that if you hop onto a rock with a narrow base of support, the powder will spill out.
 
 Grab some sleep powder and talk to the rock towards the top to summon a Crustle. Talk to it to put it to sleep, then push it to the right side so that it falls into the hole. A precise guide to moving this first Crustle:
@@ -292,6 +298,12 @@ Jump over the placed Crustle and move the remaining one off the cliff and into i
 Grab the hidden *Super Repel* then hop over the Crustles to get to the left. Grab the hidden *Flying Gem*.
 
 !enc(359, ["Grass", "Fishing"], ["Old", "Good"], "Celestinine Cascade East")
+
+<div class="modded-content" markdown="1">
+
+In the Celestinine Cascades grass, you can also encounter **Copperajah** at any time.
+
+</div>
 
 In this area, you'll find hidden *Carbos*, *Great Ball*, *Burn Heal*, *Potion*, *X Defend*, *Iron*, *PokeSnax*, *X Sp. Def*, *Revive*, *Escape Rope*, and *Stardust*.
 

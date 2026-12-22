@@ -45,6 +45,12 @@ Head up to enter Citrine Mountain! We've actually been in this mountain once bef
 
 !enc(381, ["Cave", "Water", "Fishing"], ["Old", "Good"], "Citrine Mountain 1F / 3F")
 
+<div class="modded-content" markdown="1">
+
+In Citrine Mountain 1F and 3F, you can also encounter **Eiscue** on land at any time.
+
+</div>
+
 Hidden on this floor you'll find 7 *Shoal Salts*, *Green Shard*, *Ultra Potion*, *Revive*, *Normal Gem*, and *Heart Scale*, though the latter requires use of a Blast Powder.
 
 On the top there is a ladder that will take us to a different side of the familiar 2F. Up here you'll find a hidden *Zinc*, and *Ultra Ball* but that's about it. Back on 1F, surf to the upper right corner to enter Celestinine Mountain 1F.
@@ -86,6 +92,12 @@ Anyways, return to Ametrine 2F, surf to the left, and cross the simple ice puzzl
 
 !enc(361)
 
+<div class="modded-content" markdown="1">
+
+Along Route 3, you can also encounter **Bombirdier** (Grass, Day / Night) and **Hisuian Sneasel** (Grass, Morning / Day — level up while holding a *Razor Claw* during the day to evolve).
+
+</div>
+
 Grab the hidden *Potion*. Head right from here. And... so much for entering Calcenon City. Make your way right, picking up hidden *Ultra Potion* and *Green Shard* along the way. Aya will join us as a partner!
 
 **Relationship Point Choices**:
@@ -100,6 +112,12 @@ Grab the hidden *Potion*. Head right from here. And... so much for entering Calc
 !partner(["Aya", :AYA, 1])
 
 !enc(405, nil, nil, "Route 3 Caves")
+
+<div class="modded-content" markdown="1">
+
+Inside the Route 3 (LCCC) Caves, you can also encounter **Duraludon** on land during the **Morning / Day**.
+
+</div>
 
 Inside this cave you can find a hidden *Hyper Potion*, *Red Shard*, 2 *Repels*, *Antidote*, *Ground Gem*. There's a door you can go through at the top to reach a green machine containing a *Metal Coat*!
 
@@ -140,6 +158,12 @@ After the fight, go to the left and grab *TM43 Flame Charge* in the storage room
 
 !enc(412, ["Grass"])
 
+<div class="modded-content" markdown="1">
+
+In the Route 4 grass, you can also encounter **Galarian Darmanitan** at any time.
+
+</div>
+
 Going up the left path first:
 
 !battle(["Odin", :HIKER, 0], "Forest Field")
@@ -169,6 +193,12 @@ Enter Calcenon City to the west.
 Inside the Pokemon Center, a person will tell you about the password *noitems*. Another person in here will offer an in-game trade: your Qwilfish for **Munchlax**!
 
 In a building to the right of the gym you can trade the Electirizer for an **Elekid**!
+
+<div class="modded-content" markdown="1">
+
+During the **Morning / Night**, you can also speak to the gentleman in the lower right of Calcenon City to trade any Pokemon for **Hisuian Zorua**.
+
+</div>
 
 Enter the gym at the top of the city.
 

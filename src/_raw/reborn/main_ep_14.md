@@ -58,6 +58,12 @@ With that out of the way, head up the now-open ladder up to Ametrine Mountain 3F
 
 !enc(439)
 
+<div class="modded-content" markdown="1">
+
+In Ametrine City, you can also encounter **Galarian Meowth** in the grass (Any), and obtain **Fuecoco** via an event inside the Pokemon Center during the **Morning / Day** if you have *Blue Moon Ice Cream*.
+
+</div>
+
 Hidden here you'll find a *Purple Shard*, *Resist Wing*, *X Attack*, and *Ether* until you come upon the first fork. To the right along a narrow cliffside, you can find hidden *PokeSnax* and *Blue Shard*. Double back and go left. You'll find a hidden *Purple Shard*, *Potion*, and *Zinc* as you proceed. Talk to Shelly here.
 
 Enter the small building nearby. Inside, talk to the old man to begin a quest. You can also talk to his computer to get the *Glitch Field Readout*.

@@ -44,13 +44,19 @@ On this floor, you'll need to push boulders into the dead ends in order to skate
 
 !enc(396, ["Fishing"], ["Old", "Good"], "Celestinine Mountain 4F")
 
+<div class="modded-content" markdown="1">
+
+Fishing in Celestinine Mountain 1F–B2F can also yield **Hisuian Qwilfish** at any time (evolve it by leveling up while knowing Barb Barrage).
+
+</div>
+
 We can fish up an ugly fish on this floor! This room contains a hidden *Flying Gem* and *Green Shard* as well as *TM03 Psyshock*, a *Dragon Scale*, *Timid Mint*, *Water Memory*, and *Exp. Candy XL*.
 
 Backtrack all the way to Celestinine 1F. Go left across the ice to enter Citrine Mountain 1F. Surf straight down, ride down the small waterfall, and pick up a hidden *Green Shard*, *Shoal Salt*, and *PokeSnax*. Push the nearby boulder to the left, then go up the waterfall and cross the now open ice patch.
 
-With the Silver Ring in hand, we can catch Corey's **Skuntank** here! Behind it, pick up the *Silver Card*.
+With the Silver Ring in hand, we can catch Corey's **Skuntank**<span class="modded-content"> (replaced by **Overqwil** or **Lokix** in AllGen / AnyGo)</span> here! Behind it, pick up the *Silver Card*.
 
-Make your way to Citrine Mountain 2F by climbing the ladder in the top left corner, and climb the waterfall. Pick up the *Prism Scale* and hidden *Common Candy*. Climb the waterfall at the top to reach 3F. Here, you'll find 3 *Exp. Candy XL*, *Amplifield Rock*, *Grass Memory*, *TM74 Gyro Ball*, hidden *Super Repel*, *Great Ball*, *Guard Spec.* and *Shoal Salt*. Oh, and you can get Corey's **Mareanie** here!
+Make your way to Citrine Mountain 2F by climbing the ladder in the top left corner, and climb the waterfall. Pick up the *Prism Scale* and hidden *Common Candy*. Climb the waterfall at the top to reach 3F. Here, you'll find 3 *Exp. Candy XL*, *Amplifield Rock*, *Grass Memory*, *TM74 Gyro Ball*, hidden *Super Repel*, *Great Ball*, *Guard Spec.* and *Shoal Salt*. Oh, and you can get Corey's **Mareanie**<span class="modded-content"> (replaced by **Glimmet** or **Salandit** in AllGen / AnyGo)</span> here!
 
 That wraps up our massive collection effort in the mountain complex. Return to Celestinine Cascade and head down the waterfall when you're ready.
 
@@ -59,6 +65,12 @@ That wraps up our massive collection effort in the mountain complex. Return to C
 Talk to Titania here, then enter the North Obsidia Water Grid at the bottom.
 
 !enc(467, nil, ["Old", "Good"])
+
+<div class="modded-content" markdown="1">
+
+Note that evolving **Goomy** inside the Water Treatment Center will evolve it into **Hisuian Sliggoo**.
+
+</div>
 
 In this area, we can hop across piles of trash if they're 2 spaces away. Make your way to the machine to the left - this is a water level machine. Pressing it will lower the water, letting us move trash around and progress. For now, lower the water and make your way to the right. In the very bottom right corner, in the mud behind a girder, you'll find the *Murkwater Surface Field Readout* hidden behind a pillar. Go up and right to enter the Central Obsidia Water Grid.
 

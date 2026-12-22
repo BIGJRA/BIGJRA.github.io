@@ -293,6 +293,12 @@ Fly on back, and head into the Victory Road.
 
 !enc(783, nil, nil, "Victory Road (Entrance & Hubs)")
 
+<div class="modded-content" markdown="1">
+
+In Victory Road, you can also encounter **Sneasler** on land at any time.
+
+</div>
+
 ### Logic Puzzle 1
 
 In the first room, you can get a hidden *Hyper Potion*, *HP Up*, and *Big Nugget*.

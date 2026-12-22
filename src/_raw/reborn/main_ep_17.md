@@ -315,6 +315,12 @@ Aside from all these items, each of the four maps has its own list of hidden ite
 
 !enc(694, ["Cave"], nil, "Tourmaline Desert (Layout 1)")
 
+<div class="modded-content" markdown="1">
+
+Throughout the Tourmaline Desert, you can also encounter **Brambleghast** and **Sandaconda** on land at any time, and gather coins for the **Gimmighoul** event (bring the coins to the Peridot Station Hiker).
+
+</div>
+
 Map 1 has this trainer, north of the train station from Peridot Ward:
 
 !battle(["Addison", :RANGERF, 0], "Desert Field")
@@ -581,6 +587,12 @@ Following this path will lead us to the top of Mirage Tower! Here we can pick up
 
 That's it for the Mirage Tower for now.
 
+<div class="modded-content" markdown="1">
+
+In the Mirage Tower Basement (available from Adrienn onward), you can also encounter **Dreepy** via an event at any time—walk into one of the Dreepy spooking around the basement.
+
+</div>
+
 ## Sugiline Cave
 
 Next, I'll take us to the Sugiline Cave. Head over to the east side of the greater desert and hug the right wall until you see a massive opening in a dune, then head in.
@@ -591,6 +603,12 @@ As in the other areas:
 - Talk to Taka while he's with you in the Sugiline Cave (+1 Taka)
 
 !enc(651)
+
+<div class="modded-content" markdown="1">
+
+Inside Sugiline Cave, you can also encounter **Klawf** on land (1F) and **Garganacl** on land (B1F) at any time.
+
+</div>
 
 Essentially Sugiline Cave has two floors: 1F, and B1F. Falling down a sand vortex on 1F leads you to B1F, but falling down a vortex in B1F brings you all the way back to the beginning of the cave. For this reason, I recommend quick-saving like crazy in here so you don't waste time and repels getting back to where you are.
 
@@ -634,6 +652,12 @@ While a fast Ice type can one-shot them, they can wear most teams down quickly. 
 
 !enc(661)
 
+<div class="modded-content" markdown="1">
+
+In the Sugiline Ruin, you can also encounter **Runerigus** and **Stonjourner** on land at any time.
+
+</div>
+
 Explore this room. You can find 2 hidden *Red Shards*, *Elemental Seed*, *Ultra Ball*, *Great Ball*, *Blast Powder*, *Purple Shard*, and *Iron*. At the top, you can get *TM71 Stone Edge*!
 
 Talk to the Arceus statue at the top, and vortices will show up all around. Hop down any one of them to reach Sugiline Ruin B1F.
@@ -652,6 +676,12 @@ As in the other areas:
 - Talk to Taka while he's with you in the Teknite Cave/Ridge (+1 Taka)
 
 !enc(638, nil, nil, "Teknite Cave 1F, 2F, 3F, 4F")
+
+<div class="modded-content" markdown="1">
+
+In Teknite Cave, you can also encounter **Tinkaton** on land at any time.
+
+</div>
 
 In the first room, grab the hidden *Tamato Berry* then proceed to 2F. In the next, grab the *Mountain Field Readout*, *Dawn Stone*, and hidden *Magical Seed*.
 
@@ -695,6 +725,12 @@ Time to proceed to the next story area! You've probably seen a large area surrou
 At the bottom right of this map but before you enter the Greater Tourmaline map, you will find a entrance to a train car. Go through this train car, and you'll emerge in the 1R253 Scrapyard!
 
 !enc(663)
+
+<div class="modded-content" markdown="1">
+
+In the 1R253 Scrapyard, you can also encounter **Raboot** on land at any time.
+
+</div>
 
 !img("scrapyard_main.png")
 
@@ -756,6 +792,12 @@ Follow the path through a ton of train cars until you emerge... what?
 You'll find yourself in a new location entirely. Not what you expected, huh?
 
 !enc(697)
+
+<div class="modded-content" markdown="1">
+
+In Once upon a Somewhere, you can also encounter **Corviknight**, **Polteageist**, **Sinistcha**, and **Indeedee** in the grass, as well as **Sinistea** via Headbutt at any time. In Once upon a Waste of Time, **Poltchageist** appears both in the grass and via Headbutt at any time.
+
+</div>
 
 It seems like this first map is an infinite maze - it essentially is. Try biking in random directions until you see a set of stairs ascending upwards, then take those. It usually takes a minute or so.
 

@@ -10,6 +10,12 @@ Head nearby the train station in Lower Peridot. While it is raining, if you have
 
 Nearby you'll find a hiker. Talk to him, then talk to the person in the house containing Whismur earlier on. Return to the hiker and follow him to the house to receive **Onix**!
 
+<div class="modded-content" markdown="1">
+
+After defeating Julia, you can also pick up a key next to Victoria for the abandoned house in Lower Peridot Ward to obtain **Eevee**.
+
+</div>
+
 Next, enter the Grand Hall. The Common Candy salesman near the shop is now gone, but in his place is a person with glasses who will give us the *Rainbow Field Readout*. Keep this field in mind for later.
 
 Now that we have a badge, Pokemarts will be updated:
@@ -106,7 +112,7 @@ Enter the building here and talk to the guy here. His Lillipup will run off - we
 - (B): *Blue Shard*
 - (C): *Green Shard*
 
-While it's windy, you can catch wild **Hoppip** here! Anyways, enter the slums.
+While it's windy, you can catch wild **Hoppip** here! <span class="modded-content">In the grass around Obsidia Ward and the Playground, you can also find **Yamper** (Morning / Night) and **Gossifleur** (Day).</span> Anyways, enter the slums.
 
 ## Obsidia Slums
 
@@ -128,6 +134,12 @@ Grab a *Potion* (A, below) in the trash can to the left and head up.
 
 To the left you'll find a Light Shard, which heals your party but disappears after.
 
+<div class="modded-content" markdown="1">
+
+In the Obsidia Slums, you can also encounter **Morpeko** via an event at any time.
+
+</div>
+
 If you talked to Victoria near the park earlier, head up and talk to Victoria for a battle. If you didn't or you want to skip her battle, talk to the fridge in the upper right corner to delete the barrier. Talk to the nearby trashcan to get a *PokeSnax*.
 
 !battle(["Victoria", :Victoria, 1])
@@ -141,6 +153,12 @@ After that's done, head down the escalator to the right. There are encounters in
 
 !enc(88)
 
+<div class="modded-content" markdown="1">
+
+**Maschiff** can also be encountered on land here in Obsidia Slums B1F at any time.
+
+</div>
+
 A long time from now you can trade Pidove away for something much better, so catch one if you like.
 
 !img("hidden014.png")
@@ -152,6 +170,12 @@ A long time from now you can trade Pidove away for something much better, so cat
 Sneak between the escalators to reach the latter and a *Carbos* in the next room. Head back up the escalator and go up to proceed.
 
 !enc(90)
+
+<div class="modded-content" markdown="1">
+
+**Lechonk** can also be encountered on land here in Obsidia Slums 1F at any time.
+
+</div>
 
 !battle(["Neville", :TechNerd, 0])
 
@@ -331,6 +355,12 @@ With all that out of the way, return to the park area and talk to Victoria, Amar
 
 !enc(269)
 
+<div class="modded-content" markdown="1">
+
+**Rellor** can also be found in the grass here at any time—note that it is only available in Obsidia Park during the Tangrowth event.
+
+</div>
+
 !img("hidden024.png")
 
 You can start by grabbing a hidden *Oran Berry* (A) in the third bush to the left.
@@ -454,7 +484,7 @@ There are hidden items too:
 - (C): *Carbos*
 - (D): *PokeSnax*
 
-The bottom left building is the Move Relearner house, but we can't enter it yet. Head in to the apartment to the right and talk to the girl on the left twice; for saving the Daycare couple, she'll give us an egg! It will be one of the following, determined randomly: **Clauncher**, **Seel**, **Remoraid**, **Spheal**, **Clamperl**, or **Frillish**. That's all here for now, so head next door to the game corner.
+The bottom left building is the Move Relearner house, but we can't enter it yet. Head in to the apartment to the right and talk to the girl on the left twice; for saving the Daycare couple, she'll give us an egg! It will be one of the following, determined randomly: **Clauncher**, **Seel**, **Remoraid**, **Spheal**, **Clamperl**, or **Frillish**<span class="modded-content"> (as well as **Tatsugiri**, **Cramorant**, **Veluza**, **Chewtle**, **Finizen**, or **Hisuian Basculin**)</span>. That's all here for now, so head next door to the game corner.
 
 <div class="shop_section"><table>
 <thead><tr><th colspan="2" class="table-header" style="text-align: center;"><strong>Onyx Arcade Loto Attendant</strong></th></tr></thead>
@@ -567,9 +597,21 @@ All of these Pokemon have something going for them:
 - Slugma
 - Shinx is one of the first Intimidate users we can get and evolves quickly.
 
+<div class="modded-content" markdown="1">
+
+At the Onyx Arcades, you can also obtain **Bombirdier**, **Milcery** (evolve by using a *Hand Mixer*), **Fidough**, **Silicobra**, and **Stonjourner** via events at any time.
+
+</div>
+
 Back outside, head into the building to the left. Fern's friend will feel bad and let us access the rooftop garden. Up here you'll find *TM63 Embargo*.
 
 !enc(128)
+
+<div class="modded-content" markdown="1">
+
+**Pawmi** can also be encountered in the grass on the Onyx Ward Roof at any time.
+
+</div>
 
 When the weather is clear up here, you can also find a **Pichu** behind a tree if you have snax in your bag.
 

@@ -14,6 +14,12 @@ Make your way to the Grandview Station, then head to the desert. As soon as you 
 
 !enc(841)
 
+<div class="modded-content" markdown="1">
+
+In the Twilight Desert (Tier 3), **Gholdengo** can also be encountered on land at any time.
+
+</div>
+
 !img("twilight.png")
 
 This map actually loops back onto itself from its west and east ends, so is a bit tricky to navigate. The map above should help you get a feel for which parts of the map connect. Hope you like Zygarde Cells, by the way. If you don't care about collecting them, you can just go straight up in this area.
@@ -180,6 +186,12 @@ Once you succeed, head up. Grab the hidden *Exp. Candy XL* and proceed. Enter th
 
 !enc(852, nil, nil, "New World (Victory Road)")
 
+<div class="modded-content" markdown="1">
+
+In Victory Road (Tier 2, Spirit Hunter quest + Elite Four opens the VR portals), you can also obtain **Koraidon** and **Miraidon** via events at any time. In **Citae Astrae** (Tier 4), talk to Elias in the Nightclub after the Victini quest to unlock **Wo-Chien**, **Chi-Yu**, **Ting-Lu**, and **Chien-Pao** via events at any time.
+
+</div>
+
 Follow the path to the next area.
 
 !enc(850)
@@ -213,6 +225,12 @@ Hop down the mudslide then return to the upper level. All the way in the bottom 
 Head back down and dive.
 
 !enc(851, nil, nil, "Aegir Cave Underwater")
+
+<div class="modded-content" markdown="1">
+
+While surfing in Aegir Cave (Tier 5), you can also encounter **Quaquaval** at any time.
+
+</div>
 
 You'll find a hidden *Max Repel*, *Super Potion*, and *Net Ball* down here. Surface at the end, grabbing the hidden *Berry Juice* in this room. You can steal these from wild Shuckle if you lose this one.
 
@@ -283,6 +301,12 @@ Head back to the Nightclub!
 Next, we're going to talk to Simon. He'll tell us about something happening in Agate City, so fly on over there. Dive down to reach the area where Lin got her Relic Stone, then enter the New World Door.
 
 !enc(869)
+
+<div class="modded-content" markdown="1">
+
+In **Manyworld Forest** (Tier 3), **Enamorus** is added to the Genie questline via an event at any time. In **Ametrine City** (Tier 3), after rescuing Radomus, talk to Fred in the Nightclub to unlock **Ogerpon** via an event—along with **Fezandipiti**, **Okidogi**, **Munkidori**, and **Pecharunt** via events in **Byxbysion Wasteland** at any time.
+
+</div>
 
 Hidden right behind the door is:
 
@@ -411,6 +435,12 @@ Back in the train station, talk with the group here.
 - Tell Adrienn you had to bring Terra back (+1 Terra)
 
 You'll also be given **Hoopa**! Walk on back to the nightclub.
+
+<div class="modded-content" markdown="1">
+
+After completing the Hoopa quest (Tier 5), **Scream Tail** (Paradox Jungle) and **Iron Bundle** (Paradox Meteor Base) also become available as repeatable land encounters.
+
+</div>
 
 ## Aiding and Abetting Bladestar
 

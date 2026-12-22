@@ -6,7 +6,7 @@ To continue the story, you can either head to Beryl Bridge and watch the intense
 
 ## The Mystery Egg and Other Quests
 
-First, after the events at the bridge, enter Corey's gym and enter his bedroom area. Here you'll find the *Silver Ring*, which will help us get some familiar Pokemon! Speaking of which, make your way to the Underroot and head to the bottom right section, then go left and up to reach the large pool in the center. You'll find a **Skrelp** here who will see the Silver Ring and join your team.
+First, after the events at the bridge, enter Corey's gym and enter his bedroom area. Here you'll find the *Silver Ring*, which will help us get some familiar Pokemon! Speaking of which, make your way to the Underroot and head to the bottom right section, then go left and up to reach the large pool in the center. You'll find a **Skrelp**<span class="modded-content"> (replaced by **Ivysaur** or **Butterfree** in AllGen / AnyGo)</span> here who will see the Silver Ring and join your team.
 
 Next, head to the Beryl Library. Talk to the Gothitelle here, then pick up trash and stray books all around the library by spamming the action button. Once you finish, talk to Gothitelle for a *Soul Candle*. You can also talk to one of the **Gothita** to obtain it.
 
@@ -27,7 +27,7 @@ Defeat them, and the kid will head back to his home.
 
 Next, it's time for the big one. Head back to the Jasper Police Station and talk to the chief, then talk to the female **Growlithe**. That alone is a decent reward, but we can take this Growlithe and any male Pokemon in its egg group to the daycare to produce an egg. Bring an egg back to the police station and we can trade it with the guy at the bottom to get what the community calls the Mystery Egg.
 
-The Mystery Egg can actually hatch to be one of 18 different Pokemon - all of which are pretty solid team members in an early-game scenario where a lot of the available Pokemon suck. You'll get one of the following, randomly determined: **Azurill**, **Mareanie**, **Staryu**, **Togepi**, **Sneasel**, **Shroomish**, **Gastly**, **Axew**, **Vulpix-Alola**, **Pawniard**, **Litwick**, **Trapinch**, **Cottonee**, **Vulpix**, **Elekid**, **Starly**, **Rockruff**, **Larvesta**.
+The Mystery Egg can actually hatch to be one of 18 different Pokemon - all of which are pretty solid team members in an early-game scenario where a lot of the available Pokemon suck. You'll get one of the following, randomly determined: **Azurill**, **Mareanie**, **Staryu**, **Togepi**, **Sneasel**, **Shroomish**, **Gastly**, **Axew**, **Vulpix-Alola**, **Pawniard**, **Litwick**, **Trapinch**, **Cottonee**, **Vulpix**, **Elekid**, **Starly**, **Rockruff**, **Larvesta**<span class="modded-content">, or one of the AllGen additions: **Nymble**, **Hisuian Qwilfish**, **Pincurchin**, **Falinks**, **Charcadet**, **Greavard**, **Toedscool**, **Galarian Darumaka**, **Cyclizar**, **Indeedee**, **Nacli**, **Galarian Meowth**, and **Orthworm**</span>.
 
 We can get the other 17 at a later time.
 
