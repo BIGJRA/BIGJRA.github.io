@@ -1214,6 +1214,10 @@ body.show-modded span.modded-content {
   display: inline;
 }
 
+body.show-modded tr.modded-content {
+  display: table-row;
+}
+
 .modded-toggle-wrap {
   margin: 14px 0 4px 0;
 }

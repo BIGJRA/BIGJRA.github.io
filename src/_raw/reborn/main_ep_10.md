@@ -31,12 +31,6 @@ We actually start in the South Aventurine Woods, however.
 
 !enc(282)
 
-<div class="modded-content" markdown="1">
-
-Along Route 1, you can also encounter **Galarian Ponyta** (Land, Any — same as Kantonian Ponyta), **Dubwool** (Grass, Any), and **Oinkologne** (Grass, Any).
-
-</div>
-
 You'll find hidden *Purple Shard* and *Green Shard* here, but we can't go left or right in this area quite yet. Instead, head up and enter Route 1 proper... but prepare yourself.
 
 !battle(["Fern", :Hotshot, 5], "Grassy Terrain")
@@ -138,12 +132,6 @@ With that out of the way, dismount off your Tauros with 'A' and jump down the le
 ## Vanhanen Castle
 
 !enc(292)
-
-<div class="modded-content" markdown="1">
-
-In the Vanhanen Labyrinth grass, you can also encounter **Hattrem** during the **Day**.
-
-</div>
 
 You can get the *Chess Board Field Readout* as well as hidden *Ice Gem*, *Red Shard*, *Nugget*, *Blue Shard*, *Exp. Candy XL*, *Timer Ball*, *Dusk Ball*, *Tiny Mushroom*, *Purple Shard*, *Health Wing*, *Magical Seed*, and *Quick Ball* all throughout the labyrinth. Grab the *Purple Shard* in a nearby rock then enter the castle.
 
@@ -252,12 +240,6 @@ Down from here, you'll find a hidden *Mental Herb* and another honey tree (B). I
 
 !enc(387, ["Cave", "Fishing"], ["Old", "Good"], "Celestinine Mountain B2F - 3F")
 
-<div class="modded-content" markdown="1">
-
-In North Aventurine Woods, you can also encounter **Cufant** in the grass during the **Morning**. Inside Celestinine Mountain, **Cetitan** appears on land during the **Day / Night**.
-
-</div>
-
 Note that we will eventually want a Qwilfish for an in-game trade.
 
 Grab the hidden *Ether* and *Repel*, then make your way to the ice puzzle. Slide your way to the center, then slide left and up from the top left part of the center to get the *Icy Field Readout*. Oh, and the Icy Rock to evolve Eevee into Glaceon is here as well. Slide to the left and down to head down some stairs from here.
@@ -350,7 +332,7 @@ Return to the Route 1 Nature Center and talk to the guy on the second floor who 
 
 <div class="modded-content" markdown="1">
 
-In South Aventurine Woods, you can also encounter **Flittle** in the grass during the **Morning / Day**. At the Route 1 Nature Center, you can repeatably trade a regular **Tauros** for a **Paldean Tauros** egg at any time.
+At the Route 1 Nature Center, you can repeatably trade a regular **Tauros** for a **Paldean Tauros** egg at any time.
 
 </div>
 

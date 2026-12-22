@@ -154,12 +154,6 @@ Talk to Charlotte then emerge at the top into Tanzan Cove.
 
 !enc(232, ["Grass", "Fishing"], ["Old"])
 
-<div class="modded-content" markdown="1">
-
-At Tanzan Cove, you can also encounter **Capsakid** in the grass and **Chewtle** by fishing with the *Old Rod* at any time.
-
-</div>
-
 In this area you can find a hidden *Escape Rope*, *Green Shard*, *Guard Spec.*, *Blue Shard*, *Peppermint*, *PokeSnax*, *Heart Scale*, *Rose Incense*, and *Elemental Seed*.
 
 Enter the house at the top.

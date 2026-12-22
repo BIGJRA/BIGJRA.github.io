@@ -132,12 +132,6 @@ Grab a hidden *Red Shard* outside, then an *X Attack* in the house. Make your wa
 
 !enc(150)
 
-<div class="modded-content" markdown="1">
-
-In Rhodochrine Jungle, you can also encounter **Rellor** (Grass, Day — walk 1000 steps with it in your team and level up to evolve), **Galarian Farfetch'd** (Land, Any — evolves after landing 3 critical hits in one battle), and **Squawkabilly** (Grass, Morning / Day).
-
-</div>
-
 Catch a Ledian for an in-game trade later, and a Farfetch'd to trade for a fossil later on as well.
 
 Grab a hidden *Exp. Candy XS* here, then head up and get a hidden *Rawst Berry* and *Rare Candy*, being careful to avoid stepping on the suspicious patch of grass. Head down and to the left, you'll see Meteor Grunts. You'll actually have a choice now on how to proceed - you can either step on the suspicious patch of grass or step on tall grass near the grunts to end up in a trap, or carefully sneak around the grunts and head up.
@@ -326,12 +320,6 @@ Around the town, you can find 2 hidden *Blue Shards*, *Escape Rope*, *Fighting G
 Continuing to the left into the cemetery area, you can find hidden *Elemental Seed* and *Poke Ball*.
 
 !enc(152)
-
-<div class="modded-content" markdown="1">
-
-Around Beryl Ward and Beryl Cemetery, you can also find **Smoliv** in the grass during the **Morning**, and **Applin** via Headbutt at any time.
-
-</div>
 
 Next, we're gonna head back through the jungle to get to the library. In the left room you can find a *TwistedSpoon*. Could be useful soon.
 

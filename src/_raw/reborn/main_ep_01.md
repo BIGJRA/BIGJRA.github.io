@@ -305,12 +305,6 @@ If you win, you'll be able to enter his garden.
 
 !enc(37, ["Grass"])
 
-<div class="modded-content" markdown="1">
-
-During the **Day**, **Blipbug** can also be encountered in the grass here in Lower Peridot Ward.
-
-</div>
-
 There is a trade for Sunkern we can do later on, so I recommend catching one. The topmost bush in this garden contains a hidden *Grass Gem*.
 
 Back in the main part of the ward, head to the right. Enter the first building here. You'll find out about an injured Skitty - when we get an Oran Berry we will be back. Head outside and go right.
@@ -338,12 +332,6 @@ When you beat him you can access the Lower Peridot Alley.
 
 !enc(52)
 
-<div class="modded-content" markdown="1">
-
-**Clobbopus** can also be encountered on land here in Lower Peridot Alley at any time.
-
-</div>
-
 Poochyena evolves early and can have the Moxie ability, so it can be fantastic in the early game.
 
 !battle(["Macy", :Punk, 0])
@@ -364,12 +352,6 @@ Head outside and go to the right under the bridge.
 When the weather is rainy, you'll find **Pansear** or **Panpour**, randomly determined. The second from the right box on the bottom row contains a *Purple Shard*. Head to the right.
 
 !enc(41)
-
-<div class="modded-content" markdown="1">
-
-**Shroodle** can also be encountered on land in the Underground Railnet at any time.
-
-</div>
 
 Woobat can be pretty solid thanks to its Simple ability, and you can evolve it early with enough friendship.
 
@@ -447,12 +429,6 @@ Enter the North Peridot Alleyway behind him.
 
 !enc(58)
 
-<div class="modded-content" markdown="1">
-
-**Nickit** can also be encountered on land here in North Peridot Alley at any time.
-
-</div>
-
 !battle(["Reginald", :StreetRat, 0])
 
 !battle(["Erick", :StreetRat, 0])
@@ -504,21 +480,9 @@ Around this time, your Zigzagoon/Bidoof will be able to learn Headbutt, so there
 
 !enc(37, ["Headbutt"])
 
-<div class="modded-content" markdown="1">
-
-Using Headbutt here in Lower Peridot Ward can also drop **Tarountula** at any time.
-
-</div>
-
 Note that we will eventually want a Mothim for an in-game trade, so ensure you catch a Male Burmy at some point. Next, head back to Opal Ward.
 
 !enc(29, ["Headbutt"])
-
-<div class="modded-content" markdown="1">
-
-Using Headbutt in Opal Ward can also drop **Skwovet** at any time.
-
-</div>
 
 Now is a good time to finish the Teddiursa quest if you haven't already. Keep in mind this has to be done on a clear day. After talking to it in the bottom part of the Lower Peridot Ward and then again on the left side near the Name Rater's house, you'll need to find it three more times. It can be found in one of the following locations, then will be found in the two after it in the list (cyclically).
 

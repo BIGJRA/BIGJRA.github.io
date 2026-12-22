@@ -1,0 +1,300 @@
+{
+  "episode-1": {
+    "Lower Peridot Ward Encounters: Grass": [
+      { "name": "Blipbug", "time": "Day" }
+    ],
+    "Lower Peridot Ward Encounters: Headbutt": [
+      { "name": "Tarountula", "time": "Any" }
+    ],
+    "Opal Ward Encounters: Headbutt": [
+      { "name": "Skwovet", "time": "Any" }
+    ],
+    "Lower Peridot Alley Encounters: Cave": [
+      { "name": "Clobbopus", "time": "Any" }
+    ],
+    "Underground Railnet Encounters: Cave": [
+      { "name": "Shroodle", "time": "Any" }
+    ],
+    "North Peridot Alley Encounters: Cave": [
+      { "name": "Nickit", "time": "Any" }
+    ]
+  },
+  "episode-2": {
+    "Obsidia Ward Encounters: Grass": [
+      { "name": "Yamper", "time": "Morning / Night" },
+      { "name": "Gossifleur", "time": "Day" }
+    ],
+    "Obsidia Slums B1F Encounters: Cave": [
+      { "name": "Maschiff", "time": "Any" }
+    ],
+    "Obsidia Slums 1F Encounters: Cave": [
+      { "name": "Lechonk", "time": "Any" }
+    ],
+    "Obsidia Park Encounters: Grass": [
+      { "name": "Rellor", "time": "Any", "note": "Tangrowth Event only" }
+    ],
+    "Onyx Ward Encounters: Grass": [
+      { "name": "Pawmi", "time": "Any" }
+    ]
+  },
+  "episode-3": {
+    "Rhodochrine Jungle Encounters: Grass": [
+      { "name": "Rellor", "time": "Day" },
+      { "name": "Galarian Farfetch'd", "time": "Any" },
+      { "name": "Squawkabilly", "time": "Morning / Day" }
+    ],
+    "Beryl Ward Encounters: Grass": [
+      { "name": "Smoliv", "time": "Morning" }
+    ],
+    "Beryl Ward Encounters: Headbutt": [
+      { "name": "Applin", "time": "Any" }
+    ],
+    "Beryl Cemetery Encounters: Grass": [
+      { "name": "Smoliv", "time": "Morning" }
+    ],
+    "Beryl Cemetery Encounters: Headbutt": [
+      { "name": "Applin", "time": "Any" }
+    ]
+  },
+  "episode-5": {
+    "Beryl Cave B1F Encounters: Cave": [
+      { "name": "Clodsire / Vileplume", "time": "Any", "note": "Replaces Corey's Nidorina" }
+    ],
+    "Citrine Mountain 2F Encounters: Cave": [
+      { "name": "Snom", "time": "Any" }
+    ],
+    "Yureyu Power Plant Encounters: Cave": [
+      { "name": "Tadbulb", "time": "Any" },
+      { "name": "Hisuian Voltorb", "time": "Any" },
+      { "name": "Galarian Yamask", "time": "Any" }
+    ]
+  },
+  "episode-6": {
+    "Apophyll Beach Encounters: Cave": [
+      { "name": "Wiglett", "time": "Any" }
+    ],
+    "Apophyll Beach Encounters: Rock Smash": [
+      { "name": "Sizzlipede", "time": "Any", "note": "Rock Smash" }
+    ],
+    "Apophyll Cave 1F Encounters: Cave": [
+      { "name": "Galarian Stunfisk", "time": "Any" },
+      { "name": "Sizzlipede", "time": "Any", "note": "Rock Smash" }
+    ],
+    "Pyrous Mountain 1F/2F/3F/B1F Encounters: Cave": [
+      { "name": "Rolycoly", "time": "Any" }
+    ]
+  },
+  "episode-7": {
+    "Azurine Island Encounters: Grass": [
+      { "name": "Toedscool", "time": "Any" },
+      { "name": "Paldean Wooper", "time": "Any" }
+    ],
+    "Byxbysion Wasteland Encounters: Grass": [
+      { "name": "Lokix", "time": "Any" },
+      { "name": "Toxel / Toxtricity", "time": "Any" }
+    ]
+  },
+  "episode-8": {
+    "Tanzan Cove Encounters: Grass": [
+      { "name": "Capsakid", "time": "Any" }
+    ],
+    "Tanzan Cove Encounters: Fishing": [
+      { "name": "Chewtle", "time": "Old" }
+    ]
+  },
+  "episode-9": {
+    "Tanzan Depths Encounters: Cave": [
+      { "name": "Orthworm", "time": "Morning" }
+    ]
+  },
+  "episode-10": {
+    "North Aventurine Woods Encounters: Grass": [
+      { "name": "Cufant", "time": "Morning" }
+    ],
+    "South Aventurine Woods Encounters: Grass": [
+      { "name": "Galarian Ponyta", "time": "Any", "note": "Route 1" },
+      { "name": "Dubwool", "time": "Any", "note": "Route 1" },
+      { "name": "Oinkologne", "time": "Any", "note": "Route 1" },
+      { "name": "Flittle", "time": "Morning / Day", "note": "South Aventurine Woods" }
+    ],
+    "Vanhanen Labyrinth Encounters: Grass": [
+      { "name": "Hattrem", "time": "Day" }
+    ],
+    "Celestinine Mountain B2F - 3F Encounters: Cave": [
+      { "name": "Cetitan", "time": "Day / Night" }
+    ]
+  },
+  "episode-11": {
+    "Iolia Valley Encounters: Grass": [
+      { "name": "Morpeko", "time": "Morning / Day" },
+      { "name": "Galarian Linoone", "time": "Any" }
+    ],
+    "Iolia Valley Caves Encounters: Cave": [
+      { "name": "Impidimp", "time": "Any", "note": "Sableye Cave" },
+      { "name": "Glimmora", "time": "Any" }
+    ]
+  },
+  "episode-12": {
+    "Route 2 Encounters: Grass": [
+      { "name": "Falinks", "time": "Night" },
+      { "name": "Cyclizar", "time": "Morning" }
+    ],
+    "Celestinine Cascade East Encounters: Grass": [
+      { "name": "Copperajah", "time": "Any" }
+    ]
+  },
+  "episode-13": {
+    "Citrine Mountain 1F / 3F Encounters: Cave": [
+      { "name": "Eiscue", "time": "Any" }
+    ],
+    "Route 3 Encounters: Grass": [
+      { "name": "Bombirdier", "time": "Day / Night" },
+      { "name": "Hisuian Sneasel", "time": "Morning / Day" }
+    ],
+    "Route 3 Caves Encounters: Cave": [
+      { "name": "Duraludon", "time": "Morning / Day" }
+    ],
+    "Route 4 Encounters: Grass": [
+      { "name": "Galarian Darmanitan", "time": "Any" }
+    ]
+  },
+  "episode-14": {
+    "Ametrine City Encounters: Grass": [
+      { "name": "Galarian Meowth", "time": "Any" }
+    ]
+  },
+  "episode-15": {
+    "Celestinine Mountain 4F Encounters: Fishing": [
+      { "name": "Hisuian Qwilfish", "time": "Any", "note": "1F-B2F" }
+    ]
+  },
+  "episode-16": {
+    "Tanzan Cove Underwater Encounters: Grass": [
+      { "name": "Drizzile", "time": "Any", "note": "Dive" }
+    ],
+    "South Peridot Alley Encounters: Cave": [
+      { "name": "Thievul", "time": "Any" },
+      { "name": "Grapploct", "time": "Any" }
+    ],
+    "Azurine Lake Encounters: Surfing": [
+      { "name": "Kilowattrel", "time": "Any" }
+    ],
+    "Azurine Lake Encounters: Fishing": [
+      { "name": "Veluza", "time": "Super" }
+    ],
+    "North Peridot Alley Encounters: Cave": [
+      { "name": "Mabosstiff", "time": "Any" }
+    ],
+    "Jasper Ward Encounters: Grass": [
+      { "name": "Hisuian Growlithe", "time": "Any" }
+    ],
+    "Beryl Cemetery Encounters: Grass": [
+      { "name": "Houndstone", "time": "Day / Night" }
+    ],
+    "Coral Lighthouse Encounters: Cave": [
+      { "name": "Galarian Corsola", "time": "Any" }
+    ],
+    "Onyx Ward Encounters: Grass": [
+      { "name": "Pawmo", "time": "Any" }
+    ],
+    "Chrysolia Spring 1F Encounters: Fishing": [
+      { "name": "Galarian Slowpoke", "time": "Morning / Day", "note": "Super Rod" }
+    ],
+    "Apophyll Beach Encounters: Cave": [
+      { "name": "Cramorant", "time": "Night" }
+    ],
+    "Azurine Lake Underwater Encounters: Grass": [
+      { "name": "Barraskewda", "time": "Any", "note": "Dive" }
+    ],
+    "Azurine Island Encounters: Grass": [
+      { "name": "Croagunk", "time": "Any" }
+    ]
+  },
+  "episode-17": {
+    "Tourmaline Desert (Layout 1) Encounters: Cave": [
+      { "name": "Brambleghast", "time": "Any" },
+      { "name": "Sandaconda", "time": "Any" }
+    ],
+    "Sugiline Cave Encounters: Cave": [
+      { "name": "Klawf", "time": "Any" },
+      { "name": "Garganacl", "time": "Any", "note": "B1F" }
+    ],
+    "Sugiline Ruin Encounters: Cave": [
+      { "name": "Runerigus", "time": "Any" },
+      { "name": "Stonjourner", "time": "Any" }
+    ],
+    "Teknite Cave 1F, 2F, 3F, 4F Encounters: Cave": [
+      { "name": "Tinkaton", "time": "Any" }
+    ],
+    "1R253 Scrapyard Encounters: Cave": [
+      { "name": "Raboot", "time": "Any" }
+    ],
+    "Once Upon a Somewhere Encounters: Grass": [
+      { "name": "Corviknight", "time": "Any" },
+      { "name": "Polteageist", "time": "Any" },
+      { "name": "Sinistcha", "time": "Any" },
+      { "name": "Indeedee", "time": "Any" }
+    ],
+    "Once Upon a Somewhere Encounters: Headbutt": [
+      { "name": "Sinistea", "time": "Any" }
+    ]
+  },
+  "episode-18": {
+    "Ametrine Mountain B4F Encounters: Cave": [
+      { "name": "Frigibax", "time": "Any" }
+    ],
+    "Route 4 (Forest Maps) Encounters: Fishing": [
+      { "name": "White-Striped Basculin", "time": "Any" }
+    ],
+    "Agate City Encounters: Surfing": [
+      { "name": "Finizen", "time": "Any", "note": "Agate City Surf / Dive" }
+    ],
+    "Agate City Encounters: Fishing": [
+      { "name": "Tatsugiri", "time": "Super Rod", "note": "Agate City Super Rod" }
+    ],
+    "Agate City Underwater Encounters: Grass": [
+      { "name": "Dondozo", "time": "Any", "note": "Agate City Land / Dive" }
+    ]
+  },
+  "episode-19": {
+    "Victory Road (Entrance & Hubs) Encounters: Cave": [
+      { "name": "Sneasler", "time": "Any" }
+    ]
+  },
+  "postgame-episode-3": {
+    "New World (Chrysolia Forest) Encounters: Grass": [
+      { "name": "Meowscarada", "time": "Any", "note": "Chrysolia Deepwoods" }
+    ]
+  },
+  "postgame-episode-4": {
+    "Twilight Desert Encounters: Cave": [
+      { "name": "Gholdengo", "time": "Any" }
+    ],
+    "Aegir Cave Underwater Encounters: Grass": [
+      { "name": "Quaquaval", "time": "Any", "note": "Surf" }
+    ]
+  },
+  "postgame-episode-5": {
+    "Unexplored Territory Encounters: Fishing": [
+      { "name": "Inteleon", "time": "Super" }
+    ]
+  },
+  "postgame-episode-6": {
+    "Idyll of Pestilence Encounters: Grass": [
+      { "name": "Spectrier", "time": "Any" }
+    ],
+    "Idyll of Panaceance Encounters: Grass": [
+      { "name": "Kubfu", "time": "Any" },
+      { "name": "Calyrex", "time": "Any" },
+      { "name": "Glastrier", "time": "Any" }
+    ]
+  },
+  "postgame-episode-7": {
+    "Rhodochrine Tree Encounters: Grass": [
+      { "name": "Rillaboom", "time": "Any" }
+    ],
+    "New World Helix Encounters: Grass": [
+      { "name": "Eternatus", "time": "Any" }
+    ]
+  }
+}

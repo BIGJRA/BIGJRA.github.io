@@ -212,12 +212,6 @@ Accept Zero's quest, then head over to the Peridot Ward. In Seacrest's garden, y
 
 !enc(878)
 
-<div class="modded-content" markdown="1">
-
-In the **Idyll of Pestilence** (Tier 6), **Spectrier** also appears as a normal land encounter at any time.
-
-</div>
-
 !img("idyll01.png")
 
 Make your way around the right side of the large hill. You'll see stairs here that let us climb up. Make your way to the top.
@@ -271,12 +265,6 @@ Eve will be your ally. The opponents team largely relies on hazard damage, corro
 Once you win, the Shaymin will purify the area! This area has the same basic layout as the wasteland version, but has new puzzles in each quadrant.
 
 !enc(879)
-
-<div class="modded-content" markdown="1">
-
-In the **Idyll of Panaceance**, you can also encounter **Kubfu** (Land, Tier 6), **Calyrex** (Land, Tier 6 — unlocked alongside Zacian/Zamazenta), and **Glastrier** (Land, Tier 7) at any time.
-
-</div>
 
 !img("idyll06.png")
 

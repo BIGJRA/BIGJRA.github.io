@@ -44,12 +44,6 @@ On this floor, you'll need to push boulders into the dead ends in order to skate
 
 !enc(396, ["Fishing"], ["Old", "Good"], "Celestinine Mountain 4F")
 
-<div class="modded-content" markdown="1">
-
-Fishing in Celestinine Mountain 1F–B2F can also yield **Hisuian Qwilfish** at any time (evolve it by leveling up while knowing Barb Barrage).
-
-</div>
-
 We can fish up an ugly fish on this floor! This room contains a hidden *Flying Gem* and *Green Shard* as well as *TM03 Psyshock*, a *Dragon Scale*, *Timid Mint*, *Water Memory*, and *Exp. Candy XL*.
 
 Backtrack all the way to Celestinine 1F. Go left across the ice to enter Citrine Mountain 1F. Surf straight down, ride down the small waterfall, and pick up a hidden *Green Shard*, *Shoal Salt*, and *PokeSnax*. Push the nearby boulder to the left, then go up the waterfall and cross the now open ice patch.

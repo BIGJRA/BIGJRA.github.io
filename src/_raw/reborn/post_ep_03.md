@@ -130,12 +130,6 @@ Fly over to Spinel Town, then make your way to the train in the south side of th
 
 !enc(838, nil, nil, "New World (Chrysolia Forest)")
 
-<div class="modded-content" markdown="1">
-
-In **Chrysolia Deepwoods** (Tier 6), **Meowscarada** also appears as a normal land encounter at any time.
-
-</div>
-
 The rest of the Ultra Beasts are wild-only in this game, so keep an eye out. Magnetic Lure makes getting one easier.
 
 Follow the path and exit through the New World Door on the other side.

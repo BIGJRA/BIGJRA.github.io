@@ -153,12 +153,6 @@ After that's done, head down the escalator to the right. There are encounters in
 
 !enc(88)
 
-<div class="modded-content" markdown="1">
-
-**Maschiff** can also be encountered on land here in Obsidia Slums B1F at any time.
-
-</div>
-
 A long time from now you can trade Pidove away for something much better, so catch one if you like.
 
 !img("hidden014.png")
@@ -170,12 +164,6 @@ A long time from now you can trade Pidove away for something much better, so cat
 Sneak between the escalators to reach the latter and a *Carbos* in the next room. Head back up the escalator and go up to proceed.
 
 !enc(90)
-
-<div class="modded-content" markdown="1">
-
-**Lechonk** can also be encountered on land here in Obsidia Slums 1F at any time.
-
-</div>
 
 !battle(["Neville", :TechNerd, 0])
 
@@ -354,12 +342,6 @@ If you're able to defeat this thing, you'll get **Litleo**!
 With all that out of the way, return to the park area and talk to Victoria, Amaria, and Florinia. Head into Obsidia Park. Note that once we are done here we can't re-enter, so if you want the hidden items and such grab them while we're here. All of the Pokemon will be available later, though.
 
 !enc(269)
-
-<div class="modded-content" markdown="1">
-
-**Rellor** can also be found in the grass here at any time—note that it is only available in Obsidia Park during the Tangrowth event.
-
-</div>
 
 !img("hidden024.png")
 
@@ -606,12 +588,6 @@ At the Onyx Arcades, you can also obtain **Bombirdier**, **Milcery** (evolve by 
 Back outside, head into the building to the left. Fern's friend will feel bad and let us access the rooftop garden. Up here you'll find *TM63 Embargo*.
 
 !enc(128)
-
-<div class="modded-content" markdown="1">
-
-**Pawmi** can also be encountered in the grass on the Onyx Ward Roof at any time.
-
-</div>
 
 When the weather is clear up here, you can also find a **Pichu** behind a tree if you have snax in your bag.
 

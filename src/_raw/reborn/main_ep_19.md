@@ -93,7 +93,6 @@ On Zekrom Route, you will get this (slightly different) doubles fight instead:
 
 !dbattle(["Arcturus", :NWCultist, 3], ["Angela", :NWCultistF, 2])
 
-
 After you defeat them, grab the hidden *Revive* and *Ice Heal*. Enter the nearby building. Follow the path inside.
 
 !dbattle(["Deryl", :TechNerd, 3], ["Naoman", :TechNerd, 3])
@@ -292,12 +291,6 @@ With all 18 badges, there is one more Default Mart update as well:
 Fly on back, and head into the Victory Road.
 
 !enc(783, nil, nil, "Victory Road (Entrance & Hubs)")
-
-<div class="modded-content" markdown="1">
-
-In Victory Road, you can also encounter **Sneasler** on land at any time.
-
-</div>
 
 ### Logic Puzzle 1
 

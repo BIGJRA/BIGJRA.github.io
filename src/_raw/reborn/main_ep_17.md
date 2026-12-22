@@ -317,7 +317,7 @@ Aside from all these items, each of the four maps has its own list of hidden ite
 
 <div class="modded-content" markdown="1">
 
-Throughout the Tourmaline Desert, you can also encounter **Brambleghast** and **Sandaconda** on land at any time, and gather coins for the **Gimmighoul** event (bring the coins to the Peridot Station Hiker).
+Throughout the Tourmaline Desert, you can gather coins for the **Gimmighoul** event (bring the coins to the Peridot Station Hiker).
 
 </div>
 
@@ -346,7 +346,6 @@ Map 1 has this trainer, north of the train station from Peridot Ward:
 - A decent bit west of the previous item, you'll find a hidden *Fire Gem*.
 - West of the here, you can find a *Dawn Stone* hidden in a rock.
 - Go down, around the right side of the large hill and go down past the tracks. You'll find a hidden *Fairy Gem* in a desert rose.
-
 
 **Map 2**
 
@@ -604,12 +603,6 @@ As in the other areas:
 
 !enc(651)
 
-<div class="modded-content" markdown="1">
-
-Inside Sugiline Cave, you can also encounter **Klawf** on land (1F) and **Garganacl** on land (B1F) at any time.
-
-</div>
-
 Essentially Sugiline Cave has two floors: 1F, and B1F. Falling down a sand vortex on 1F leads you to B1F, but falling down a vortex in B1F brings you all the way back to the beginning of the cave. For this reason, I recommend quick-saving like crazy in here so you don't waste time and repels getting back to where you are.
 
 On this first map, you can get a hidden *X Sp. Atk*, *Pop Rocks*, *Blue Shard*, and *Ultra Potion*. Drop down the bottom-left vortex first to B1F.
@@ -652,12 +645,6 @@ While a fast Ice type can one-shot them, they can wear most teams down quickly. 
 
 !enc(661)
 
-<div class="modded-content" markdown="1">
-
-In the Sugiline Ruin, you can also encounter **Runerigus** and **Stonjourner** on land at any time.
-
-</div>
-
 Explore this room. You can find 2 hidden *Red Shards*, *Elemental Seed*, *Ultra Ball*, *Great Ball*, *Blast Powder*, *Purple Shard*, and *Iron*. At the top, you can get *TM71 Stone Edge*!
 
 Talk to the Arceus statue at the top, and vortices will show up all around. Hop down any one of them to reach Sugiline Ruin B1F.
@@ -676,12 +663,6 @@ As in the other areas:
 - Talk to Taka while he's with you in the Teknite Cave/Ridge (+1 Taka)
 
 !enc(638, nil, nil, "Teknite Cave 1F, 2F, 3F, 4F")
-
-<div class="modded-content" markdown="1">
-
-In Teknite Cave, you can also encounter **Tinkaton** on land at any time.
-
-</div>
 
 In the first room, grab the hidden *Tamato Berry* then proceed to 2F. In the next, grab the *Mountain Field Readout*, *Dawn Stone*, and hidden *Magical Seed*.
 
@@ -725,12 +706,6 @@ Time to proceed to the next story area! You've probably seen a large area surrou
 At the bottom right of this map but before you enter the Greater Tourmaline map, you will find a entrance to a train car. Go through this train car, and you'll emerge in the 1R253 Scrapyard!
 
 !enc(663)
-
-<div class="modded-content" markdown="1">
-
-In the 1R253 Scrapyard, you can also encounter **Raboot** on land at any time.
-
-</div>
 
 !img("scrapyard_main.png")
 
@@ -795,7 +770,7 @@ You'll find yourself in a new location entirely. Not what you expected, huh?
 
 <div class="modded-content" markdown="1">
 
-In Once upon a Somewhere, you can also encounter **Corviknight**, **Polteageist**, **Sinistcha**, and **Indeedee** in the grass, as well as **Sinistea** via Headbutt at any time. In Once upon a Waste of Time, **Poltchageist** appears both in the grass and via Headbutt at any time.
+In Once upon a Waste of Time, **Poltchageist** appears both in the grass and via Headbutt at any time.
 
 </div>
 
@@ -968,6 +943,5 @@ You can consider trying to change up the field - Murkwater Surface can wear down
 Amaria's Doubles team is built well around the Water Surface and the spread of Surf to your party while taking little/no damage from the spread to her party members, as Vaporeon and Seismitoad both have Water Absorb. This means your own Water types will potentially have a harder time on this fight than the singles fight. With Primarina'and Blastoise's coverage, Lanturn to check your Electric types and no-status condition Lapras to potentially ruin a sweeper's day thanks to Perish Song and Protect, she has a pretty bulky team that can deal with lots of teams you attempt to use. On Zekrom Route only, her Blastoise has a Fighting type Z-move, as well.
 
 As with the singles fight you may consider transforming the field. Murkwater Surface will deal passive damage to her team members each turn... but Lanturn and Blastoise may change it back with Whirlpool. Icy Field helps alleviate the speed issues, boosts, etc... but can be changed back with Seismitoad's Earthquake. The latter is potentially a good route to go with if you have a fast special-attacking Grass type who can one shot Seismitoad on turn 1. You can also try using the Water Surface or Underwater to your advantage - without Swift Swim on any of her Pokemon, bringing some Swift Swimmers of your own might let you outspeed and crush her with the right setups. Raichu-Alola can do ok on the Water Surface in this fight, and Dhelmise can be really powerful Underwater. Any Pokemon with Water Absorb, Dry Skin, or Storm Drain such as Heliolisk and Cradily can also neutralize many of the attacks she will try to use and let you wear out her Pokemon, potentially to Toxic stall or take away her PP with the non-Water type moves. There are lots of strategies that you can use here once you get around how solid her team is in the the Water / Underwater fields.
-
 
 Regardless of which fight you chose, you'll be rewarded with the *Torrent Badge* and *TM55 Scald*. Sweet.

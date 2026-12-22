@@ -14,12 +14,6 @@ Proceed to the dive spot and surface.
 
 !enc(857)
 
-<div class="modded-content" markdown="1">
-
-Fishing with the *Super Rod* in Unexplored Territory (Tier 6) can also yield **Inteleon** at any time.
-
-</div>
-
 Go down and weasel your way between some rocks to find:
 
 **ZCell 26: Unexplored Territory**

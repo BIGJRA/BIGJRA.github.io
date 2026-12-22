@@ -14,12 +14,6 @@ Make your way to the Grandview Station, then head to the desert. As soon as you 
 
 !enc(841)
 
-<div class="modded-content" markdown="1">
-
-In the Twilight Desert (Tier 3), **Gholdengo** can also be encountered on land at any time.
-
-</div>
-
 !img("twilight.png")
 
 This map actually loops back onto itself from its west and east ends, so is a bit tricky to navigate. The map above should help you get a feel for which parts of the map connect. Hope you like Zygarde Cells, by the way. If you don't care about collecting them, you can just go straight up in this area.
@@ -225,12 +219,6 @@ Hop down the mudslide then return to the upper level. All the way in the bottom 
 Head back down and dive.
 
 !enc(851, nil, nil, "Aegir Cave Underwater")
-
-<div class="modded-content" markdown="1">
-
-While surfing in Aegir Cave (Tier 5), you can also encounter **Quaquaval** at any time.
-
-</div>
 
 You'll find a hidden *Max Repel*, *Super Potion*, and *Net Ball* down here. Surface at the end, grabbing the hidden *Berry Juice* in this room. You can steal these from wild Shuckle if you lose this one.
 

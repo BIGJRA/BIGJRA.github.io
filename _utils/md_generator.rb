@@ -175,6 +175,74 @@ def build_search_index(game, chapters)
   }
 end
 
+def load_allgen_encounters
+  path = File.join(UTILS_DIR, 'allgen_encounters.json')
+  return {} unless File.exist?(path)
+
+  JSON.parse(File.read(path, encoding: 'UTF-8'))
+rescue => e
+  warn "Warning: failed to load #{path}: #{e.message}"
+  {}
+end
+
+def build_allgen_tr(entry, table_html)
+  name = CGI.escapeHTML(entry['name'].to_s)
+  note = entry['note'] ? " (#{CGI.escapeHTML(entry['note'].to_s)})" : ''
+  time_str = entry['time'].to_s
+  colspan_m = table_html.match(/<th\s+colspan="(\d+)"/)
+  num_cols = colspan_m ? colspan_m[1].to_i : 3
+
+  rate_cells = if num_cols >= 4 && table_html.include?('Encounters: Grass')
+                 %w[Morning Day Night].map do |slot|
+                   active = time_str == 'Any' || time_str.include?(slot)
+                   "<td style=\"text-align: center\">#{active ? 'AllGen' : '--'}</td>"
+                 end
+               elsif num_cols >= 4
+                 rods = table_html.scan(/alt="(oldrod|goodrod|superrod)"/).flatten
+                 rods.map do |rod|
+                   rod_label = rod.sub('rod', '').capitalize
+                   active = time_str == 'Any' || time_str.include?(rod_label) || (entry['note'] && entry['note'].include?(rod_label))
+                   "<td style=\"text-align: center\">#{active ? 'AllGen' : '--'}</td>"
+                 end
+               else
+                 rate_text = 'AllGen'
+                 rate_text += " (#{CGI.escapeHTML(time_str)})" unless time_str.empty? || time_str == 'Any'
+                 ["<td style=\"text-align: center\">#{rate_text}</td>"]
+               end
+
+  # Pad/trim rate_cells to match num_cols - 2
+  expected_rates = [num_cols - 2, 1].max
+  rate_cells = rate_cells.first(expected_rates)
+  while rate_cells.length < expected_rates
+    rate_cells << '<td style="text-align: center">AllGen</td>'
+  end
+
+  <<~HTML.chomp
+    <tr class="modded-content">
+    <td style="text-align: center"><strong>#{name}</strong>#{note}</td>
+    <td style="text-align: center">--</td>
+    #{rate_cells.join("\n")}
+    </tr>
+  HTML
+end
+
+def inject_allgen_encounter_rows(content, slug, allgen_by_slug)
+  chapter_map = allgen_by_slug[slug]
+  return content unless chapter_map && !chapter_map.empty?
+
+  content.gsub(/<table>.*?<\/table>/m) do |table_html|
+    title_m = table_html.match(/<strong>([^<]+Encounters:[^<]+)<\/strong>/)
+    next table_html unless title_m
+
+    title = CGI.unescapeHTML(title_m[1])
+    entries = chapter_map[title]
+    next table_html unless entries && !entries.empty?
+
+    rows_html = entries.map { |entry| build_allgen_tr(entry, table_html) }.join("\n")
+    table_html.sub(/<\/table>\z/, "#{rows_html}\n</table>")
+  end
+end
+
 def generate_md_text(game = 'reborn', scripts_dir = nil, preview: false)
   func_wrapper = if preview || scripts_dir.nil? || scripts_dir == '--no-game-data'
                    PreviewFunctionWrapper.new(game)
@@ -182,6 +250,7 @@ def generate_md_text(game = 'reborn', scripts_dir = nil, preview: false)
                    FunctionWrapper.new(game, scripts_dir)
                  end
 
+  allgen_by_slug = game == 'reborn' ? load_allgen_encounters : {}
   chapters = []
   used_slugs = {}
 
@@ -198,6 +267,8 @@ def generate_md_text(game = 'reborn', scripts_dir = nil, preview: false)
         slug = generate_intelligent_slug(heading_info[:title], chapter_type, chapter_num)
         raise "Duplicate chapter slug generated: #{slug} for #{game}" if used_slugs[slug]
         used_slugs[slug] = true
+
+        curr = inject_allgen_encounter_rows(curr, slug, allgen_by_slug) if game == 'reborn'
 
         chapters << {
           title: heading_info[:title],

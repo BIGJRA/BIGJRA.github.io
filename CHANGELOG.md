@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.1.3] - 2026-12-21
+
+### Changed
+- Moved all 100 wild **AllGen 19.5** Pokémon encounters directly inside their corresponding `.encounter_section` HTML tables as `<tr class="modded-content">` rows via `_utils/allgen_encounters.json` and `_utils/md_generator.rb`, with `body.show-modded tr.modded-content { display: table-row; }` in `src/assets/css/style.scss` and automatic checklist checkboxes.
+- Removed redundant standalone wild-encounter `<div class="modded-content">` paragraphs from `src/_raw/reborn/*.md` while keeping Event, Password, Trade, Mystery Egg, Shop, and Quest `.modded-content` entries intact, and regenerated `src/reborn.md` + `src/reborn-chapters/*.md`.
+
 ## [0.1.2] - 2026-12-21
 
 ### Added

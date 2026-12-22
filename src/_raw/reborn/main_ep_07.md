@@ -8,7 +8,7 @@ Take the yacht to Azurine Island.
 
 <div class="modded-content" markdown="1">
 
-On Azurine Island, you can also find **Toedscool** in the grass (Any), **Paldean Wooper** on land alongside Johtonian Wooper (Any), and **Flamigo** standing around the island as an event during the **Morning / Day**.
+On Azurine Island, you can also find **Flamigo** standing around the island as an event during the **Morning / Day**.
 
 </div>
 
@@ -131,12 +131,6 @@ Once more, trainers in the Grand Hall have gotten stronger. Defeating them will 
 Head to the eastern side of the South Obsidia Ward. Talk to Cain to enter the Byxbysion Wasteland.
 
 !enc(209)
-
-<div class="modded-content" markdown="1">
-
-In the Byxbysion Wasteland grass, you can also encounter **Lokix** and **Toxel** / **Toxtricity** at any time.
-
-</div>
 
 In this first area you can find 2 hidden *Blue Shards*, *Green Shard*, *Potion*, *Telluric Seed*, and *Poison Gem*. Follow the ledge at the bottom and pick up a hidden *Full Heal* and *Red Shard*. A nearby slide will take you to a hidden *Green Shard* and *Escape Rope*. Read the grave while you're here to initiate a quest.
 

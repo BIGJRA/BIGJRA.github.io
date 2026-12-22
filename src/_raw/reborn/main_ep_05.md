@@ -256,12 +256,6 @@ Next, we're going to cross Beryl Bridge and smash the rock here, then enter.
 
 !enc(382, ["Cave"])
 
-<div class="modded-content" markdown="1">
-
-**Snom** can also be encountered on land here in Citrine Mountain at any time (evolve it during the **Night** with high happiness).
-
-</div>
-
 !img("citrine2f.png")
 
 1. Start by going to the right. You'll find a hidden *Ability Capsule* and in the wall you can get **Amaura** as long as you have an Ice Heal. Head back to the entrance.
@@ -284,12 +278,6 @@ Exit the cave via Escape Rope or backtracking to the top of the previous room.
 That wraps up all the sidequests for now, so enter the power plant on the east side of the Beryl Bridge near Citrine Mt.
 
 !enc(198)
-
-<div class="modded-content" markdown="1">
-
-Inside the Yureyu Power Plant, you can also encounter **Tadbulb**, **Hisuian Voltorb** (evolves with a *Leaf Stone*), and **Galarian Yamask** (evolves by leveling up to Lv. 34 during the **Night**) on land at any time.
-
-</div>
 
 Enter the two rooms on either side and talk to two monitors within to see four total scenes. Return to the entrance room and go up when you're ready for the gym battle. If you're having a hard time seeing, here's what the side rooms look like:
 

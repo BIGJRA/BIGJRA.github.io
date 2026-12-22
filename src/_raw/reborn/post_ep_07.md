@@ -134,7 +134,7 @@ With that, we finally reach the top of the tree!
 
 <div class="modded-content" markdown="1">
 
-At **Rhodochrine Tree** (Tier 7), **Rillaboom** appears on land (Any), and **Zarude** is available as a normal encounter via an event in **Rhodochrine Jungle** (Any).
+In **Rhodochrine Jungle** (Tier 7), **Zarude** is available as a normal encounter via an event in **Rhodochrine Jungle** (Any).
 
 </div>
 
@@ -325,12 +325,6 @@ Florinia will tell us that we need to catch Rayquaza in order to fix the issues 
 Finally, accept Smeargle's quest. Head over to Apophyll Cave and make your way to 2F. Enter the New World Door!
 
 !enc(887)
-
-<div class="modded-content" markdown="1">
-
-In **New World Helix** (Tier 7), **Eternatus** also appears as a normal land encounter at any time.
-
-</div>
 
 Depending on your story decisions thus far, you'll see Taka or Zero above, who will join you for this quest.
 

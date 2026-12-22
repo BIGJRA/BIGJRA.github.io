@@ -191,7 +191,7 @@ Anyways, back in Apophyll, we are next going to explore the optional area Apophy
 
 <div class="modded-content" markdown="1">
 
-Along Apophyll Beach, you can also encounter **Wiglett** on land and **Sizzlipede** via Rock Smash (both Apophyll Beach and Apophyll Cave) at any time. Inside Apophyll Cave, **Galarian Stunfisk** appears on land alongside Unovan Stunfisk, and in the deepest cave area you can find **Klawf** via an event using *PokeSnax*.
+In the deepest area of Apophyll Cave, you can find **Klawf** via an event using *PokeSnax*.
 
 </div>
 
@@ -228,12 +228,6 @@ Victoria has a tougher team than last time. She picked up a Mienfoo and finally 
 Cal is on the top of Pyrous Mountain. We aren't required to go up here yet as you only need to fight one of them, but we will need to climb it eventually, so I do it now. Make your way to the mountain via the bottom left corner of Apophyll Beach.
 
 !enc(33, nil, nil, "Pyrous Mountain 1F/2F/3F/B1F")
-
-<div class="modded-content" markdown="1">
-
-**Rolycoly** can also be encountered on land here in Pyrous Mountain at any time.
-
-</div>
 
 You can also find Magcargo by smashing the nearby pillars. Anyways, nothing to do on 1F so go to B1F via the ladder. You'll see a pillar glowing, which means we can drain lava by rock smashing it. Do so, then go down the ladder to the left to B2F.
 

@@ -60,7 +60,7 @@ With that out of the way, head up the now-open ladder up to Ametrine Mountain 3F
 
 <div class="modded-content" markdown="1">
 
-In Ametrine City, you can also encounter **Galarian Meowth** in the grass (Any), and obtain **Fuecoco** via an event inside the Pokemon Center during the **Morning / Day** if you have *Blue Moon Ice Cream*.
+In Ametrine City, you can also obtain **Fuecoco** via an event inside the Pokemon Center during the **Morning / Day** if you have *Blue Moon Ice Cream*.
 
 </div>
 

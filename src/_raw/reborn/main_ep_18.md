@@ -177,12 +177,6 @@ Complete an ice puzzle here, grab a *Paralyze Heal*, then take the waterfall dow
 
 !enc(379)
 
-<div class="modded-content" markdown="1">
-
-**Frigibax** can also be encountered on land here on Ametrine Mountain B4F at any time (in the same area where you fish for Dratini).
-
-</div>
-
 Yay, another pseudo legendary now obtainable.
 
 On this floor, you can also pick up the *Icium-Z* as well as a *Jolly Mint* and 4 *Exp. Candy XL*. You can also find a hidden *Burn Heal* and *Antidote* down here.
@@ -196,12 +190,6 @@ That wraps up all the optional rocks that we can climb, so fly on back to Calcen
 Note that there are a lot of different encounter tables for the various maps of Route 4.
 
 !enc(713, nil, nil, "Route 4 (Forest Maps)")
-
-<div class="modded-content" markdown="1">
-
-Fishing on Upper Route 4 (and in Agate City) can also yield **White-Striped Basculin** at any time, sharing a chance with Red/Blue Basculin on Route 4.
-
-</div>
 
 !battle(["Rhett", :HIKER, 0], "Forest Field")
 
@@ -524,7 +512,7 @@ We could accept Hardy's gym battle offer right away, but there are some sideques
 
 <div class="modded-content" markdown="1">
 
-Around Agate City, you can also encounter **Dondozo** (Land), **Tatsugiri** (Super Rod), **Finizen** (Surf / Dive underwater; evolves at Lv. 80), and **Maushold** (Event) at any time.
+Around Agate City, you can also obtain **Maushold** via an event at any time.
 
 </div>
 
