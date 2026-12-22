@@ -132,6 +132,12 @@ With that, we finally reach the top of the tree!
 
 !enc(889)
 
+<div class="modded-content" markdown="1">
+
+At **Rhodochrine Tree** (Tier 7), **Rillaboom** appears on land (Any), and **Zarude** is available as a normal encounter via an event in **Rhodochrine Jungle** (Any).
+
+</div>
+
 Go to the left all the way to what appears like a dead end, and you'll be able to get:
 
 **ZCell 57: Rhodochrine Tree**
@@ -149,6 +155,12 @@ Talk to Noel once more and you'll be taken to the base of the tree. That's it fo
 ## Mirage Tower Mirages
 
 Accept the quest from Aster, then fly over to Train Town in the desert. Take the portal to the Mirage Tower.
+
+<div class="modded-content" markdown="1">
+
+In **Mirage Tower?** (Tier 7), **Skeledirge** also appears on land at any time.
+
+</div>
 
 Talk to Laura in the first room. We'll get a choice on going higher in the tower to find Charlotte and lower to find Saphira - we'll be able to do both, though. I'll start by going up. Follow the path through the Mirage Tower the same way as before. When you reach the room that contained Honedge, enter the New World Door.
 
@@ -257,6 +269,12 @@ Nothing too crazy here, I guess. Deoxys Defense is probably the most threatening
 
 Once you win, you can catch **Deoxys**! 
 
+<div class="modded-content" markdown="1">
+
+After completing the Deoxys quest (Tier 6), talk to Fred in the Nightclub to unlock **Zacian** (Event in **Rhodochrine Jungle**, **Night**) and **Zamazenta** (Event in **Rhodochrine Jungle**, Any).
+
+</div>
+
 Head back to the nightclub.
 
 ## Cauldron of the Future
@@ -307,6 +325,12 @@ Florinia will tell us that we need to catch Rayquaza in order to fix the issues 
 Finally, accept Smeargle's quest. Head over to Apophyll Cave and make your way to 2F. Enter the New World Door!
 
 !enc(887)
+
+<div class="modded-content" markdown="1">
+
+In **New World Helix** (Tier 7), **Eternatus** also appears as a normal land encounter at any time.
+
+</div>
 
 Depending on your story decisions thus far, you'll see Taka or Zero above, who will join you for this quest.
 

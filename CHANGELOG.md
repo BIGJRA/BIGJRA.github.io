@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.1.2] - 2026-12-21
+
+### Added
+- Added a **Show Modded Content (AllGen 19.5)** checkbox on the home page (`src/index.md`) persisted via `localStorage` and applied before first paint (`src/_layouts/default.html`, `src/assets/js/myscripts.js`, `src/assets/css/style.scss`).
+- Integrated all **AllGen 19.5** Reborn catchable locations, encounter methods, times of day, and conditions into their corresponding chapters (`src/_raw/reborn/main_ep_01.md`–`main_ep_19.md` and `post_ep_01.md`–`post_ep_09.md`) wrapped in `.modded-content`.
+- Added the **AllGen 19.5 Evolution & Breeding Conditions** reference table and `partner` / `partnerpoke` password entry to `src/_raw/reborn/appendices.md`.
+
 ## [0.1.1] - 2026-12-21
 
 ### Fixed

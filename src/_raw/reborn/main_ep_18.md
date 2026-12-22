@@ -165,6 +165,12 @@ Complete an ice puzzle here, grab a *Paralyze Heal*, then take the waterfall dow
 
 !enc(379)
 
+<div class="modded-content" markdown="1">
+
+**Frigibax** can also be encountered on land here on Ametrine Mountain B4F at any time (in the same area where you fish for Dratini).
+
+</div>
+
 Yay, another pseudo legendary now obtainable.
 
 On this floor, you can also pick up the *Icium-Z* as well as a *Jolly Mint* and 4 *Exp. Candy XL*. You can also find a hidden *Burn Heal* and *Antidote* down here.
@@ -178,6 +184,12 @@ That wraps up all the optional rocks that we can climb, so fly on back to Calcen
 Note that there are a lot of different encounter tables for the various maps of Route 4.
 
 !enc(713, nil, nil, "Route 4 (Forest Maps)")
+
+<div class="modded-content" markdown="1">
+
+Fishing on Upper Route 4 (and in Agate City) can also yield **White-Striped Basculin** at any time, sharing a chance with Red/Blue Basculin on Route 4.
+
+</div>
 
 !battle(["Rhett", :HIKER, 0], "Forest Field")
 
@@ -497,6 +509,19 @@ In the next room, Lin will flex on us. Grab the hidden *Super Potion* and *Lucky
 ## Agate City
 
 We could accept Hardy's gym battle offer right away, but there are some sidequests with excellent rewards now open: to cut to the chase, we can actually get every single non-legendary Pokemon before fighting Hardy - and if we do get them all, there's a really awesome reward waiting for us. So, let's get into it.
+
+<div class="modded-content" markdown="1">
+
+Around Agate City and newly accessible areas before Hardy, several additional encounters and events are also open at any time:
+
+- **Agate City**: **Dondozo** (Land), **Tatsugiri** (Super Rod), **Finizen** (Surf / Dive underwater; evolves at Lv. 80), and **Maushold** (Event).
+- **Titania's Castle**: **Charcadet** (Event — follow it around the castle starting in the entrance hall).
+- **Apophyll Island**: **Kubfu** (Event — left outside Apophyll Academy with Urshifu in your 1st party slot).
+- **Obsidia Ward (Renovated)**: **Meltan** (Event — find the *Silphcase* in the Magic Square room and bring it to Silph Co.).
+- **Peridot Ward (Renovated)**: **Quaxly** (Event — in the water below Blacksteam Factory; requires Rock Climb).
+- **Opal Ward**: **Grookey** (Event — talk to the gentleman on the couch in the Grand Hall after Saphira).
+
+</div>
 
 Head to the left side of Agate City and into the Agate Circus.
 
@@ -861,6 +886,12 @@ Fly back over to Agate City once you've gotten all 731 Pokemon so far. Talk to B
 |600+           |*Groundium-Z*  |
 |700+           |*Blazikenite*  |
 |731            |**Poipole**    |
+
+<div class="modded-content" markdown="1">
+
+In AllGen 19.5, Bee's Dex Completion quest rewards **Kubfu** at **600 entries** and **Poipole** at **892 entries**.
+
+</div>
 
 Hell yes. One of the best Ultra Beasts is ours, before the last two gyms!
 

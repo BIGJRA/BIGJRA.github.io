@@ -14,6 +14,12 @@ Proceed to the dive spot and surface.
 
 !enc(857)
 
+<div class="modded-content" markdown="1">
+
+Fishing with the *Super Rod* in Unexplored Territory (Tier 6) can also yield **Inteleon** at any time.
+
+</div>
+
 Go down and weasel your way between some rocks to find:
 
 **ZCell 26: Unexplored Territory**
@@ -154,6 +160,12 @@ In the next room, use the Light Shard and grab the hidden *Dusk Ball* and *Max R
 These two don't make up a massive team, but are quite a huge pain. Try to get rid of Diancie on the first turn: the simplest way is probably using the Steelium-Z. Afterward, two at a time, you'll have to wear down the Crystal Aegislash. Knocking down one of its defensive stats may be useful - due to its massive HP, Counter and Mirror Coat may not be as effective. Endeavor, Destiny Bond, etc. are all excellent here as well. Or, the fun way: changing the field to Cave and collapsing it!
 
 Afterwards, you'll be able to fight and catch **Diancie**. Behind is the *Griseous Orb*, for some reason. Talk to Cain outside, then agree to escape together.
+
+<div class="modded-content" markdown="1">
+
+After completing the Diancie quest (Tier 6), **Flutter Mane** (Paradox Jungle) and **Iron Moth** (Paradox Meteor Base) also become available as repeatable land encounters.
+
+</div>
 
 It's worth noting that now that we've gotten to fight Crystal Aegislash, two of the developers in the Grand Hall secret room have slightly updated teams.
 

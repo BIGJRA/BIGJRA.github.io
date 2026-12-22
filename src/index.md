@@ -7,6 +7,13 @@ title: BIGJRA's Website
 
 I'm BIGJRA - a software engineer and a fan of the Reborn-verse! The walkthroughs on this site are a product of over five years of hard work and love for the following games, their developers, and their communities! Thank you for visiting my site!
 
+<div class="modded-toggle-wrap">
+  <label class="modded-toggle-label" for="moddedModeToggle">
+    <input type="checkbox" id="moddedModeToggle" />
+    <span>Show Modded Content (AllGen 19.5)</span>
+  </label>
+</div>
+
 <hr/>
 
 <div class="portfolio-item-container">

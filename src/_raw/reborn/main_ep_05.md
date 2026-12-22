@@ -234,7 +234,7 @@ On 1F, you'll find a hidden *Flying Gem*, *Burn Heal*, *Blue Shard*, and 2 *Ethe
 
 !enc(185)
 
-On B1F, you'll find a hidden *Green Shard*, *Awakening*, *Great Ball*, and a *Link Stone* in the cage which you'll need to open using a lever in the other. You can also find **Nidorina** in here who will go with you after seeing the Silver Ring. Pick up the *Rock Incense* and continue to the next floor. 
+On B1F, you'll find a hidden *Green Shard*, *Awakening*, *Great Ball*, and a *Link Stone* in the cage which you'll need to open using a lever in the other. You can also find **Nidorina**<span class="modded-content"> (replaced by **Clodsire** or **Vileplume** on land in AllGen / AnyGo)</span> in here who will go with you after seeing the Silver Ring. Pick up the *Rock Incense* and continue to the next floor. 
 
 !enc(186)
 
@@ -256,11 +256,17 @@ Next, we're going to cross Beryl Bridge and smash the rock here, then enter.
 
 !enc(382, ["Cave"])
 
+<div class="modded-content" markdown="1">
+
+**Snom** can also be encountered on land here in Citrine Mountain at any time (evolve it during the **Night** with high happiness).
+
+</div>
+
 !img("citrine2f.png")
 
 1. Start by going to the right. You'll find a hidden *Ability Capsule* and in the wall you can get **Amaura** as long as you have an Ice Heal. Head back to the entrance.
 2. Go down from the top of the area, grab the hidden *Super Potion* to the right. Head back up.
-3. Talk to **Croagunk** down from here, who will join us thanks to the Silver Ring. Get a hidden *Burn Heal* and Backtrack six platforms.
+3. Talk to **Croagunk**<span class="modded-content"> (replaced by **Hisuian Sneasel** or **Murkrow** in AllGen / AnyGo)</span> down from here, who will join us thanks to the Silver Ring. Get a hidden *Burn Heal* and Backtrack six platforms.
 4. Go left. Along this path you'll find *Blue Shard*, *Shoal Salt*, *Protein*, and *Hyper Potion*. It will fork again eventually: go down the left fork. You can find a hidden *Hyper Potion*, *Purple Shard*, and *Shoal Salt*. Also, pick up the *Short-Circuit Field Readout* here. Will be useful soon!
 5. Back up at the fork, go right. You'll find another 2 hidden *Shoal Salts*, *Blue Shard*, and *Max Repel*. Enter the cave entrance up from here, and pick up the hidden *Red Shard* as well as the *Exp. Candy M* and *NeverMeltIce* inside. Talk to Smoochum when you're ready.
 
@@ -278,6 +284,12 @@ Exit the cave via Escape Rope or backtracking to the top of the previous room.
 That wraps up all the sidequests for now, so enter the power plant on the east side of the Beryl Bridge near Citrine Mt.
 
 !enc(198)
+
+<div class="modded-content" markdown="1">
+
+Inside the Yureyu Power Plant, you can also encounter **Tadbulb**, **Hisuian Voltorb** (evolves with a *Leaf Stone*), and **Galarian Yamask** (evolves by leveling up to Lv. 34 during the **Night**) on land at any time.
+
+</div>
 
 Enter the two rooms on either side and talk to two monitors within to see four total scenes. Return to the entrance room and go up when you're ready for the gym battle. If you're having a hard time seeing, here's what the side rooms look like:
 

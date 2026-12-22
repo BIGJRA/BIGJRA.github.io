@@ -183,6 +183,12 @@ Go out and head up.
 
 !enc(247)
 
+<div class="modded-content" markdown="1">
+
+During the **Morning**, **Orthworm** can also be encountered on land here in Tanzan Depths.
+
+</div>
+
 You'll see some dialogue. Head down from here, you'll see a new path open up. Follow the new paths that keep opening up until you have to participate in a battle!
 
 !battle(["Gargantuan", :Steelix, 0], "Rocky Field")

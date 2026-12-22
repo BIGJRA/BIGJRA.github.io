@@ -66,6 +66,12 @@ You can first find it in the bottom left side of the area, disguised as Cubone (
 
 !enc(875, nil, nil, "Chrysolia Deepwoods Cave")
 
+<div class="modded-content" markdown="1">
+
+After completing the Mew quest (Tier 6), **Roaring Moon** and **Iron Valiant** also become available as repeatable land encounters in the Paradox Boss Room.
+
+</div>
+
 In this cave, you'll find a hidden *Green Shard*, *Pecha Berry*, *Red Hots*, *Ultra Ball*, *Ultra Potion*, and *Exp. Candy XL*. Halfway up the stairs, follow the path to a hidden *Dusk Ball* and:
 
 **ZCell 40: Chrysolia Deepwoods Cave**
@@ -206,6 +212,12 @@ Accept Zero's quest, then head over to the Peridot Ward. In Seacrest's garden, y
 
 !enc(878)
 
+<div class="modded-content" markdown="1">
+
+In the **Idyll of Pestilence** (Tier 6), **Spectrier** also appears as a normal land encounter at any time.
+
+</div>
+
 !img("idyll01.png")
 
 Make your way around the right side of the large hill. You'll see stairs here that let us climb up. Make your way to the top.
@@ -259,6 +271,12 @@ Eve will be your ally. The opponents team largely relies on hazard damage, corro
 Once you win, the Shaymin will purify the area! This area has the same basic layout as the wasteland version, but has new puzzles in each quadrant.
 
 !enc(879)
+
+<div class="modded-content" markdown="1">
+
+In the **Idyll of Panaceance**, you can also encounter **Kubfu** (Land, Tier 6), **Calyrex** (Land, Tier 6 — unlocked alongside Zacian/Zamazenta), and **Glastrier** (Land, Tier 7) at any time.
+
+</div>
 
 !img("idyll06.png")
 

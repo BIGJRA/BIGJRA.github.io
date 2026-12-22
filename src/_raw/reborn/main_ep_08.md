@@ -33,6 +33,12 @@ Back in Opal Ward, there are new trainers on the bridge.
 
 !battle(["Lulu", :BEAUTY, 0])
 
+<div class="modded-content" markdown="1">
+
+Now that you have defeated Aya, you can also head back to the Grand Stairway during the **Morning / Day** to obtain **Tinkatuff** via an event at the Karate Guy location.
+
+</div>
+
 Next, make your way all the way up to Citrine Mountain 2F via Beryl Bridge.
 
 !img("citrine2f2.png")
@@ -148,6 +154,12 @@ Talk to Charlotte then emerge at the top into Tanzan Cove.
 
 !enc(232, ["Grass", "Fishing"], ["Old"])
 
+<div class="modded-content" markdown="1">
+
+At Tanzan Cove, you can also encounter **Capsakid** in the grass and **Chewtle** by fishing with the *Old Rod* at any time.
+
+</div>
+
 In this area you can find a hidden *Escape Rope*, *Green Shard*, *Guard Spec.*, *Blue Shard*, *Peppermint*, *PokeSnax*, *Heart Scale*, *Rose Incense*, and *Elemental Seed*.
 
 Enter the house at the top.
@@ -165,6 +177,12 @@ To the left you can see something glowing in a bookshelf. Interact with it to ge
 Make your way back through Tanzan Mountain and exit at the bottom. Enter the forest on the bottom right side of this map.
 
 !enc(234)
+
+<div class="modded-content" markdown="1">
+
+During the **Night**, you can also encounter **Bramblin** via an event in Chrysolia Forest.
+
+</div>
 
 Make your way forward and follow the path up and around to the left.
 

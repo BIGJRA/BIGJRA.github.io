@@ -28,6 +28,19 @@
     });
   }
 
+  // 1b. Modded content (AllGen 19.5) toggle
+  const moddedModeToggle = document.getElementById("moddedModeToggle");
+  const isModdedEnabled = localStorage.getItem("showModdedContent") === "enabled";
+  document.body.classList.toggle("show-modded", isModdedEnabled);
+  if (moddedModeToggle) {
+    moddedModeToggle.checked = isModdedEnabled;
+    moddedModeToggle.addEventListener("change", function () {
+      const enabled = moddedModeToggle.checked;
+      document.body.classList.toggle("show-modded", enabled);
+      localStorage.setItem("showModdedContent", enabled ? "enabled" : "disabled");
+    });
+  }
+
   // 2. Delegated click handlers (replaces jQuery per-element listeners)
   document.addEventListener("click", function (event) {
     const target = event.target;

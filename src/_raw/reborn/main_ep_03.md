@@ -66,6 +66,12 @@ Head to the left into the Forest Park.
 
 !enc(132)
 
+<div class="modded-content" markdown="1">
+
+In Malchous Forest, you can also obtain **Wattrel** and **Hatenna** via overworld events at any time.
+
+</div>
+
 Head towards the center of the area, and chop the wiggly tree nearby. Following the path that this opens up below, you can grab hidden *X Speed*, *Full Heal*, and *Telluric Seed*. Chop the wiggly tree to the right nearby and receive a *Super Potion* from Heather, then chop the wiggly tree immediately to the left.
 
 From here, backtrack to the entrance of the forest. Go up and left, choosing to go left instead of climbing the two-tile wide set of stairs. Follow this path up and climb three sets of stairs: you'll see a Meteor Grunt here.
@@ -125,6 +131,12 @@ Back in Beryl, head left.
 Grab a hidden *Red Shard* outside, then an *X Attack* in the house. Make your way left, grab the hidden *Poke Ball*, and enter the jungle.
 
 !enc(150)
+
+<div class="modded-content" markdown="1">
+
+In Rhodochrine Jungle, you can also encounter **Rellor** (Grass, Day — walk 1000 steps with it in your team and level up to evolve), **Galarian Farfetch'd** (Land, Any — evolves after landing 3 critical hits in one battle), and **Squawkabilly** (Grass, Morning / Day).
+
+</div>
 
 Catch a Ledian for an in-game trade later, and a Farfetch'd to trade for a fossil later on as well.
 
@@ -232,7 +244,7 @@ Hidden here is an *Exp. Candy S*. We can't do anything with these glowy rocks fo
 
 !enc(153, ["Grass", "Fishing"], ["Old"])
 
-Head to the right first. You'll find a hidden *Chesto Berry* here. Take the nearby stairs to reach a new area of the jungle. You can find a hidden *Red Shard* and *Exp. Candy S* here. You can also battle and catch **Taillow** at the top.
+Head to the right first. You'll find a hidden *Chesto Berry* here. Take the nearby stairs to reach a new area of the jungle. You can find a hidden *Red Shard* and *Exp. Candy S* here. You can also battle and catch **Taillow**<span class="modded-content"> (or **Rookidee**, which shares a 25% chance with this event)</span> at the top.
 
 Back in the Underroot, take the path up from here and cut the wiggly tree. Take the nearby stairs to access another section of jungle. Go up here to find a hidden *Ether* and **Stantler**.
 
@@ -314,6 +326,12 @@ Around the town, you can find 2 hidden *Blue Shards*, *Escape Rope*, *Fighting G
 Continuing to the left into the cemetery area, you can find hidden *Elemental Seed* and *Poke Ball*.
 
 !enc(152)
+
+<div class="modded-content" markdown="1">
+
+Around Beryl Ward and Beryl Cemetery, you can also find **Smoliv** in the grass during the **Morning**, and **Applin** via Headbutt at any time.
+
+</div>
 
 Next, we're gonna head back through the jungle to get to the library. In the left room you can find a *TwistedSpoon*. Could be useful soon.
 

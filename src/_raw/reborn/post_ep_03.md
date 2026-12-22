@@ -32,6 +32,12 @@ Head up when you're ready for one heck of a battle.
 
 !dbattle(["Keldeo", :KELDEO, 0], ["Swords of Justice", :MUSKETEER3, 0], "Ashen Beach")
 
+<div class="modded-content" markdown="1">
+
+After completing the Swords of Justice quest (Tier 3), **Great Tusk** (Paradox Jungle) and **Iron Treads** (Paradox Meteor Base) become available as repeatable land encounters. Across the Paradox areas starting in Tier 2, you can also encounter **Slither Wing**, **Sandy Shocks**, and **Brute Bonnet** (Paradox Jungle, repeatable), **Iron Jugulis**, **Iron Hands**, and **Iron Thorns** (Paradox Meteor Base, repeatable), and **Roaring Moon** / **Iron Valiant** (Paradox Boss Room — early catch by initiating the Paradox battle via **Koraidon** / **Miraidon**).
+
+</div>
+
 We once had an optional Victoria battle on Ashen Beach, then the Kiki fight. One of the Victory Road spirits battled on it too, but this is the fourth significant battle in the whole game here. May take a bit of time to get used to it again!
 
 Anyways, this is the hardest fight in the Postgame so far. 12 Pokemon that are all threats, inherently or because of the field, against you and an ally that loves to make terrible decisions sometimes (COME ON PRIMARINA TARGET KELDEO IT'S THE OBVIOUS THREAT). You have to have some kind of plan for the opener: Weavile uses Beat Up on Cobalion, granting it +5 attack by the turn's end. Not good. On top of that, all the field boosted mud attacks, Surf, and Focus Blast will deal heavy damage. I recommend first stopping Weavile, getting up Trick Room and doing everything in your power to defeat the right side first, then hoping you end up in a position where Alistasia's Hawlucha is alive, since it can OHKO all three of the Swords of Justice and Mega Lucario. Psychic moves are generally good here - boosted Calm Mind and Psychic with speed support may be one way to sweep. 
@@ -123,6 +129,12 @@ Talk to Nyu in the Nightclub and accept his quest.
 Fly over to Spinel Town, then make your way to the train in the south side of the Chrysolia Forest. Enter the New World Door to the right.
 
 !enc(838, nil, nil, "New World (Chrysolia Forest)")
+
+<div class="modded-content" markdown="1">
+
+In **Chrysolia Deepwoods** (Tier 6), **Meowscarada** also appears as a normal land encounter at any time.
+
+</div>
 
 The rest of the Ultra Beasts are wild-only in this game, so keep an eye out. Magnetic Lure makes getting one easier.
 

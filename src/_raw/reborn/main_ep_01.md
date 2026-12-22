@@ -111,6 +111,12 @@ Upstairs, you'll be asked which starter Pokemon you'd like to get. You actually 
 - The Fire types: **Charmander**, **Cyndaquil**, **Torchic**, **Chimchar**, **Tepig**, **Fennekin**, **Litten**
 - The Water types: **Squirtle**, **Totodile**, **Mudkip**, **Piplup**, **Oshawott**, **Froakie**, **Popplio**
 
+<div class="modded-content" markdown="1">
+
+With the `partner` or `partnerpoke` password active, you can also choose **Partner Pikachu** or **Partner Eevee** as your starter here in the Grand Hall.
+
+</div>
+
 Another feature that Pokemon Reborn has is that it doesn't lock each Pokemon's 'hidden' ability behind special methods of obtaining: every Pokemon has an equal chance of having its hidden ability as its normal abilities. That means you can get Intimidate Litten, Sheer Force Totodile, Contrary Snivy, etc. as your starter!
 
 It is ultimately up to you what you choose. Many players recommend Torchic due to its Speed Boost ability, but each starter can be useful in its own way.
@@ -201,7 +207,7 @@ You'll need two Pokemon to be able to fight the last two, so catch a second if y
 
 !dbattle(["Jackson", :COOLTRAINER_Male, 0], ["Mack", :StreetRat, 0])
 
-When you win, you'll get **Pachirisu** or **Zigzagoon**, randomly determined. Note that whenever there is a random event like this, you will be able to get the other Pokemon later in the game (here is where the monotype passwords would come into play: the *monoelectric* password would guarantee Pachirisu, for example, while *mononormal* would guarantee Zigzagoon).
+When you win, you'll get **Pachirisu** or **Zigzagoon**<span class="modded-content"> (or **Cufant**, which shares a chance with them here)</span>, randomly determined. Note that whenever there is a random event like this, you will be able to get the other Pokemon later in the game (here is where the monotype passwords would come into play: the *monoelectric* password would guarantee Pachirisu, for example, while *mononormal* would guarantee Zigzagoon).
 
 If you got Zigzagoon, you can train that up instead of Bidoof if you'd like for Headbutt, which it learns at level 11. Also, it might be worthwhile to save before you get the Pokemon: both of these can have the Pickup ability, which can be incredible in Pokemon Reborn. [Click here for details about Pickup in Reborn.](#pickup-table)
 
@@ -252,9 +258,15 @@ More hidden items around here include:
 - (E): *Exp. Candy XS*
 - (F): *Common Candy*
 
-With the PokeSnax in our bag, we can talk to the northernmost dumpster here to catch **Gulpin**. Inside the house, also thanks to the snax, you'll be able to catch **Whismur**.
+With the PokeSnax in our bag, we can talk to the northernmost dumpster here to catch **Gulpin**<span class="modded-content"> (or **Galarian Zigzagoon** if using a *mononormal* or *monodark* password)</span>. Inside the house, also thanks to the snax, you'll be able to catch **Whismur**<span class="modded-content"> (which shares a chance with **Machop**, or **Roggenrola** on *monorock*)</span>.
 
-Return to the guy we gave money to - behind him in a house you will find **Minccino** or **Espurr**, randomly determined. With the snax in your bag, it will join you!
+Return to the guy we gave money to - behind him in a house you will find **Minccino** or **Espurr**<span class="modded-content"> (or **Toxel**, which shares a chance with them)</span>, randomly determined. With the snax in your bag, it will join you!
+
+<div class="modded-content" markdown="1">
+
+Around Lower Peridot Ward (at any time), you can also find **Impidimp** and **Gimmighoul** via overworld events.
+
+</div>
 
 On the left side of the Pokemon Center, you can find a hidden *Poison Gem* in some trash paper (G). In a house below, a guy will give you the *Old Rod*!
 
@@ -287,6 +299,12 @@ If you win, you'll be able to enter his garden.
 
 !enc(37, ["Grass"])
 
+<div class="modded-content" markdown="1">
+
+During the **Day**, **Blipbug** can also be encountered in the grass here in Lower Peridot Ward.
+
+</div>
+
 There is a trade for Sunkern we can do later on, so I recommend catching one. The topmost bush in this garden contains a hidden *Grass Gem*.
 
 Back in the main part of the ward, head to the right. Enter the first building here. You'll find out about an injured Skitty - when we get an Oran Berry we will be back. Head outside and go right.
@@ -314,6 +332,12 @@ When you beat him you can access the Lower Peridot Alley.
 
 !enc(52)
 
+<div class="modded-content" markdown="1">
+
+**Clobbopus** can also be encountered on land here in Lower Peridot Alley at any time.
+
+</div>
+
 Poochyena evolves early and can have the Moxie ability, so it can be fantastic in the early game.
 
 !battle(["Macy", :Punk, 0])
@@ -334,6 +358,12 @@ Head outside and go to the right under the bridge.
 When the weather is rainy, you'll find **Pansear** or **Panpour**, randomly determined. The second from the right box on the bottom row contains a *Purple Shard*. Head to the right.
 
 !enc(41)
+
+<div class="modded-content" markdown="1">
+
+**Shroodle** can also be encountered on land in the Underground Railnet at any time.
+
+</div>
 
 Woobat can be pretty solid thanks to its Simple ability, and you can evolve it early with enough friendship.
 
@@ -411,6 +441,12 @@ Enter the North Peridot Alleyway behind him.
 
 !enc(58)
 
+<div class="modded-content" markdown="1">
+
+**Nickit** can also be encountered on land here in North Peridot Alley at any time. In Peridot Ward itself, you can fish up **Wiglett** with the *Old Rod* in the water pond inside the house at any time, and on a *monoghost* run the Gulpin event yields **Galarian Corsola**.
+
+</div>
+
 !battle(["Reginald", :StreetRat, 0])
 
 !battle(["Erick", :StreetRat, 0])
@@ -462,9 +498,21 @@ Around this time, your Zigzagoon/Bidoof will be able to learn Headbutt, so there
 
 !enc(37, ["Headbutt"])
 
+<div class="modded-content" markdown="1">
+
+Using Headbutt here in Lower Peridot Ward can also drop **Tarountula** at any time.
+
+</div>
+
 Note that we will eventually want a Mothim for an in-game trade, so ensure you catch a Male Burmy at some point. Next, head back to Opal Ward.
 
 !enc(29, ["Headbutt"])
+
+<div class="modded-content" markdown="1">
+
+Using Headbutt in Opal Ward can also drop **Skwovet** at any time.
+
+</div>
 
 Now is a good time to finish the Teddiursa quest if you haven't already. Keep in mind this has to be done on a clear day. After talking to it in the bottom part of the Lower Peridot Ward and then again on the left side near the Name Rater's house, you'll need to find it three more times. It can be found in one of the following locations, then will be found in the two after it in the list (cyclically).
 

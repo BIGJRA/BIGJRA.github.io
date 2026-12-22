@@ -242,6 +242,12 @@ Boosted Dark moves are pretty incredible here - pair a sweeper with something to
 
 Once you win, you can catch **Yveltal**.
 
+<div class="modded-content" markdown="1">
+
+After completing the Xerneas/Yveltal quest (Tier 7), follow Luna to **Iolia Valley** to encounter **Terapagos** via an event at any time.
+
+</div>
+
 Talk to Noel towards the top, then attempt to exit once you're ready for one more fight.
 
 !battle(["Eclipse", :UMBECLIPSE, 0], "Rainbow Field")
