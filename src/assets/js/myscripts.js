@@ -304,4 +304,168 @@
       }
     });
   });
+
+  // 6. Persistent walkthrough checklist (encounters, battles, items, modded entries, tables)
+  const chapterContent = document.querySelector(".chapter-content");
+  if (chapterContent) {
+    const storageKey = "wt_checklist:" + window.location.pathname.replace(/\/+$/, "");
+    let savedMap = {};
+    try {
+      const raw = localStorage.getItem(storageKey);
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        if (parsed && typeof parsed === "object") savedMap = parsed;
+      }
+    } catch (_) {
+      savedMap = {};
+    }
+
+    const persistChecklist = function () {
+      try {
+        const keys = Object.keys(savedMap);
+        if (keys.length === 0) {
+          localStorage.removeItem(storageKey);
+        } else {
+          localStorage.setItem(storageKey, JSON.stringify(savedMap));
+        }
+      } catch (_) {
+        // ignore storage quota errors
+      }
+    };
+
+    const seenKeys = Object.create(null);
+    const makeItemKey = function (prefix, text) {
+      const norm = String(text || "").trim().replace(/\s+/g, " ").slice(0, 90);
+      const base = prefix + ":" + norm;
+      const count = (seenKeys[base] || 0) + 1;
+      seenKeys[base] = count;
+      return count === 1 ? base : base + "#" + count;
+    };
+
+    const allCheckboxes = [];
+    const updateSidebarStats = function () {
+      if (!statusEl) return;
+      const checkedCount = allCheckboxes.reduce(function (acc, cb) {
+        return acc + (cb.checked ? 1 : 0);
+      }, 0);
+      statusEl.textContent = checkedCount + " / " + allCheckboxes.length + " done";
+    };
+
+    let statusEl = null;
+
+    const attachCheckbox = function (targetEl, mountEl, key, prepend) {
+      if (!targetEl || !mountEl || targetEl.dataset.wtCheckedInit) return;
+      targetEl.dataset.wtCheckedInit = "1";
+
+      const cb = document.createElement("input");
+      cb.type = "checkbox";
+      cb.className = "wt-check";
+      cb.setAttribute("aria-label", "Mark completed");
+      cb.checked = !!savedMap[key];
+
+      if (cb.checked) {
+        targetEl.classList.add("is-completed");
+      }
+
+      cb.addEventListener("click", function (e) {
+        e.stopPropagation();
+      });
+
+      cb.addEventListener("change", function () {
+        if (cb.checked) {
+          targetEl.classList.add("is-completed");
+          savedMap[key] = 1;
+        } else {
+          targetEl.classList.remove("is-completed");
+          delete savedMap[key];
+        }
+        persistChecklist();
+        updateSidebarStats();
+      });
+
+      if (prepend) {
+        mountEl.insertBefore(cb, mountEl.firstChild);
+      } else {
+        mountEl.appendChild(cb);
+      }
+      allCheckboxes.push(cb);
+    };
+
+    // Encounter table rows
+    chapterContent.querySelectorAll(".encounter_section table").forEach(function (table) {
+      const headerEl = table.querySelector("thead th");
+      const headerText = headerEl ? headerEl.textContent.trim() : "enc";
+      table.querySelectorAll("tr").forEach(function (tr) {
+        const firstTd = tr.querySelector("td");
+        if (!firstTd) return;
+        const key = makeItemKey("enc", headerText + "|" + firstTd.textContent);
+        attachCheckbox(tr, firstTd, key, true);
+      });
+    });
+
+    // Other checkable tables (AllGen Evolution/Breeding, Raid Dens, Move Tutors, Bee's Dex tables)
+    chapterContent.querySelectorAll(".modded-content table, .den_table table, .tutor_table table, .chapter-content > table").forEach(function (table) {
+      if (table.closest(".encounter_section") || table.closest(".trainer_section") || table.closest(".shop_section")) return;
+      table.querySelectorAll("tr").forEach(function (tr) {
+        const firstTd = tr.querySelector("td");
+        if (!firstTd) return;
+        const key = makeItemKey("tbl", firstTd.textContent);
+        attachCheckbox(tr, firstTd, key, true);
+      });
+    });
+
+    // Trainer / Boss battle headers
+    chapterContent.querySelectorAll(".trainer_section").forEach(function (section) {
+      const headerTh = section.querySelector(".header-th");
+      const titleEl = headerTh ? headerTh.querySelector("strong") : null;
+      if (!headerTh || !titleEl) return;
+      const key = makeItemKey("battle", titleEl.textContent);
+      attachCheckbox(section, headerTh, key, true);
+    });
+
+    // Checklist bullets (hidden items, quests, modded encounters, relationship choices)
+    chapterContent.querySelectorAll("ul > li, ol > li").forEach(function (li) {
+      if (li.closest("#quote") || li.closest(".spoilerDiv")) return;
+      const key = makeItemKey("li", li.textContent);
+      attachCheckbox(li, li, key, true);
+    });
+
+    // Standalone modded encounter paragraphs
+    chapterContent.querySelectorAll(".modded-content > p").forEach(function (p) {
+      const key = makeItemKey("mod", p.textContent);
+      attachCheckbox(p, p, key, true);
+    });
+
+    // Add compact progress & reset bar in the TOC sidebar if there are checkable items
+    const tocSidebarEl = document.getElementById("tocSidebar");
+    if (tocSidebarEl && allCheckboxes.length > 0) {
+      const bar = document.createElement("div");
+      bar.className = "checklist-sidebar-bar";
+
+      statusEl = document.createElement("span");
+      statusEl.className = "checklist-progress-text";
+
+      const resetBtn = document.createElement("button");
+      resetBtn.type = "button";
+      resetBtn.className = "checklist-reset-btn";
+      resetBtn.textContent = "Reset";
+      resetBtn.title = "Clear all completed checkmarks on this page";
+      resetBtn.addEventListener("click", function () {
+        allCheckboxes.forEach(function (cb) {
+          cb.checked = false;
+        });
+        chapterContent.querySelectorAll(".is-completed").forEach(function (el) {
+          el.classList.remove("is-completed");
+        });
+        savedMap = {};
+        persistChecklist();
+        updateSidebarStats();
+      });
+
+      bar.appendChild(statusEl);
+      bar.appendChild(resetBtn);
+      tocSidebarEl.appendChild(bar);
+      updateSidebarStats();
+    }
+  }
 })();

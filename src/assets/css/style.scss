@@ -1249,3 +1249,101 @@ body.night-mode .modded-toggle-label {
 body.night-mode .modded-toggle-label input[type="checkbox"] {
   accent-color: #bb86fc;
 }
+
+/*******************
+Persistent Checklist
+********************/
+
+.wt-check {
+  width: 15px;
+  height: 15px;
+  margin: 0 7px 0 0;
+  vertical-align: middle;
+  cursor: pointer;
+  accent-color: #0F79D0;
+  flex-shrink: 0;
+}
+
+body.night-mode .wt-check {
+  accent-color: #bb86fc;
+}
+
+.trainer_section .header-th .wt-check {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  margin: 0;
+}
+
+.trainer_section .header-th {
+  padding-left: 34px;
+  padding-right: 54px;
+}
+
+.is-completed {
+  opacity: 0.45;
+  transition: opacity 0.15s ease;
+}
+
+.is-completed:hover {
+  opacity: 0.72;
+}
+
+li.is-completed,
+p.is-completed,
+tr.is-completed td {
+  text-decoration: line-through;
+}
+
+.trainer_section.is-completed .header-th strong {
+  text-decoration: line-through;
+}
+
+.checklist-sidebar-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid #d8dee4;
+  font-size: 13px;
+}
+
+.checklist-progress-text {
+  color: #57606a;
+  font-weight: 600;
+}
+
+.checklist-reset-btn {
+  padding: 3px 8px;
+  font-size: 12px;
+  border: 1px solid #c5c5c5;
+  border-radius: 4px;
+  background: #ffffff;
+  color: #333;
+  cursor: pointer;
+}
+
+.checklist-reset-btn:hover {
+  background: #f0f3f6;
+}
+
+body.night-mode .checklist-sidebar-bar {
+  border-top-color: #333;
+}
+
+body.night-mode .checklist-progress-text {
+  color: #b0b0b0;
+}
+
+body.night-mode .checklist-reset-btn {
+  background: #242424;
+  border-color: #444;
+  color: #e0e0e0;
+}
+
+body.night-mode .checklist-reset-btn:hover {
+  background: #303030;
+}
