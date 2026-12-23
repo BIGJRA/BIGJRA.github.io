@@ -304,8 +304,8 @@ class TrainerGetter
 
         if boss_data[:onEntryEffects]
           entryEffects = boss_data[:onEntryEffects]
-          if entryEffects.keys != [:message]
-            # Workaround for onEntryEffects note "100 shields"
+          if entryEffects.keys == [] || entryEffects.keys == [:message]
+          else
             boss_data[:onBreakEffects][100] = entryEffects
           end
         end
@@ -367,15 +367,15 @@ class TrainerGetter
               :sideChangesSide, :playersideChangeCount, :userSwitch, :endTurn, :opponentSwitch, :shiny,
               :shieldCountChange, :chargeSetupMessage, :CustomMethod, :firstUnfaintedOpposingEffect,
               :sideChanges, :statBoosts, :item, :itemChange,  # these appear to do nothing in current code
-              :delay
+              :repeat, #does nothing
+              :delay, :loopingsetchanges, :typeSequence,
+              :getsOverwritten, :turntypeDamage,
+              :endCondition # this makes sense in theory but it's only part of the Tiempa cluster so idc
             ]
             if !expected.include?(attribute)
-              # raise "WARNING: unexpected boss charge attack attribute: #{attribute} for trainer #{trainer_id}"
+              raise "WARNING: unexpected boss charge attack attribute: #{attribute} for trainer #{trainer_id}"
             end
           end
-
-          # TODO: queueDelays, kaina's funky firstUnfaintedOpposingEffect
-
           if effs[:effect]
             if effs[:effect] != nil
               raise "double check :effect attribute, previously it was always nil -> ignorable"
@@ -430,7 +430,7 @@ class TrainerGetter
               form = effs[:speciesUpdate][1]
             else
               monKey = effs[:speciesUpdate]
-              form = 0 # todo maybe?
+              form = 0
             end
             formKey = @pokemonHash[monKey].to_a[form][0]
             if formKey != "Normal Form"
@@ -586,6 +586,7 @@ class TrainerGetter
             elsif effs[:CustomMethod].match(/^timewarp/)
               eff_strs.push("A timewarp to the last snapshot occurs...")
             else
+              # TODO - these
               pp "WARNING: Custom method not yet handled: #{effs[:CustomMethod]}"
             end
           end
@@ -607,6 +608,26 @@ class TrainerGetter
             end
             eff_strs.push(action_str)
           end
+          if effs[:typeSequence]
+            # See bosskecleon. a weird one probably not used elsewhere lol
+            cycles = []
+            effs[:typeSequence].each do |_num, change|
+              cycles.push(change[:typeChange].map {|type| @typeHash[type][:name]}.join("/"))
+            end
+            eff_strs.push("Boss's typing advances in cycle: #{cycles.join(', ')}")
+          end
+          if effs[:getsOverwritten]
+            overwriting_actions = effs[:getsOverwritten]
+            overwrite_str = "Overwritten by: <em>#{overwriting_actions.join(", ")}</em>"
+            eff_strs.push(overwrite_str)
+          end
+          if effs[:turntypeDamage]
+            # type, animation, damageDenom, message, hitself
+            type = @typeHash[effs[:turntypeDamage][0]][:name]
+            hit_str = "Deals #{type}-type damage at end of turn"
+            eff_strs.push(hit_str)
+          end
+
 
           result += "- #{eff_strs.join("\n- ")}"
           shield_break_details.push(result)
