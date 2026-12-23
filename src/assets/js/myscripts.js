@@ -30,14 +30,33 @@
 
   // 1b. Modded content (AllGen 19.5) toggle
   const moddedModeToggle = document.getElementById("moddedModeToggle");
-  const isModdedEnabled = localStorage.getItem("showModdedContent") === "enabled";
-  document.body.classList.toggle("show-modded", isModdedEnabled);
+  const allgenHeaderToggle = document.getElementById("allgenHeaderToggle");
+
+  function syncModdedUI(enabled) {
+    document.body.classList.toggle("show-modded", enabled);
+    if (moddedModeToggle) moddedModeToggle.checked = enabled;
+    if (allgenHeaderToggle) {
+      allgenHeaderToggle.textContent = enabled ? "AllGen Mod: ON" : "AllGen Mod: OFF";
+      allgenHeaderToggle.setAttribute("aria-pressed", enabled ? "true" : "false");
+      allgenHeaderToggle.classList.toggle("is-on", enabled);
+    }
+  }
+
+  syncModdedUI(localStorage.getItem("showModdedContent") === "enabled");
+
   if (moddedModeToggle) {
-    moddedModeToggle.checked = isModdedEnabled;
     moddedModeToggle.addEventListener("change", function () {
       const enabled = moddedModeToggle.checked;
-      document.body.classList.toggle("show-modded", enabled);
       localStorage.setItem("showModdedContent", enabled ? "enabled" : "disabled");
+      syncModdedUI(enabled);
+    });
+  }
+
+  if (allgenHeaderToggle) {
+    allgenHeaderToggle.addEventListener("click", function () {
+      const enabled = !document.body.classList.contains("show-modded");
+      localStorage.setItem("showModdedContent", enabled ? "enabled" : "disabled");
+      syncModdedUI(enabled);
     });
   }
 

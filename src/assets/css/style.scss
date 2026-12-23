@@ -1351,3 +1351,95 @@ body.night-mode .checklist-reset-btn {
 body.night-mode .checklist-reset-btn:hover {
   background: #303030;
 }
+
+/*******************
+AllGen Mod Header Toggle & Area Tables
+********************/
+
+#banners button.mod-toggle-btn {
+  background-color: #4a4a4a;
+  color: #ddd;
+  border: none;
+  padding: 4px 10px;
+  font-size: 13px;
+  line-height: 1.4;
+  cursor: pointer;
+}
+
+#banners button.mod-toggle-btn:hover {
+  background-color: #5d5d5d;
+}
+
+#banners button.mod-toggle-btn.is-on {
+  background-color: #6b4fbb;
+  color: #fff;
+}
+
+#banners button.mod-toggle-btn.is-on:hover {
+  background-color: #7c60cc;
+}
+
+.allgen-mod-section {
+  margin: 16px 0 22px;
+  padding: 12px 14px;
+  border-left: 4px solid #6b4fbb;
+  background: #f5f2fc;
+  border-radius: 0 6px 6px 0;
+  content-visibility: auto;
+  contain-intrinsic-size: auto 220px;
+}
+
+.allgen-mod-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+
+.allgen-mod-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #6b4fbb;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+
+.allgen-mod-table {
+  width: 100%;
+  margin-bottom: 0;
+  font-size: 14px;
+  background: #fff;
+}
+
+.allgen-mod-table th {
+  background: #4e398c;
+  color: #fff;
+  padding: 7px 9px;
+}
+
+.allgen-mod-table td {
+  padding: 6px 9px;
+  white-space: normal;
+}
+
+body.night-mode .allgen-mod-section {
+  background: #1d1927;
+  border-left-color: #bb86fc;
+}
+
+body.night-mode .allgen-mod-badge {
+  background: #bb86fc;
+  color: #121212;
+}
+
+body.night-mode .allgen-mod-table {
+  background: #171717;
+}
+
+body.night-mode .allgen-mod-table th {
+  background: #3b2d63;
+}

@@ -37,6 +37,11 @@
                 View on GitHub
               </a>
             {% endif %}
+            {% if page.game_key == 'reborn' or page.url contains '/reborn/' %}
+            <button id="allgenHeaderToggle" type="button" class="mod-toggle-btn" aria-pressed="false" title="Toggle Modded (AllGen) Content">
+              AllGen Mod: OFF
+            </button>
+            {% endif %}
             <button id="nightModeToggle" type="button" aria-label="Toggle night mode">
               <img src="{{ '/assets/images/day.png' | relative_url }}" alt="Day Mode Icon" class="banner-icon" id="nightModeIcon">
             </button>

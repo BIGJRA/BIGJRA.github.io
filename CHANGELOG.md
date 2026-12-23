@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.1.4] - 2026-12-23
+
+### Added
+- Integrated all 214 AllGen Mod encounter/event/password entries and 86 AllGen Evolution & Breeding entries (`_utils/allgen_reborn_data.json`, `_utils/md_generator.rb`) into toggleable `.modded-content.allgen-mod-section` blocks across Reborn chapters and Appendices, plus searchable entries in `reborn-search.json`.
+- Added a header `AllGen Mod: ON/OFF` toggle button on Reborn pages (`src/_layouts/default.html`, `src/assets/js/myscripts.js`, `src/assets/css/style.scss`) synced with the home-page **Show Modded Content** setting (`showModdedContent` / `body.show-modded`).
+
 ## [0.1.3] - 2026-12-21
 
 ### Changed

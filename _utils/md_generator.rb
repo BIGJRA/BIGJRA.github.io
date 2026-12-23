@@ -243,6 +243,144 @@ def inject_allgen_encounter_rows(content, slug, allgen_by_slug)
   end
 end
 
+def build_allgen_table_html(rows, title:, is_evolution: false)
+  lines = []
+  lines << '<div class="modded-content allgen-mod-section" data-mod="allgen">'
+  lines << "  <div class=\"allgen-mod-header\"><span class=\"allgen-mod-badge\">AllGen Mod</span> <strong>#{CGI.escapeHTML(title)}</strong></div>"
+  lines << '  <table class="allgen-mod-table">'
+  if is_evolution
+    lines << '    <thead><tr><th>Pokémon</th><th>Type</th><th>Method</th><th>How to Obtain</th></tr></thead>'
+    lines << '    <tbody>'
+    rows.each do |r|
+      lines << "      <tr><td><strong>#{CGI.escapeHTML(r['pokemon'].to_s)}</strong></td><td>#{CGI.escapeHTML(r['type'].to_s)}</td><td>#{CGI.escapeHTML(r['method'].to_s)}</td><td>#{CGI.escapeHTML(r['notes'].to_s)}</td></tr>"
+    end
+  else
+    lines << '    <thead><tr><th>Pokémon</th><th>Type</th><th>Method</th><th>Location</th><th>Time</th><th>Notes</th></tr></thead>'
+    lines << '    <tbody>'
+    rows.each do |r|
+      lines << "      <tr><td><strong>#{CGI.escapeHTML(r['pokemon'].to_s)}</strong></td><td>#{CGI.escapeHTML(r['type'].to_s)}</td><td>#{CGI.escapeHTML(r['method'].to_s)}</td><td>#{CGI.escapeHTML(r['location'].to_s)}</td><td>#{CGI.escapeHTML(r['time'].to_s)}</td><td>#{CGI.escapeHTML(r['notes'].to_s)}</td></tr>"
+    end
+  end
+  lines << '    </tbody>'
+  lines << '  </table>'
+  lines << '</div>'
+  lines.join("\n")
+end
+
+def insert_after_md_h2_section(md, section_id, snippet)
+  lines = md.lines
+  target_idx = nil
+  seen = Hash.new(0)
+
+  lines.each_with_index do |line, idx|
+    next unless line =~ /^(#+)\s+(.+?)\s*$/
+    level = Regexp.last_match(1).length
+    title = Regexp.last_match(2).strip
+    next if title.empty?
+
+    base = heading_to_anchor(title)
+    count = seen[base]
+    seen[base] += 1
+    anchor = count.zero? ? base : "#{base}-#{count}"
+
+    if level == 2 && anchor == section_id
+      target_idx = idx
+      break
+    end
+  end
+
+  return nil unless target_idx
+
+  insert_idx = lines.length
+  ((target_idx + 1)...lines.length).each do |idx|
+    if lines[idx] =~ /^##\s+/
+      insert_idx = idx
+      break
+    end
+  end
+
+  new_lines = lines[0...insert_idx] + ["\n", snippet, "\n\n"] + lines[insert_idx..]
+  new_lines.join
+end
+
+def inject_allgen_sections(game, chapters)
+  return [] unless game == 'reborn'
+
+  data_path = File.join(ROOT_DIR, '_utils', 'allgen_reborn_data.json')
+  return [] unless File.exist?(data_path)
+
+  data = JSON.parse(File.read(data_path, encoding: 'UTF-8'))
+  by_chapter = (data['encounters'] || []).group_by { |r| r['chapter'] }
+  search_extras = []
+
+  chapters.each do |chapter|
+    rows = by_chapter[chapter[:slug]] || []
+    fallback_rows = []
+
+    rows.group_by { |r| r['section'] }.each do |sec_id, sec_rows|
+      if sec_id && !sec_id.empty?
+        snippet = build_allgen_table_html(sec_rows, title: "AllGen Mod Pokémon in this Area (#{sec_rows.length})")
+        updated = insert_after_md_h2_section(chapter[:content], sec_id, snippet)
+        if updated
+          chapter[:content] = updated
+          sec_rows.each do |r|
+            search_extras << {
+              t: "#{r['pokemon']} (AllGen Mod)",
+              c: chapter[:title],
+              g: chapter[:group],
+              u: "#{chapter[:url]}##{sec_id}",
+              l: 3
+            }
+          end
+        else
+          fallback_rows.concat(sec_rows)
+        end
+      else
+        fallback_rows.concat(sec_rows)
+      end
+    end
+
+    unless fallback_rows.empty?
+      anchor_id = "allgen-mod-#{chapter[:slug]}"
+      inner_table = build_allgen_table_html(fallback_rows, title: "AllGen Mod Additions (#{fallback_rows.length})")
+      inner_body = inner_table.sub(/\A<div class="modded-content allgen-mod-section" data-mod="allgen">\n/, '').sub(/\n<\/div>\z/, '')
+      chapter[:content] = "#{chapter[:content]}\n\n<div class=\"modded-content allgen-mod-section\" data-mod=\"allgen\" id=\"#{anchor_id}\">\n#{inner_body}\n</div>"
+      chapter[:all_anchors] << anchor_id unless chapter[:all_anchors].include?(anchor_id)
+      fallback_rows.each do |r|
+        search_extras << {
+          t: "#{r['pokemon']} (AllGen Mod)",
+          c: chapter[:title],
+          g: chapter[:group],
+          u: "#{chapter[:url]}##{anchor_id}",
+          l: 3
+        }
+      end
+    end
+
+    if chapter[:slug] == 'appendices' && data['evolutions'] && !data['evolutions'].empty?
+      evo_rows = data['evolutions']
+      evo_id = 'allgen-mod-evolutions'
+      inner_table = build_allgen_table_html(evo_rows, title: "Evolution & Breeding Pokémon (#{evo_rows.length})", is_evolution: true)
+      inner_body = inner_table.sub(/\A<div class="modded-content allgen-mod-section" data-mod="allgen">\n/, '').sub(/\n<\/div>\z/, '')
+      evo_block = "<div class=\"modded-content allgen-mod-section\" data-mod=\"allgen\">\n<h2 id=\"#{evo_id}\">AllGen Mod: Evolution &amp; Breeding Pokémon</h2>\n#{inner_body}\n</div>"
+      chapter[:content] = "#{chapter[:content]}\n\n#{evo_block}"
+      chapter[:toc] << { level: 2, title: 'AllGen Mod: Evolution & Breeding Pokémon', anchor: evo_id }
+      chapter[:all_anchors] << evo_id unless chapter[:all_anchors].include?(evo_id)
+      evo_rows.each do |r|
+        search_extras << {
+          t: "#{r['pokemon']} (AllGen Evolution)",
+          c: chapter[:title],
+          g: chapter[:group],
+          u: "#{chapter[:url]}##{evo_id}",
+          l: 3
+        }
+      end
+    end
+  end
+
+  search_extras
+end
+
 def generate_md_text(game = 'reborn', scripts_dir = nil, preview: false)
   func_wrapper = if preview || scripts_dir.nil? || scripts_dir == '--no-game-data'
                    PreviewFunctionWrapper.new(game)
@@ -313,9 +451,13 @@ def generate_md_text(game = 'reborn', scripts_dir = nil, preview: false)
     chapter[:next_chapter] = idx < chapters.length - 1 ? { title: chapters[idx + 1][:title], url: chapters[idx + 1][:url] } : nil
   end
 
+  allgen_search = inject_allgen_sections(game, chapters)
+  search_idx = build_search_index(game, chapters)
+  search_idx[:entries].concat(allgen_search) unless allgen_search.empty?
+
   {
     hub: generate_hub_contents(game, chapters),
     chapters: chapters,
-    search_index: build_search_index(game, chapters)
+    search_index: search_idx
   }
 end
