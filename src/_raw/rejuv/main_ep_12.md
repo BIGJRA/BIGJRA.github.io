@@ -1,6 +1,6 @@
 # Chapter 12: Remember, I Love You
 
-Talk to Aelita in the Night Market restaurant.
+Talk to Aelita, either in the Night Market restaurant or on the bridge.
 
 Before we continue the story, head over to Luck's Tent on Route 7. There is a new Move Tutor!
 
@@ -28,6 +28,12 @@ Now we continue the main story. Head back inside the hospital and talk to Melia.
 
 **Relationship Point Choices**:
 - All responses at GDS (-2 Aelita)
+
+Before we head out, I'll note Madame Peony now has new inventory in the Night Market:
+
+!shop("Night Market Peony Shop", ["Heal Powder", "Energy Root", "Energy Powder", "Pure Incense", "Luck Incense", "Full Incense", "Wave Incense", "Odd Incense", "Sea Incense", "Chipped Pot", "Masterpiece Teacup"])
+
+Pick up a Masterpiece Teacup and a spare Sinistea if you want to use a certain matcha-inspired Pokemon later in this chapter.
 
 ## Route 9
 
@@ -93,7 +99,7 @@ Enter the room above.
 
 !img("zcell114.png")
 
-Exit the southwestern most door of the theater, and you'll grab *TM120 Solar Blade*. There is also a hidden *Fresh Water* nearby. If you exit one of the top doors of the theatre, you can find a hidden *Ultra Ball* and listen in on a conversation between Souta and Eldest.
+Exit the southwestern most door of the theater, and you'll grab *TM120 Solar Blade*. There is also a hidden *Fresh Water* nearby. If you exit one of the top doors of the theatre, you can find a hidden *Ultra Ball* and *Swift Wing* and listen in on a conversation between Souta and Eldest.
 
 Head up the stairs located in the room behind the stage, and enter the left door. After the conversations, talk to Aelita again in the restaurant downstairs on the right side.
 
@@ -116,13 +122,9 @@ Go back upstairs and talk to the group in the third room. We will use this cryst
 
 While we're here, you can trade your Sinistea in the lower right corner of the restaurant to get **Poltchageist**!
 
-Speaking of, Madame Peony now has new inventory in the Night Market:
-
-!shop("Night Market Peony Shop", ["Heal Powder", "Energy Root", "Energy Powder", "Pure Incense", "Luck Incense", "Full Incense", "Wave Incense", "Odd Incense", "Sea Incense", "Chipped Pot", "Masterpiece Teacup"])
-
 ## Kimono Girls Quest
 
-Talk to the Kimono Girl, Ayuna, on the stage in Rose Theater, to start the Kimono Girls Quest. Their locations:
+Talk to the Kimono Girl, Ayuna, on the stage in Rose Theater, to start the Kimono Girls Quest.
 
 First, we find Kimono Girl Beatrice. She is in the Judicial District Police Department, but she needs us to do something first. Head to Route 9 and go to the beach and fight the white-haired guy here.
 

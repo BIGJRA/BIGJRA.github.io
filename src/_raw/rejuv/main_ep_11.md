@@ -391,7 +391,11 @@ The code we have is now 6_3. Take the new ladder to the right to go up. Grab *3 
 
 !battle(["Tarto",:CUEBALL,0], "Icy Field")
 
-Head to the bottom right side of the map to input our code: 643. Once you're back in the Night Market, go right to talk to the group.
+Head to the bottom right side of the map to input our code: 643.
+
+You can take a quick detour back to the Cold Storage to get a now-accessible hidden *Ability Capsule*!
+
+Once you're back in the Night Market, go right to talk to the group.
 
 **Relationship Point Choices**:
 - You're right... (+1 Melia, +2 Venam)

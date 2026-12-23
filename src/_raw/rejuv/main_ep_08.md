@@ -556,7 +556,7 @@ One other result of this sidequest remains. Head back to Jirukala Cavern in the 
 
 ### Tale of Two Hearts
 
-Enter the house at the top of the hill in Kristiline Town to start *A Tale of Two Hearts*. Agree to accompany Odessa around the town. Talk to NPCs and enter buildings as you wish, eventually making your way to the Isle of Angels. Head up and cross the bridge to the right. After a conversation, return to Kristiline. Return her to her father.
+Enter the house at the top of the hill in Kristiline Town to start *A Tale of Two Hearts*. Agree to accompany Odessa around the town. Talk to NPCs, enter buildings, etc. You'll need to be pretty thorough in this exploration. After enough chats, Odessa will request a trip to the Isle of Angels. Go there and head up and cross the bridge to the right. After a conversation, return to Kristiline. Return her to her father.
 
 You'll get to play as yourself in Odessa's body for a bit. Leave the spot on the floor enough times, then you'll be free to wander on a different map. Read the books, then hop over the boxes on the top right. Walking in front of the father or any red-eyed statues is a no-go. 
 
