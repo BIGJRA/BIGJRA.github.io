@@ -585,8 +585,13 @@ class TrainerGetter
               eff_strs.push("A snapshot in time is taken...")
             elsif effs[:CustomMethod].match(/^timewarp/)
               eff_strs.push("A timewarp to the last snapshot occurs...")
+            elsif effs[:CustomMethod].match(/^@decision = 3/)
+              eff_strs.push("The battle comes to an end")
+            elsif effs[:CustomMethod].match(/^battler.shieldCount = 6/) # just storm nym
+              eff_strs.push("The boss brags about their invincibility!")
+            elsif effs[:CustomMethod].match(/^pbPokemonEvolutionRevert/)
+              eff_strs.push("The player's Pokemon is de-evolved if possible")
             else
-              # TODO - these
               pp "WARNING: Custom method not yet handled: #{effs[:CustomMethod]}"
             end
           end
