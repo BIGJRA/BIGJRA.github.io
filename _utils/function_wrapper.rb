@@ -26,7 +26,6 @@ class FunctionWrapper
     @moveHash = load_move_hash(game, @scriptsDir)
     @abilityHash = load_ability_hash(game, @scriptsDir)
     @pokemonHash = load_pokemon_hash(game, @scriptsDir)
-    @raidDenHash = load_raid_den_hash(game, @scriptsDir)
     @encMapWrapper = EncounterMapWrapper.new(game, @scriptsDir)
 
     @encGetter = EncounterGetter.new(game, @scriptsDir, @encHash, @mapHash, @encMapWrapper, @pokemonHash)
@@ -381,113 +380,7 @@ class FunctionWrapper
   end
 
   def generate_raid_den_markdown(den_num, num_badges)
-    res = []
-
-    [:common, :rare].each do |rarity|
-
-      # Create a Nokogiri document
-      doc = Nokogiri::HTML::Document.new
-      div = doc.create_element('div', class: 'den_table')
-      doc.add_child(div)
-    
-      table = doc.create_element('table')
-      div.add_child(table)
-    
-      # Create the header for the table
-      thead = doc.create_element('thead')
-      table.add_child(thead)
-    
-      table_header = doc.create_element('th', colspan: 4)
-      thead.add_child(table_header)
-
-      # Header Row 2: Actual table headers
-      thead_row = doc.create_element('tr')
-
-      # Add table headers for Pokemon, Shadow Moves, Stat Details, and %
-      ['Pokemon', 'Shadow Moves', 'Stat Details', 'Rate'].each do |col|
-        th = doc.create_element('th', col)
-        th['style'] = 'text-align: center; vertical-align: middle;'
-        thead_row.add_child(th)
-      end
-
-      thead.add_child(thead_row)  # Add the header row to thead
-    
-      bold = doc.create_element('strong')
-      bold.content = "Encounters: Den \##{den_num} (#{num_badges} Badges): #{rarity.to_s.capitalize}"
-      table_header.add_child(bold)
-      table_header['class'] = 'table-header'
-      table_header['style'] = 'text-align: center;'
-    
-      # Create the body of the table
-      tbody = doc.create_element('tbody')
-      table.add_child(tbody)
-    
-      # Add encounters for common and rare
-      @raidDenHash["Den#{den_num}"][rarity][num_badges].each do |mon, atts|
-        content_row = doc.create_element('tr')
-        tbody.add_child(content_row)
-
-        # Use actual_pokemon key for pokemonHash lookup (handles form variants like GALARSTUNFISK -> STUNFISK)
-        pokemon_lookup_key = atts[:actual_pokemon] || mon
-        base_form = @pokemonHash[pokemon_lookup_key].keys.find_all { |key| key.is_a?(String) }[0]
-        pokemon_name_formatted = @pokemonHash[pokemon_lookup_key][base_form][:name]
-
-        if atts[:Form] != 0
-          form_key = @pokemonHash[pokemon_lookup_key].keys.find_all { |key| key.is_a?(String) }[atts[:Form]]
-          pokemon_name_formatted += " (#{form_key})".sub(' Form', '')
-        end
-        pokemon_name_formatted = "Shadow #{pokemon_name_formatted}"
-
-        # Column 1: Pokémon Name & Details
-        td_pokemon = doc.create_element('td')
-        td_pokemon.add_child(doc.create_element('strong', pokemon_name_formatted))
-        mon_details_parts = [", Lv. #{atts[:level]}"]
-        if atts[:Ability] 
-          mon_details_parts.push("Ability: #{atts[:Ability]}")
-        end
-        if atts[:ShinyChance] > 0 
-          mon_details_parts.push("Shiny Chance Increase: #{atts[:ShinyChance] * 100}%")
-        end
-        td_pokemon.add_child(mon_details_parts.reject { |s| s.empty? }.join("\n"))
-        content_row.add_child(td_pokemon)
-
-        # Column 2: Movesets
-        moves_edited = []
-        atts[:Moves].each do |move|
-          next if move == nil
-          name = @moveHash[move][:name]
-          moves_edited.push(name)
-        end
-        final = "- " + moves_edited.join("\n- ")
-        if atts[:Moves] == []
-          final = "N/A"
-        end
-        content_row.add_child(doc.create_element('td', final))
-
-        # Column 3: Stat Attributes (e.g., Form, ShinyChance)
-        td_attributes = doc.create_element('td')
-        stat_details_parts = []
-        if atts[:IVs] 
-          stat_details_parts.push(get_iv_str(atts[:IVs]))
-        end
-        if atts[:EVs]
-          stat_details_parts.push(get_ev_str(atts[:EVs]))
-        end
-        td_attributes.add_child(stat_details_parts.reject { |s| s.empty? }.join("\n"))
-        content_row.add_child(td_attributes)
-        
-        # Column 4: Odds
-        td_odds = doc.create_element('td')
-        td_odds.add_child(sprintf('%.2f', atts[:odds]) + "%")
-        content_row.add_child(td_odds)
-      end
-    
-      # Convert to HTML and format
-      html_output = doc.to_html
-      res.push(html_output.split("\n")[1..].join("\n"))
-    end
-    res = res.join("\n\n")
-    res.gsub(/<td>\s*\n\s*<strong>/, '<td><strong>')
+    @encGetter.generate_raid_den_markdown(den_num, num_badges)
   end
 
   def generate_xt_pool_markdown(tier)

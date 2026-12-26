@@ -4,7 +4,6 @@ require 'set'
 class TrainerGetter
   attr_accessor :game, :trainer_hash, :trainer_type_hash, :item_hash, :move_hash, :ability_hash, :pokemon_hash, :stats
 
-
   def initialize(game, scripts_dir, trainer_hash = nil, boss_hash = nil, trainer_type_hash = nil, item_hash = nil, move_hash = nil, ability_hash = nil,
                  pokemon_hash = nil, type_hash = nil)
     @game = game
@@ -21,7 +20,7 @@ class TrainerGetter
   end
 
   def generate_trainer_markdown(trainer_id, field = nil, second_trainer_id = nil, type_mod = 0, name_ext = '')
-    
+
     # a cursed workaround 
     if trainer_id.class == Array 
       trainer_id[0] = trainer_id[0].gsub("okemon", "okémon") # workaround for the cursed e character I can't just type
@@ -66,11 +65,6 @@ class TrainerGetter
       second_trainer_data[:items].tally.each do |item, count|
         item_symbols[item] += count
       end
-    end
-
-    # Some trainers have delayed actions here TODO
-    if trainer_data[:delayedactions]
-      # pp trainer_data[:delayedactions]
     end
 
     # Creates nokogiri HTML
@@ -151,6 +145,13 @@ class TrainerGetter
     else
       list_of_mons = (trainer_data[:mons] || []) + 
                     (trainer_data[:setParty] || [])
+      
+      # when trainer is a boss with reinforcements, see Umbral Karrina
+      if list_of_mons[0][:boss]
+        fight_is_boss = true
+        boss = list_of_mons[0][:boss]
+        list_of_mons += (@bossHash[boss][:sosDetails]&.dig(:moninfos)&.values || [])
+      end
 
       if second_trainer_data
         list_of_mons += (second_trainer_data[:mons] || []) + (second_trainer_data[:setParty] || [])
@@ -180,8 +181,6 @@ class TrainerGetter
       elsif fight_is_boss
         mon[:sos] = true
       end
-
-      # See if there is :delayedactions on either the trainer team or the boss. Maybe combine two lists? TODO
 
       form = mon[:form] || 0
       form_key = @pokemonHash[mon[:species]].keys.find_all { |key| key.is_a?(String) }[form]
@@ -245,22 +244,81 @@ class TrainerGetter
         oper, shields = boss_data[:sosDetails][:activationRequirement].split(" ").slice(1,2)
         refresh = boss_data[:sosDetails][:refreshingRequirement]
         cont = boss_data[:sosDetails][:continuous] != nil
+        reinforce_num = boss_data[:sosDetails][:totalMonCount] || 0
+        if reinforce_num > 0
+          # Hack to only display continuous if there isn't a cap
+          cont = false
+        end
+
         shield_text = case oper
           when "<" then "Less than #{shields} Shield(s)"
           when "<=" then "Less than #{shields.to_i + 1} Shield(s)"
           when "==" then "Exactly #{shields} Shield(s)"
         end
-        mon_details_parts.push("Appears: #{shield_text} #{cont ? " (Continuous)" : ""}")
+
+        mon_details_parts.push("Appears: #{shield_text}#{cont ? " (Continuous)" : ""}#{reinforce_num >= 0 ? " (Halts after #{reinforce_num} reinforcements)" : ""}")
         mon_details_parts.push("Refreshes when boss @ #{refresh.join(", ")} shields") if refresh
       end        
       
       # Handles display of boss mon - including shield info
       if mon[:boss]
+
+        # Process the charge attack. This includes intermediate attacks
+        if boss_data[:chargeAttack]
+          for attribute in boss_data[:chargeAttack].keys
+            # :continueCharging currently always true, ignore
+            expected = [:turns, :chargeAttackMessage, :intermediateattack, :chargingMessage, :continueCharging,
+                        :chargeAttackAnimation, :canAttack, :canIntermediateAttack, :shieldCountRequirement]
+            if !expected.include?(attribute)
+              raise "unexpected boss charge attack attribute: #{attribute}"
+            end
+          end
+
+          turns = boss_data[:chargeAttack][:turns]          
+          charge_str = "Battle ends in a loss after #{turns} turns"
+          
+          # extract 3 from "self.shieldCount < 3"
+          shield_requirement = boss_data[:chargeAttack][:shieldCountRequirement][/\d+/]&.to_i if boss_data[:chargeAttack][:shieldCountRequirement] 
+          if shield_requirement
+            charge_str += "\n- Begins counting once shield count below #{shield_requirement}"
+          end
+
+          intermediate_attack = boss_data[:chargeAttack][:intermediateattack]
+          if intermediate_attack
+            ia_name = intermediate_attack[:name]
+            ia_type = @typeHash[intermediate_attack[:type]][:name]
+            ia_power = intermediate_attack[:basedamage]
+            ia_cat = intermediate_attack[:category].to_s.capitalize
+            if intermediate_attack[:target] == :AllOpposing
+              ia_target = "Spread"
+            else
+              raise "Not yet handled target: #{intermediate_attack[:target]}"
+            end
+            ia_target = intermediate_attack == 
+            charge_str += "\n- Intermediate attack: #{ia_name}, (#{ia_power} Pwr, #{ia_type} Type, #{ia_cat}, #{ia_target} move)"
+          end
+          shield_break_details.push(charge_str)
+        end
+
         boss_data[:onBreakEffects] ||= {}
 
-        # Workaround for onEntryEffects note "100 shields"
-        if boss_data[:onEntryEffects] && boss_data[:onEntryEffects].keys != [:message]
-          boss_data[:onBreakEffects][100] = boss_data[:onEntryEffects]
+        if boss_data[:onEntryEffects]
+          entryEffects = boss_data[:onEntryEffects]
+          if entryEffects.keys == [] || entryEffects.keys == [:message]
+          else
+            boss_data[:onBreakEffects][100] = entryEffects
+          end
+        end
+
+        if boss_data[:delayedactions]
+          actions = boss_data[:delayedactions]
+          actions.each do |actionSymbol, data|
+            if !data[:delay]
+              raise "no delay for #{trainer_id} #{actionSymbol}"
+            end
+            # Even bigger workaround: putting the delayed actions into Break Effects :)
+            boss_data[:onBreakEffects][actionSymbol] = data
+          end
         end
 
         # Handles text parts of boss data
@@ -275,20 +333,68 @@ class TrainerGetter
           end
         end
         sorted_keys = boss_data[:onBreakEffects].keys.sort_by do |key|
-          key >= 0 ? [-1, -key] : [1, key]
+          # Sort the delayed actions to the bottom
+          if key.is_a?(Symbol)
+            [1, 101]
+          elsif key >= 0
+            [-1, -key]
+          else
+            [1, key]
+          end
         end
-        sorted_keys.each do |shield_count|
-          effs = boss_data[:onBreakEffects][shield_count]         
-          if shield_count == 100
-            result = "On Entry: \n"  
+        sorted_keys.each do |key|
+          effs = boss_data[:onBreakEffects][key]   
+          if key.is_a?(Symbol) # Delayed action workaround
+            delay = boss_data[:onBreakEffects][key][:delay]
+            result = "Action: <em>#{key}</em> - after delay of #{delay} turn#{delay == 1 ? "" : "s"}: \n"
+          elsif key == 100 # On entry workaround
+            result = "On Entry: \n"
           else
             threshold_text = "#{effs[:threshold] != 0 ? " (Regenerates Shield Infinitely)" : ""}"
-            result = "Shield Break #{shield_count}#{threshold_text}: \n"  
+            result = "Shield Break #{key}#{threshold_text}: \n"  
           end
 
           eff_strs = []
+
+          for attribute in effs.keys
+            expected = [
+              :message, :animation, :bossEffect, :weatherChange, :speciesUpdate, :formchange, :fieldChange,
+              :typeChange, :movesetUpdate, :statDropRefresh, :statusCure, :effectClear, :abilitychange,
+              :bossSideStatusChanges, :playerSideStatusChanges, :statDropCure, :statBoostRefresh, :statChangeRefresh,
+              :playerEffects, :stateChanges, :playersideChanges, :bosssideChanges, :itemchange, :bossStatChanges, 
+              :playerSideStatChanges, :threshold, :fieldChangeMessage, :overlay, :queueDelays, :instantMove, :effect,
+              :bgmChange, :sideChangeAnimation, :sideChangeMessage, :thresholdmessage, :nature, :ev,
+              :sideChangesSide, :playersideChangeCount, :userSwitch, :endTurn, :opponentSwitch, :shiny,
+              :shieldCountChange, :chargeSetupMessage, :CustomMethod, :firstUnfaintedOpposingEffect,
+              :sideChanges, :statBoosts, :item, :itemChange,  # these appear to do nothing in current code
+              :repeat, #does nothing
+              :delay, :loopingsetchanges, :typeSequence,
+              :getsOverwritten, :turntypeDamage,
+              :endCondition # this makes sense in theory but it's only part of the Tiempa cluster so idc
+            ]
+            if !expected.include?(attribute)
+              raise "WARNING: unexpected boss charge attack attribute: #{attribute} for trainer #{trainer_id}"
+            end
+          end
+          if effs[:effect]
+            if effs[:effect] != nil
+              raise "double check :effect attribute, previously it was always nil -> ignorable"
+            end 
+          end
           if effs[:bossEffect]
-            eff_strs.push("Effect added to boss's side: #{effs[:bossEffect].to_s.gsub(/([a-z])([A-Z])/, '\1 \2')}") 
+            effs[:bossEffect].each do |k, v|
+              key = k
+              # next if k == :FutureSightMove || k == :LockOnTarget
+              modifier = v[0] # Some kind of modifier... true/false or an integer (turns)
+              move = v[1] # The move in question
+              text = v[2] # Unused for my purposes, this is usually a message
+              mod_string = modifier.is_a?(Integer) ? " (#{modifier} turn#{modifier == 1 ? "" : "s"})" : ""
+              out = "#{key.to_s.gsub(/([a-z])([A-Z])/, '\1 \2')}#{mod_string}"
+              eff_strs.push("Effect added to boss's side: #{out}")
+            end          
+          end
+          if effs[:shieldCountChange]
+            eff_strs.push("Total # boss shields becomes #{effs[:shieldCountChange]}") 
           end
           if effs.key?(:weatherChange)
             if effs[:weatherChange] == nil
@@ -324,7 +430,7 @@ class TrainerGetter
               form = effs[:speciesUpdate][1]
             else
               monKey = effs[:speciesUpdate]
-              form = 0 # todo maybe?
+              form = 0
             end
             formKey = @pokemonHash[monKey].to_a[form][0]
             if formKey != "Normal Form"
@@ -335,6 +441,7 @@ class TrainerGetter
             mon[:species] = monKey # mutation... we'll see if this works.
           end
 
+          
           if effs[:formchange]
             if effs[:formchange].class == Array
               new_form = effs[:formchange][0]
@@ -367,11 +474,22 @@ class TrainerGetter
           if effs[:fieldChange]
             eff_strs.push("Field becomes #{FIELDS[effs[:fieldChange]]}") 
           end
+          if effs[:overlay]
+            overlay_move = @moveHash[effs[:overlay][3]][:name]
+            overlay_turns = effs[:overlay][2]
+            eff_strs.push("Field overlay added: #{overlay_move} for #{overlay_turns} turns")
+          end
           if effs[:abilitychange]
             eff_strs.push("Boss's ability becomes #{@abilityHash[effs[:abilitychange]][:name]}") 
           end
           if effs[:typeChange]
             eff_strs.push("Boss's type becomes #{effs[:typeChange].map {|type| @typeHash[type][:name]}.join("/")}")
+          end
+          if effs[:nature]
+            eff_strs.push("Boss's nature becomes #{effs[:nature].capitalize}")
+          end
+          if effs[:ev]
+            eff_strs.push("Boss changes to #{get_ev_str(effs[:ev])}")
           end
           if effs[:movesetUpdate]
             eff_strs.push("Boss's moveset becomes #{effs[:movesetUpdate].compact.map{|m|@moveHash[m][:name]}.join(', ')}")
@@ -394,25 +512,50 @@ class TrainerGetter
           if effs[:statDropCure]
             eff_strs.push("Boss's stat drops are cured")
           end
+          if effs[:statBoostRefresh]
+            eff_strs.push("Boss's stat boosts are reset")
+          end
+          if effs[:statChangeRefresh]
+            eff_strs.push("Boss's stat changes are cancelled")
+          end
           if effs[:playerEffects]
-            eff_strs.push("Effect added to player's side: #{effs[:playerEffects].to_s.gsub(/([a-z])([A-Z])/, '\1 \2')}") 
+            effs[:playerEffects].each do |k, v|
+              key = k
+              next if k == :FutureSightMove || k == :LockOnTarget
+              modifier = v[0] # Some kind of modifier... true/false or an integer
+              move = v[1] # The move in question, but not always?
+              text = v[2] # Unused for my purposes, this is usually a message
+              mod_string = modifier.is_a?(Integer) ? " (#{modifier} turns)" : ""
+              out = "#{key.to_s.gsub(/([a-z])([A-Z])/, '\1 \2')}#{mod_string}"
+              eff_strs.push("Effect added to player's side: #{out}")
+            end
           end
           if effs[:stateChanges]
             eff_strs.push("Effect added to battle: #{effs[:stateChanges].to_s.gsub(/([a-z])([A-Z])/, '\1 \2')}")
           end
           if effs[:playersideChanges]
-            if effs[:playersideChanges].class == Array
-              eff_strs.push("Effects added to player side: #{effs[:playersideChanges].join(', ').gsub(/([a-z])([A-Z])/, '\1 \2')}") 
-            else
-              eff_strs.push("Effect added to player side: #{effs[:playersideChanges].to_s.gsub(/([a-z])([A-Z])/, '\1 \2')}") 
+            effs[:playersideChanges].each do |k, v|
+              key = k
+              next if k == :FutureSightMove || k == :LockOnTarget
+              modifier = v[0] # Some kind of modifier... true/false or an integer
+              move = v[1] # The move in question
+              text = v[2] # Unused for my purposes, this is usually a message
+              mod_string = modifier.is_a?(Integer) ? " (#{modifier} layers)" : ""
+              out = "#{key.to_s.gsub(/([a-z])([A-Z])/, '\1 \2')}#{mod_string}"
+              eff_strs.push("Effect added to player's side: #{out}")
             end
           end
           if effs[:bosssideChanges]
-            if effs[:bosssideChanges].class == Array
-              eff_strs.push("Effects added to boss's side: #{effs[:bosssideChanges].join(', ').gsub(/([a-z])([A-Z])/, '\1 \2')}") 
-            else
-              eff_strs.push("Effect added to boss's side: #{effs[:bosssideChanges].to_s.gsub(/([a-z])([A-Z])/, '\1 \2')}") 
-            end
+            effs[:bosssideChanges].each do |k, v|
+              key = k
+              next if k == :FutureSightMove || k == :LockOnTarget
+              modifier = v[0] # Some kind of modifier... true/false or an integer
+              move = v[1] # The move in question
+              text = v[2] # Unused for my purposes, this is usually a message
+              mod_string = modifier.is_a?(Integer) ? " (#{modifier} turns)" : ""
+              out = "#{key.to_s.gsub(/([a-z])([A-Z])/, '\1 \2')}#{mod_string}"
+              eff_strs.push("Effect added to boss's side: #{out}")
+            end          
           end
           if effs[:itemchange]
             eff_strs.push("Boss's held item becomes #{@itemHash[effs[:itemchange]][:name]}")
@@ -437,85 +580,60 @@ class TrainerGetter
               eff_strs.push("Player's #{stats.join(', ')} stat#{stats.length == 1 ? "" : "s"} #{lvl > 0 ? "raised" : "lowered"} #{lvl.abs} stage#{lvl.abs == 1 ? "" : "s"}")
             end
           end
-          if effs[:CustomMethod] && effs[:CustomMethod].match(/^battlesnapshot/)
-            eff_strs.push("A snapshot in time is taken...")
-          end
-          if effs[:CustomMethod] && effs[:CustomMethod].match(/^timewarp/)
-            eff_strs.push("A timewarp to the last snapshot occurs...")
-          end
-          # The bosses enqueue certain delayed actions upon shield break, or there's some trigger condition (see :queuedelays) TODO
-
-          # The way delayed effects work is... janky. In any case I will deal with it here.
-          if effs[:delayedaction]
-            actions = []
-            tc = 0
-            curr = effs[:delayedaction]
-            while curr
-              tc += curr[:delay]
-              actions.push([tc, curr])
-              curr = curr[:delayedaction]
-            end
-            actions.each do |tc, act|
-              if act[:repeat] && !act[:typeSequence]
-                ts = "After every #{tc} turn#{tc == 1 ? "" : "s"}: "
-              else
-                ts = "After #{tc} turn#{tc == 1 ? "" : "s"}: "
-              end
-              if act[:fieldChange]
-                eff_strs.push("#{ts}Field becomes #{FIELDS[act[:fieldChange]]}") 
-              end
-              if act[:playerSideStatChanges]
-                groups = {}
-                act[:playerSideStatChanges].each do |stat, lvl|
-                  groups[lvl] ||= []
-                  groups[lvl].push(stat)
-                end
-                groups.each do |lvl, stats|
-                  eff_strs.push("#{ts}Player's #{stats.join(', ')} stat#{stats.length == 1 ? "" : "s"} #{lvl > 0 ? "raised" : "lowered"} #{lvl.abs} stage#{lvl.abs == 1 ? "" : "s"}")
-                end
-              end
-              if act[:playerSideStatusChanges]
-                eff_strs.push("#{ts}Status added to player's side: #{act[:playerSideStatusChanges][1].to_s.gsub(/([a-z])([A-Z])/, '\1 \2')}")
-              end
-              if act[:playerEffects]
-                if act[:playerEffects] == [:FutureSight,:FutureSightMove]
-                  turns, move = act[:playerEffectsduration]
-                  eff_strs.push("#{ts}Effect added to player's side: #{@moveHash[move][:name]} impacting in #{turns} turns") 
-                elsif act[:playerEffects].class == Array
-                  eff_strs.push("#{ts}Effects added to player side: #{act[:playerEffects][0].to_s.gsub(/([a-z])([A-Z])/, '\1 \2')}") 
-                else
-                  eff_strs.push("#{ts}Effect added to player side: #{act[:playerEffects].to_s.gsub(/([a-z])([A-Z])/, '\1 \2')}") 
-                end
-              end
-              if act[:bossStatChanges] 
-                groups = {}
-                act[:bossStatChanges].each do |stat, lvl|
-                  groups[lvl] ||= []
-                  groups[lvl].push(stat)
-                end
-                groups.each do |lvl, stats|
-                  eff_strs.push("#{ts}Boss's #{stats.join(', ')} stat#{stats.length == 1 ? "" : "s"} #{lvl > 0 ? "raised" : "lowered"} #{lvl.abs} stage#{lvl.abs == 1 ? "" : "s"}")
-                end
-              end
-              if act[:bossEffect]
-                eff_strs.push("#{ts}Effect added to boss's side: #{act[:bossEffect].to_s.gsub(/([a-z])([A-Z])/, '\1 \2')}") 
-              end
-
-              if act[:typeSequence]
-                typeCycles = []
-                act[:typeSequence].each do |num, obj|
-                  typeCycles.push(obj[:typeChange].map {|type| @typeHash[type][:name]}.uniq.join("/"))
-                end
-                eff_strs.push("#{ts}Begins cycling types each turn: #{typeCycles.join(" -> ")}")
-              end
-              if act[:CustomMethod] && act[:CustomMethod].match(/^battlesnapshot/)
-                eff_strs.push("#{ts}A snapshot in time is taken...")
-              end
-              if act[:CustomMethod] && act[:CustomMethod].match(/^timewarp/)
-                eff_strs.push("#{ts}A timewarp to the last snapshot occurs...")
-              end
+          if effs[:CustomMethod]
+            if effs[:CustomMethod].match(/^battlesnapshot/)
+              eff_strs.push("A snapshot in time is taken...")
+            elsif effs[:CustomMethod].match(/^timewarp/)
+              eff_strs.push("A timewarp to the last snapshot occurs...")
+            elsif effs[:CustomMethod].match(/^@decision = 3/)
+              eff_strs.push("The battle comes to an end")
+            elsif effs[:CustomMethod].match(/^battler.shieldCount = 6/) # just storm nym
+              eff_strs.push("The boss brags about their invincibility!")
+            elsif effs[:CustomMethod].match(/^pbPokemonEvolutionRevert/)
+              eff_strs.push("The player's Pokemon is de-evolved if possible")
+            else
+              pp "WARNING: Custom method not yet handled: #{effs[:CustomMethod]}"
             end
           end
+          if effs[:opponentSwitch]
+            eff_strs.push("The player must switch out immediately")
+          end
+          if effs[:userSwitch]
+            eff_strs.push("User switches out immediately")
+          end
+          if effs[:endTurn]
+            eff_strs.push("Current turn ends immediately after")
+          end
+          if effs[:queueDelays]
+            actions = effs[:queueDelays]
+            if actions.size == 1
+              action_str = "Cues Action: <em>#{effs[:queueDelays][0]}</em>"
+            else
+              action_str = "Cues Actions: <em>#{effs[:queueDelays].join(", ")}</em>"
+            end
+            eff_strs.push(action_str)
+          end
+          if effs[:typeSequence]
+            # See bosskecleon. a weird one probably not used elsewhere lol
+            cycles = []
+            effs[:typeSequence].each do |_num, change|
+              cycles.push(change[:typeChange].map {|type| @typeHash[type][:name]}.join("/"))
+            end
+            eff_strs.push("Boss's typing advances in cycle: #{cycles.join(', ')}")
+          end
+          if effs[:getsOverwritten]
+            overwriting_actions = effs[:getsOverwritten]
+            overwrite_str = "Overwritten by: <em>#{overwriting_actions.join(", ")}</em>"
+            eff_strs.push(overwrite_str)
+          end
+          if effs[:turntypeDamage]
+            # type, animation, damageDenom, message, hitself
+            type = @typeHash[effs[:turntypeDamage][0]][:name]
+            hit_str = "Deals #{type}-type damage at end of turn"
+            eff_strs.push(hit_str)
+          end
+
+
           result += "- #{eff_strs.join("\n- ")}"
           shield_break_details.push(result)
         end
@@ -582,8 +700,6 @@ class TrainerGetter
         moveset = form_data[:Moveset] || form_1_data[:Moveset]
         movelist = []
         if moveset == nil
-          pp form_data
-          pp form_1_data
           raise "No moveset for #{mon[:species]} (#{form_key})"
         end
         for i in moveset
@@ -599,23 +715,10 @@ class TrainerGetter
         end
       end
 
-      if mon[:boss] && boss_data[:chargeAttack]
-        mon[:moves].push(boss_data[:chargeAttack][:intermediateattack]) if boss_data[:chargeAttack][:intermediateattack]
-        mon[:moves].push(boss_data[:chargeAttack])
-      end
-
       moves_edited = []
       mon[:moves].each do |move|
         next if move == nil
-        if move.class == Hash 
-          if move[:turns] # is a charge attack
-            name = "Charge Attack (#{move[:turns]} turns)"
-          else # is an intermediate attack
-            name = "#{move[:name]} (Intermediate attack)"
-          end
-        else
-          name = @moveHash[move][:name]
-        end
+        name = @moveHash[move][:name]
         name = name + hp_str(name, mon[:hptype])
         moves_edited.push(name)
       end
@@ -660,63 +763,6 @@ class TrainerGetter
           field = FIELDS[effs[:fieldChange][0].to_sym]
           teff_details.push("#{fs}Field changes to #{field}")
         end
-        if effs[:delayedaction]
-          actions = []
-          tc = 0
-          curr = effs[:delayedaction]
-          while curr
-            tc += curr[:delay]
-            actions.push([tc, curr])
-            curr = curr[:delayedaction]
-          end
-          actions.each do |tc, act|
-            if act[:repeat] && !act[:typeSequence]
-              ts = "After every #{tc} turn#{tc == 1 ? "" : "s"}: "
-            else
-              ts = "After #{tc} turn#{tc == 1 ? "" : "s"}: "
-            end
-            if act[:fieldChange]
-              field = FIELDS[act[:fieldChange][0].to_sym]
-              teff_details.push("#{ts}Field changes to #{field}")
-            end
-            if act[:playerSideStatChanges]
-              groups = {}
-              act[:playerSideStatChanges].each do |stat, lvl|
-                groups[lvl] ||= []
-                groups[lvl].push(stat)
-              end
-              groups.each do |lvl, stats|
-                teff_details.push("#{ts}Player's #{stats.join(', ')} stat#{stats.length == 1 ? "" : "s"} #{lvl > 0 ? "raised" : "lowered"} #{lvl.abs} stage#{lvl.abs == 1 ? "" : "s"}")
-              end
-            end
-            if act[:playerSideStatusChanges]
-              teff_details.push("#{ts}Status added to player's side: #{act[:playerSideStatusChanges][1].to_s.gsub(/([a-z])([A-Z])/, '\1 \2')}")
-            end
-            if act[:playerEffects]
-              teff_details.push("#{ts}Effect added to player's side: #{act[:playerEffects].to_s.gsub(/([a-z])([A-Z])/, '\1 \2')}") 
-            end
-            if act[:bossStatChanges] 
-              groups = {}
-              act[:bossStatChanges].each do |stat, lvl|
-                groups[lvl] ||= []
-                groups[lvl].push(stat)
-              end
-              groups.each do |lvl, stats|
-                teff_details.push("#{ts}Boss's #{stats.join(', ')} stat#{stats.length == 1 ? "" : "s"} #{lvl > 0 ? "raised" : "lowered"} #{lvl.abs} stage#{lvl.abs == 1 ? "" : "s"}")
-              end
-            end
-            if act[:bossEffect]
-              teff_details.push("#{ts}Effect added to boss's side: #{act[:bossEffect].to_s.gsub(/([a-z])([A-Z])/, '\1 \2')}") 
-            end
-            if act[:typeSequence]
-              typeCycles = []
-              act[:typeSequence].each do |num, obj|
-                typeCycles.push(obj[:typeChange].map {|type| @typeHash[type][:name]}.uniq.join("/"))
-              end
-              teff_details.push("#{ts}Begins cycling types each turn: #{typeCycles.join(" -> ")}")
-            end
-          end
-        end
       end
 
       teff_row = doc.create_element('tr')
@@ -726,7 +772,8 @@ class TrainerGetter
       teff_row.add_child(teff_td)
     end 
 
-    doc.to_html.gsub(/<td>\s*\n\s*<strong>/, '<td><strong>').split("\n")[1..].join("\n")
+    ret = doc.to_html.gsub(/<td>\s*\n\s*<strong>/, '<td><strong>').split("\n")[1..].join("\n")
+    ret
   end
 
   def report_missing_trainers

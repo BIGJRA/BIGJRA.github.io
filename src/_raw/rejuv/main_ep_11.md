@@ -158,9 +158,7 @@ Enter the Central Building at the top of the map. The EV Center is here should y
 
 ### District of Hope
 
-You'll be taken outside the Dream Complex, but we can explore a few more parts of the city real quick. Head back to Central Square and go left to reach the District of Hope.
-
-Hidden to the left is a *Green Shard*. Enter the left door of the hospital. 
+Enter the District of Hope by going west from the Central Square. Hidden to the left is a *Green Shard*. Enter the left door of the hospital. 
 
 !shop("Hospital Shop", [["Throat Spray", 2000]])
 
@@ -188,7 +186,7 @@ At the top of this area, we'll find Guy from the *Spiteful Ex* quest.
 
 !battle(["Guy",:COOLTRAINER_M,0], "City Field")
 
-Beating him lowers your reputation! >:( At least we can head back to Dream District North to complete the quest. Talk to Mimi... or, you? to get the *Train Pass*.
+Head back to Dream District North to complete the quest. Talk to Mimi... or, you? to get the *Train Pass*.
 
 Back in the Back Alley, continue north to the Festival Plaza.
 
@@ -208,7 +206,7 @@ Once you win, you'll get **Darumaka**. An *Ether* is to the left.
 
 Talk to the high striker machine here. Pay the price, then it will randomly payoff as follows: 2% chance of *HM06 Dive*, 14% chance of a *Poke Doll*, and 22% chance of a refund. Note that the first time you get the Poke Doll prize, it will actually be a **Stufful!** Note also that you can actually "rig" the game to always get the HM by having a lead Pokemon with Huge Power, Guts, Pure Power, or Sheer Force. Note that you'll also get the *Big Top Arena Field Readout* with HM06.
 
-!shop("Festival Plaza Candy", ["Reverse Candy", "Sachet", "Funnel Cake", "Whipped Dream", "Apophyll Pancakes", "Rare Candy"])
+!shop("Festival Plaza Candy", ["Reverse Candy", "Sachet", "Funnel Cake", "Whipped Dream", "Apophyll Pancakes", ["Rare Candy", 30000]])
 
 !shop("Festival Plaza Ice Cream", ["Vanilla Ice Cream", "Choc Ice Cream", "Berry Ice Cream"])
 
@@ -253,7 +251,7 @@ Anyways, grab the *Green Shard* on the table. In the grass at the top is a hidde
 
 There is one quick quest we can do, now that we've explored GDC.
 
-Outside during the day, talk to a woman in the southwest side of Central Square and attempt to help her cross the street. Talk to the driver to the left to get the first *SPU Parcel*. Return to the Dream District South and enter the Dream Complex. Talk to the attendant on the left to deliver the first package. Return to the Central Square to get the next destination: Mika's Cafe. Head over to Dream District North, enter the cafe, and give the package to Patty. You'll get a *Link Heart*! Return to the driver to get the next package, then give it to the first cop in the Judicial District Police Station. Return to the driver. The reward won't be accessible for another chapter, however.(+1 Karma)
+Outside during the day, talk to a woman in the southwest side of Central Square and attempt to help her cross the street. Talk to the driver to the left to get the first *SPU Parcel*. Return to the Dream District South and enter the Dream Complex. Talk to the attendant on the left to deliver the first package. Return to the Central Square to get the next destination: Mika's Cafe. Head over to Dream District North, enter the cafe, and give the package to Patty. You'll get a *Link Heart*! Return to the driver to get the next package, then give it to the first cop in the Judicial District Police Station. Return to the driver. The reward won't be accessible for another chapter, however. (+1 Karma)
 
 ## The GDC Conspiracy
 
@@ -321,7 +319,7 @@ Enter the Treasure Treehouse and head downstairs. Take *Flora's Puzzle Box* in F
 
 Talk to the final blob and head up the ladder. Our next destination will be Club NightLight. Deny the fast travel to grab the *Flower Garden Field Readout* on the balcony. 
 
-Return to the Back Alley and enter Club NightLight. then talk to the Alakazam blob once you are able to.
+Return to the Back Alley, enter Club NightLight, and talk to the Alakazam blob once you are able to.
 
 You'll need to defeat some trainers in the next room.
 
@@ -369,7 +367,7 @@ Choose a ribbon for Venam, then fight her.
 **Relationship Point Choices**:
 - Beat Venam after choosing a ribbon (+4 Venam)
 
-Our next destination is slightly to the left of here: a biker guarding a door in the bottom left. Talk to him, then to Risa. Outside, talk to Rhodea above. The secret ritual won't make any sense... until you look right above you at the restaurant's symbols! Follow the steps... and you'll be attacked.
+Our next destination is slightly to the left of here: a biker guarding a door in the bottom left. Talk to him, then to Risa, then enter the now-accessible door and talk to the woman inside. Outside, talk to Rhodea above. The secret ritual won't make any sense... until you look right above you at the restaurant's symbols! Follow the steps... and you'll be attacked.
 
 !battle(["Emere",:CUEBALL,0])
 
@@ -393,7 +391,11 @@ The code we have is now 6_3. Take the new ladder to the right to go up. Grab *3 
 
 !battle(["Tarto",:CUEBALL,0], "Icy Field")
 
-Head to the bottom right side of the map to input our code: 643. Once you're back in the Night Market, go right to talk to the group.
+Head to the bottom right side of the map to input our code: 643.
+
+You can take a quick detour back to the Cold Storage to get a now-accessible hidden *Ability Capsule*!
+
+Once you're back in the Night Market, go right to talk to the group.
 
 **Relationship Point Choices**:
 - You're right... (+1 Melia, +2 Venam)
@@ -525,6 +527,6 @@ Head into the box and go into the upper room. Step on the bottom right and top l
 
 !move("BUNRAKUBEATDOWN")
 
-Time for a little lesson in Trickery. Neon's team is bulky while Magenta's team is more offensively focused, meaning you either want to wear them down with spread moves or target Magenta first. Telepathy *doubles* speed on Psychic Terrain, frankly one of the most busted Field Effects in the entire game. Aelita as a partner is competent despite the obvious type weakness, but her team isn't as well suited for a Trick Room strategy as past versions would suggest here. I recommend reading up on the field notes for Psychic Terrain (moves like Hex are a good choice here) and making good use of Doubles moves like Protect to come out ahead.
+Time for a little lesson in Trickery. Neon's team is bulky while Magenta's team is more offensively focused, meaning you either want to wear them down with spread moves or target Magenta first. Telepathy *doubles* speed on Psychic Terrain, frankly one of the most busted Field Effects in the entire game. Aelita as a partner is competent despite the obvious type weakness, but her team isn't as well suited for a Trick Room strategy. I recommend reading up on the field notes for Psychic Terrain (a combination like Toxic Spikes + Hex is particularly incredible, here) and making good use of Doubles moves like Protect to come out ahead.
 
 Open the box to get the *Trickery Badge*, which raises our level cap to Lv. 75!

@@ -721,27 +721,22 @@ end
 def load_raid_den_hash(game, scripts_dir)
   return {} if game != "rejuv"
   
-  # Load required files in dependency order
   data_objects_path = File.join(scripts_dir, 'DataObjects.rb')
   custom_objects_path = File.join(scripts_dir, game.capitalize, 'CustomDataObjects.rb')
   den_path = file_path(game, scripts_dir, File.join('Definitions', 'dentext.rb'))
   den_enc_path = file_path(game, scripts_dir, File.join('Definitions', 'denenctext.rb'))
   
-  # Read all required files
   data_objects_code = File.exist?(data_objects_path) ? File.read(data_objects_path) : ""
   custom_objects_code = File.exist?(custom_objects_path) ? File.read(custom_objects_path) : ""
   den_code = File.exist?(den_path) ? File.read(den_path) : ""
   den_enc_code = File.exist?(den_enc_path) ? File.read(den_enc_path) : ""
   
-  # Combine in dependency order
   combined_code = data_objects_code + "\n\n" + custom_objects_code + "\n\n" + den_code + "\n\n" + den_enc_code
   
-  # Evaluate to get DENHASH and DENENCHASH
   eval(combined_code)
   denhash = DENHASH
   denenchash = DENENCHASH
   
-  # Badge to level mapping (consistent with old format)
   badge_levels = {
     4 => 35,
     8 => 50,
@@ -750,21 +745,17 @@ def load_raid_den_hash(game, scripts_dir)
     18 => 95
   }
   
-  # Convert RaidDen objects to the expected format
   dens = {}
   
   denhash.each do |den_key, raid_den|
     den_name = den_key.to_s
     
-    # Determine if this is a rare den
     is_rare = den_name.include?('Rare')
     base_den_name = den_name.sub(/Rare$/, '')
     
-    # Initialize the den structure
     dens[base_den_name] ||= { common: {}, rare: {} }
     rarity_key = is_rare ? :rare : :common
     
-    # Process each table (badge level)
     raid_den.encounters.each do |badge_id, encounter_list|
       # Convert badge_id symbol to number
       badge_num = case badge_id
@@ -774,7 +765,6 @@ def load_raid_den_hash(game, scripts_dir)
                   when :Gym_16 then 16
                   when :Gym_18 then 18
                   else
-                    # Handle case where badge_id might already be a number or true
                     badge_id.is_a?(Integer) ? badge_id : nil
                   end
       
@@ -782,35 +772,27 @@ def load_raid_den_hash(game, scripts_dir)
       
       dens[base_den_name][rarity_key][badge_num] ||= {}
       
-      # Process each encounter
       encounter_list.each do |encounter_hash|
         pokemon_key = encounter_hash[:encounter]
         weight = encounter_hash[:weight] || 1.0
         
-        # Look up encounter data from denenctext
         enc_data = denenchash[pokemon_key] || {}
         
-        # Resolve to actual species if this is an alternate form
         actual_pokemon = enc_data[:species] || pokemon_key
-        
-        # Extract moves - convert symbols to move IDs
         moves = (enc_data[:moves] || []).map { |m| m.is_a?(Symbol) ? m : m }
         
-        # Extract form - use species if it's an alternate form
         form = enc_data[:form] || 0
         
-        # Extract shiny chance
         shiny_chance = enc_data[:shinyChance] || 0
         
-        # Build the attributes hash
         attributes = {
           weight: weight,
           level: badge_levels[badge_num] || 95,
           Form: form,
-          Ability: nil,           # Not in denenctext - will be filled by pokemon data if available
+          Ability: nil,
           ShinyChance: shiny_chance,
           Moves: moves,
-          actual_pokemon: actual_pokemon  # Store the actual pokemon key for later lookup
+          actual_pokemon: actual_pokemon
         }
         
         dens[base_den_name][rarity_key][badge_num][actual_pokemon] = attributes
@@ -818,7 +800,6 @@ def load_raid_den_hash(game, scripts_dir)
     end
   end
   
-  # Calculate odds for each encounter
   dens.each do |den, rarities|
     rarities.each do |rarity, badges|
       badges.each do |badge, pokemons|
